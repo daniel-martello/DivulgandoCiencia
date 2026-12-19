@@ -1,4 +1,6 @@
 ---
 title: "Buscar"
-layout: buscar
+type: "page"
+layout: "search"
+outputs: ["html", "json"]
 ---

@@ -11,7 +11,8 @@ GitHub arma y publica el sitio solo cada vez que se agrega o cambia algo en `mai
 | `DivulgandoCiencia/categories/` | El nombre visible de cada categoría. |
 | `DivulgandoCiencia/contact-us.md` | La página de contacto. |
 | `borradores/` | Entradas sin publicar. Nada de acá aparece en el blog. Incluye `_PLANTILLA`, para copiar al escribir una entrada nueva. |
-| `layouts/`, `static/` | El diseño (tema Donovan) y el buscador. No hace falta tocarlos para escribir. |
+| `themes/hugo-theme-stack/` | El diseño (tema [Stack](https://github.com/CaiJimmy/hugo-theme-stack), versión 4.0.4). No hace falta tocarlo para escribir. |
+| `layouts/`, `assets/`, `static/` | Pequeños ajustes al tema (foto de portada desde `coverImage`, fórmulas, enlaces viejos), el logo del gato y archivos sueltos. |
 | `hugo.toml` | Configuración general: título, menú, cantidad de entradas por página. |
 
 ## Cómo publicar una entrada nueva

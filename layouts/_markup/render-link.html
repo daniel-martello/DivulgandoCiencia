@@ -1,0 +1,6 @@
+{{- /* Divulgando Ciencia: igual que el del tema Stack, pero los enlaces viejos a divulgando-ciencia.blog apuntan a este sitio. */ -}}
+{{- $u := .Destination -}}
+{{- $m := findRESubmatch `^https?://(?:www\.)?divulgando-ciencia\.blog/(.*)$` $u 1 -}}
+{{- with $m }}{{ $u = (index (index . 0) 1) | relURL }}{{ end -}}
+<a class="link" href="{{ $u | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if strings.HasPrefix $u "http" }} target="_blank" rel="noopener"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- /**/ -}}

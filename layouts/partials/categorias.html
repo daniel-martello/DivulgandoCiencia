@@ -1,6 +1,0 @@
-{{- with .GetTerms "categories" }}
-<footer class="entry-footer post-details">
-	<div class="entry-categories"> <svg class="icon icon-category" aria-hidden="true" role="img"><use xlink:href="{{ "tema/icons/genericons-neue.svg" | relURL }}#category"></use></svg>
-	{{- range $i, $t := . }}{{ if $i }}, {{ end }}<a href="{{ $t.RelPermalink }}" rel="category tag">{{ $t.Title }}</a>{{ end }}</div>
-</footer>
-{{- end }}
