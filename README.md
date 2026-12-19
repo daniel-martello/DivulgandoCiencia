@@ -34,8 +34,10 @@ Para que una entrada aparezca siempre primera en la portada, agregá `destacado:
 
 ## Escribir con Obsidian
 
-Abrí la carpeta `content` como bóveda (vault) de Obsidian. Ya viene configurada para que las imágenes que pegues
-se guarden en la carpeta `images` de la entrada que estás escribiendo.
+Abrí la carpeta `content` como bóveda (vault) de Obsidian. La configuración de Obsidian (carpeta `.obsidian`) no se sube a GitHub.
+Para que las imágenes que pegues se guarden en la carpeta `images` de cada entrada, en Obsidian andá a
+Configuración > Archivos y enlaces > "Ubicación predeterminada para nuevos adjuntos" > "En una subcarpeta de la carpeta actual",
+y como nombre de subcarpeta poné `images`.
 
 ## Antes de editar en tu computadora
 

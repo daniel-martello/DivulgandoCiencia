@@ -4,4 +4,5 @@
 .DS_Store
 Thumbs.db
 desktop.ini
-.obsidian/workspace*.json
+# Configuración personal de Obsidian (cada uno la arma en su compu)
+.obsidian/
