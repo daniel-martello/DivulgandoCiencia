@@ -7,23 +7,23 @@ GitHub arma y publica el sitio solo cada vez que se agrega o cambia algo en `mai
 
 | Carpeta | Qué hay |
 |---|---|
-| `content/posts/` | Una carpeta por entrada publicada, con su `index.md` y sus imágenes en `images/`. El nombre de la carpeta es la dirección web de la entrada. |
-| `content/categories/` | El nombre visible de cada categoría. |
-| `content/contact-us.md` | La página de contacto. |
+| `DivulgandoCiencia/posts/` | Una carpeta por entrada publicada, con su `index.md` y sus imágenes en `images/`. El nombre de la carpeta es la dirección web de la entrada. |
+| `DivulgandoCiencia/categories/` | El nombre visible de cada categoría. |
+| `DivulgandoCiencia/contact-us.md` | La página de contacto. |
 | `borradores/` | Entradas sin publicar. Nada de acá aparece en el blog. Incluye `_PLANTILLA`, para copiar al escribir una entrada nueva. |
 | `layouts/`, `static/` | El diseño (tema Donovan) y el buscador. No hace falta tocarlos para escribir. |
 | `hugo.toml` | Configuración general: título, menú, cantidad de entradas por página. |
 
 ## Cómo publicar una entrada nueva
 
-1. Copiá la carpeta `borradores/_PLANTILLA` dentro de `content/posts/` y cambiale el nombre.
-   Ese nombre va a ser la dirección: `content/posts/mi-nueva-entrada` se publica en `.../mi-nueva-entrada/`.
+1. Copiá la carpeta `borradores/_PLANTILLA` dentro de `DivulgandoCiencia/posts/` y cambiale el nombre.
+   Ese nombre va a ser la dirección: `DivulgandoCiencia/posts/mi-nueva-entrada` se publica en `.../mi-nueva-entrada/`.
    Usá minúsculas, sin acentos ni espacios (guiones en lugar de espacios), y que sea corto: no más de 50 letras.
    En Windows, las rutas muy largas no se pueden bajar a la compu. Por eso, ponele nombres cortos también a las imágenes.
 2. Abrí `index.md` y completá arriba, entre las líneas `---`:
    - `title`: el título.
    - `date`: la fecha (año-mes-día). Si ponés una fecha futura, la entrada se publica sola ese día (el sitio se vuelve a armar todas las mañanas).
-   - `categories`: una o más de las categorías de `content/categories/` (ejemplo: `"cosmologia"`).
+   - `categories`: una o más de las categorías de `DivulgandoCiencia/categories/` (ejemplo: `"cosmologia"`).
    - `coverImage`: el nombre de la imagen de portada, guardada en `images/`. Si no hay portada, borrá la línea.
 3. Escribí el texto debajo, en Markdown. Las imágenes van en la carpeta `images` de la entrada.
 4. Guardá los cambios en GitHub (commit y push, o "Add file > Upload files" desde la web).
@@ -34,7 +34,7 @@ Para que una entrada aparezca siempre primera en la portada, agregá `destacado:
 
 ## Escribir con Obsidian
 
-Abrí la carpeta `content` como bóveda (vault) de Obsidian. La configuración de Obsidian (carpeta `.obsidian`) no se sube a GitHub.
+Abrí la carpeta `DivulgandoCiencia` (la que está dentro del repo) como bóveda (vault) de Obsidian. La configuración de Obsidian (carpeta `.obsidian`) no se sube a GitHub.
 Para que las imágenes que pegues se guarden en la carpeta `images` de cada entrada, en Obsidian andá a
 Configuración > Archivos y enlaces > "Ubicación predeterminada para nuevos adjuntos" > "En una subcarpeta de la carpeta actual",
 y como nombre de subcarpeta poné `images`.
