@@ -25,7 +25,7 @@ El más importante de todos los elementos es, sin duda, el carbono.
 
 La vida es complejidad y el mejor elemento para formar moléculas complejas en el carbono. Esto se debe a que el carbono es el elemento más liviano que posee 4 electrones en su órbita exterior (electrones de valencia). Los electrones de valencia son los responsables de generar las uniones entre átomos para formar moléculas. El carbono puede formar hasta 4 enlaces covalentes con otros elementos. Estos enlaces pueden ser simples, dobles o triples y además puede unirse consigo mismo para formar anillos. Todos esto atributos combinados hacen al carbono un elementos único. Ningún otro elemento tiene esta capacidad. El silicio, es el que más se le aproxima pero tu enorme tamaño no le permite generar uniones tan fuertes como el carbono.
 
-![](images/2000px-Electron_shell_006_Carbon_polyatomic_nonmetal_-_no_label.svg_-1024x1024.png)
+![](images/2000px-Electron_shell_006_Carbon_polyato.png)
 
 Por todo esto, el carbono puede formar un gran número de compuestos complejos estables, incluso los necesarios para la vida. Esta es la razón por la que se suele decir que la vida está basada en el carbono.
 

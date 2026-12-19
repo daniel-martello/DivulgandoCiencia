@@ -12,7 +12,7 @@ coverImage: "image-1.png"
 El 12 de junio de 2019, la nave espacial OSIRIS-REx de la NASA entró en órbita alrededor del asteroide Bennu.  
 La maniobra comenzó la nueva fase de la misión, conocida como Orbital B, y colocó la nave espacial en una órbita a 680 metros sobre la superficie del asteroide Bennu. El récord anterior, también establecido por la nave espacial OSIRIS-REx, fue de aproximadamente 1.3 kilómetros sobre la superficie.
 
-![](images/b6dd71d0-fcd9-4f3e-bcd1-068d7e6aebe1-40258-00001188a44cb5d0_file-1024x567.jpg)
+![](images/b6dd71d0-fcd9-4f3e-bcd1-068d7e6aebe1-402.jpg)
 
 Al llegar a Bennu, el equipo observó partículas expulsadas al espacio desde la superficie del asteroide. Para comprender mejor por qué ocurre esto, las primeras dos semanas de Orbital B se dedicarán a observar estos eventos tomando imágenes frecuentes del horizonte del asteroide. Durante las cinco semanas restantes, la nave espacial cartografiará todo el asteroide utilizando la mayoría de sus instrumentos científicos a bordo: el altímetro láser OSIRIS-REx (OLA) producirá un mapa de terreno completo; PolyCam formará un mosaico de imagen global de alta resolución; y el espectrómetro de emisión térmica OSIRIS-REx (OTES) y el espectrómetro de imágenes de rayos X REgolith (REXIS) producirán mapas globales en las bandas infrarroja y de rayos X. Todas estas medidas son esenciales para seleccionar el mejor sitio de recolección de muestras en la superficie de Bennu.
 
