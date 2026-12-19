@@ -4,6 +4,7 @@ defaultContentLanguage = "es"
 title = "Blog de Divulgación Científica y Tecnológica"
 timeZone = "America/Argentina/Buenos_Aires"
 enableRobotsTXT = true
+contentDir = "DivulgandoCiencia"   # carpeta con las entradas (también es la bóveda de Obsidian)
 
 [pagination]
   pagerSize = 10
