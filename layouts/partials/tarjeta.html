@@ -1,0 +1,18 @@
+<article class="post type-post hentry">
+	{{- with partial "portada.html" . }}
+	{{- $p := . }}{{ if and (ne .MediaType.SubType "gif") (ne .MediaType.SubType "svg") (ge .Width 1360) (ge .Height 765) }}{{ $p = .Fill "1360x765 webp q80" }}{{ end }}
+	<div class="post-image">
+		<a class="wp-post-image-link" href="{{ $.RelPermalink }}" rel="bookmark"><img src="{{ $p.RelPermalink }}" class="wp-post-image" alt="" loading="lazy" decoding="async"></a>
+	</div>
+	{{- end }}
+	<div class="post-content">
+		<header class="entry-header">
+			<h2 class="entry-title"><a href="{{ .RelPermalink }}" rel="bookmark">{{ .Title }}</a></h2>
+			{{ partial "meta.html" . }}
+		</header>
+		<div class="entry-content entry-excerpt clearfix">
+			<a href="{{ .RelPermalink }}" class="more-link">Seguir leyendo</a>
+		</div>
+	</div>
+	{{ partial "categorias.html" . }}
+</article>
