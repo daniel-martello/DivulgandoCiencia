@@ -15,7 +15,7 @@ A menudo leemos en publicaciones de ciencia que la humanidad ha estado enviando 
 
 Sin embargo, en la practica, esto no es así. Las ondas electromagnéticas, si bien en teoría nunca dejan de existir, son atenuadas de manera cuadrática por la distancia hasta hacerlas virtualmente imposible de detectar. Esto ocurre cuando son atenuadas tanto que la amplitud de la señal recuperada por la antena de recepción es similar al ruido térmico.
 
-Para entender esto veamos como se propaga una onda electromagnética. Para ello recurrimos a la ecuación de transmisión de Friis. La deducción de esta ecuación puede consultarse aquí: [https://wordpress.com/block-editor/post/divulgando-ciencia.blog/3548](https://wordpress.com/block-editor/post/divulgando-ciencia.blog/3548)
+Para entender esto veamos como se propaga una onda electromagnética. Para ello recurrimos a la ecuación de transmisión de Friis. La deducción de esta ecuación puede consultarse aquí: [Teoría de la Propagación de las Ondas de Radio Frecuencia](https://divulgando-ciencia.blog/teoria-de-la-propagacion-de-las-ondas-de-radio-ecuacion-de-friis/)
 
 ![](images/image-29.png)
 
