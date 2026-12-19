@@ -1,0 +1,4 @@
+/* Ajustes propios sobre el tema Donovan */
+.entry-content img { max-width: 100%; height: auto; }
+.site-description { font-size: 0.9em; }
+body { background-color: #7a7a7a; }

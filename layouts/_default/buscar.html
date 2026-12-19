@@ -1,0 +1,16 @@
+{{ define "main" }}
+<article class="page type-page hentry">
+	<div class="post-content">
+		<header class="entry-header"><h1 class="entry-title page-title">Buscar en el blog</h1></header>
+		<div class="entry-content clearfix">
+			<form class="buscador-pagina" role="search" onsubmit="return false">
+				<label class="screen-reader-text" for="buscador-pagina-q">Buscar</label>
+				<input id="buscador-pagina-q" type="search" placeholder="Escribí una palabra: agujeros negros, cuántica, Marte…" autocomplete="off" autofocus>
+			</form>
+			<p id="buscador-estado" class="buscador-estado" aria-live="polite">Cargando índice…</p>
+			<ol id="buscador-resultados" class="buscador-resultados"></ol>
+		</div>
+	</div>
+</article>
+<script src="{{ "buscar/buscador.js" | relURL }}" defer></script>
+{{ end }}

@@ -1,0 +1,57 @@
+baseURL = "https://daniel-martello.github.io/DivulgandoCiencia/"
+locale = "es-AR"
+defaultContentLanguage = "es"
+title = "Blog de Divulgación Científica y Tecnológica"
+timeZone = "America/Argentina/Buenos_Aires"
+enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
+
+[params]
+  autor = "Daniel Martello"
+  descripcion = "Divulgando Ciencia"
+
+[taxonomies]
+  category = "categories"
+
+[permalinks]
+  [permalinks.page]
+    posts = "/:contentbasename/"
+  [permalinks.term]
+    categories = "/category/:contentbasename/"
+
+[outputs]
+  home = ["html", "rss", "json"]
+
+[markup.goldmark.renderer]
+  unsafe = true
+[markup.goldmark.extensions.passthrough]
+  enable = true
+  [markup.goldmark.extensions.passthrough.delimiters]
+    block = [["\\[", "\\]"], ["$$", "$$"]]
+    inline = [["\\(", "\\)"]]
+
+[[menus.main]]
+  name = "Publicaciones"
+  pageRef = "/categories/publicaciones"
+  weight = 1
+  identifier = "publicaciones"
+[[menus.main]]
+  name = "Mecánica Cuantica"
+  pageRef = "/categories/mecanica-cuantica"
+  parent = "publicaciones"
+  weight = 1
+[[menus.main]]
+  name = "Cosmología"
+  pageRef = "/categories/cosmologia"
+  parent = "publicaciones"
+  weight = 2
+[[menus.main]]
+  name = "Noticias"
+  pageRef = "/categories/noticias"
+  weight = 2
+[[menus.main]]
+  name = "Contáctame"
+  pageRef = "/contact-us"
+  weight = 3
