@@ -18,7 +18,8 @@ GitHub arma y publica el sitio solo cada vez que se agrega o cambia algo en `mai
 
 1. Copiá la carpeta `borradores/_PLANTILLA` dentro de `content/posts/` y cambiale el nombre.
    Ese nombre va a ser la dirección: `content/posts/mi-nueva-entrada` se publica en `.../mi-nueva-entrada/`.
-   Usá minúsculas, sin acentos ni espacios (guiones en lugar de espacios).
+   Usá minúsculas, sin acentos ni espacios (guiones en lugar de espacios), y que sea corto: no más de 50 letras.
+   En Windows, las rutas muy largas no se pueden bajar a la compu. Por eso, ponele nombres cortos también a las imágenes.
 2. Abrí `index.md` y completá arriba, entre las líneas `---`:
    - `title`: el título.
    - `date`: la fecha (año-mes-día). Si ponés una fecha futura, la entrada se publica sola ese día (el sitio se vuelve a armar todas las mañanas).

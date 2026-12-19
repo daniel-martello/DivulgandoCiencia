@@ -26,7 +26,7 @@ Además de su búsqueda de exoplanetas, TESS permitirá a los científicos de la
 
 <figure>
 
-![](images/transiting-exoplanet-with-brightness-graph-anim.gif)
+![](images/transiting-exoplanet-with-brightness-gra.gif)
 
 <figcaption>
 
