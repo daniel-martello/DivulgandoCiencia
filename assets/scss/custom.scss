@@ -24,10 +24,10 @@
 
 /* 2. Foto del gato más grande y nombre del blog centrado. */
 .left-sidebar {
-    --sidebar-avatar-size: 130px;
+    --sidebar-avatar-size: 150px;
 
     @include respond(2xl) {
-        --sidebar-avatar-size: 160px;
+        --sidebar-avatar-size: 185px;
     }
 }
 
