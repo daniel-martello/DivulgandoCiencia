@@ -1,17 +1,19 @@
 /* Ajustes propios de Divulgando Ciencia sobre el tema Stack.
    Este archivo reemplaza al custom.scss (vacío) que trae el tema. */
 
-/* 1. Columna izquierda más angosta y columna central más ancha.
-      La derecha (tabla de contenido / buscador) queda igual. */
+/* 1. Columnas laterales más angostas y columna central más ancha. */
 .container.extended {
     @include respond(md) {
         --left-sidebar-max-width: 22%;
+        --right-sidebar-max-width: 26%;
     }
     @include respond(lg) {
         --left-sidebar-max-width: 17%;
+        --right-sidebar-max-width: 25%;
     }
     @include respond(xl) {
         --left-sidebar-max-width: 13%;
+        --right-sidebar-max-width: 20%;
     }
 }
 
