@@ -3,9 +3,9 @@ aliases:
   - "/la-rotacion-de-las-galaxias-solo-parece-depender-de-su-contenido-de-materia-visible-noticias-invest-igacion-y-ciencia/"
 title: "La rotación de las galaxias solo parece depender de su contenido de materia visible"
 date: 2016-11-23
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
+  - "astronomia"
   - "noticias"
 coverImage: "A810A1E9-0883-43FA-A299-C9C4D4421023.jpeg"
 ---

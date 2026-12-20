@@ -1,7 +1,7 @@
 ---
 title: "El acertijo de los 3 dioses"
 date: 2016-06-05
-categories: 
+categories:
   - "acertijos"
   - "matematicas"
 coverImage: "6BB1725A-10CC-46C9-B73F-D93021B7F87F.jpeg"

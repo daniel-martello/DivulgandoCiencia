@@ -1,8 +1,7 @@
 ---
 title: "Que es, como funciona LaMDA y por qué no puede ser consciente."
 date: 2022-06-21
-categories: 
-  - "ciencia"
+categories:
   - "inteligencia-artificial"
   - "neurociencia"
 coverImage: "H2DRW5KU7NH7LOPDTYH3SNIIIQ.jpg"

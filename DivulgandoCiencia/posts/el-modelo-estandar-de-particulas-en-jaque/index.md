@@ -1,8 +1,9 @@
 ---
 title: "El Modelo estándar de partículas en Jaque"
 date: 2021-03-30
-categories: 
-  - "ciencia"
+categories:
+  - "fisica"
+  - "noticias"
 coverImage: "Captura.jpg"
 ---
 

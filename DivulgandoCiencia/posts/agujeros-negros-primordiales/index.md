@@ -1,8 +1,10 @@
 ---
 title: "Agujeros negros primordiales?"
 date: 2022-01-08
-categories: 
-  - "ciencia"
+categories:
+  - "cosmologia"
+  - "astronomia"
+  - "fisica"
 coverImage: "img_2373-1.jpg"
 ---
 

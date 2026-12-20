@@ -1,8 +1,10 @@
 ---
 title: "Telescopio Espacial HabEx"
 date: 2020-06-15
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "astrobiologia"
+  - "astronomia"
 coverImage: "img_1730.jpg"
 ---
 

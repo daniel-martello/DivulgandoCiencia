@@ -3,9 +3,9 @@ aliases:
   - "/un-test-de-bell-sin-escapatorias-investigacion-y-ciencia-investigacion-y-ciencia/"
 title: "El experimento de Bell sin escapatorias"
 date: 2016-01-24
-categories: 
-  - "ciencia"
+categories:
   - "mecanica-cuantica"
+  - "fisica"
   - "noticias"
 coverImage: "1DEC0A26-CD48-4B1E-994B-B72B2ABF33B4.jpeg"
 ---

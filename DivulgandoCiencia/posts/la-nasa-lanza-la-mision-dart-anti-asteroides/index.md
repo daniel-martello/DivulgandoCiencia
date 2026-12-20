@@ -3,8 +3,10 @@ aliases:
   - "/4534-2/"
 title: "La NASA lanza la misión DART anti asteroides"
 date: 2022-01-07
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "astronomia"
+  - "noticias"
 coverImage: "img_2370.jpg"
 ---
 

@@ -1,8 +1,9 @@
 ---
 title: "¿Estamos solos en el Universo?"
 date: 2020-06-07
-categories: 
-  - "ciencia"
+categories:
+  - "astrobiologia"
+  - "astronomia"
 coverImage: "img_6804.jpg"
 ---
 

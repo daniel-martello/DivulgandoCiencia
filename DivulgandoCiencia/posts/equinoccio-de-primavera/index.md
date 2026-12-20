@@ -1,8 +1,9 @@
 ---
 title: "Equinoccio de Primavera"
 date: 2020-09-20
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "observacion-del-cielo"
 coverImage: "img_8560.jpg"
 ---
 

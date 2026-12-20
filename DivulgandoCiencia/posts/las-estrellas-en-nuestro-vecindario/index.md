@@ -1,9 +1,9 @@
 ---
 title: "Vecindario Galáctico"
 date: 2019-12-01
-categories: 
+categories:
   - "astronomia"
-  - "ciencia"
+  - "observacion-del-cielo"
 coverImage: "img_0963-3.jpg"
 ---
 

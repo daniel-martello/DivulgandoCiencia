@@ -3,9 +3,10 @@ aliases:
   - "/631-2/"
 title: "Nuestro lugar en el mundo"
 date: 2019-02-08
-categories: 
-  - "ciencia"
-  - "publicaciones"
+categories:
+  - "astronomia"
+  - "filosofia-de-la-ciencia"
+  - "fotografia"
 coverImage: "CBDA927E-2DA3-46AF-B11B-56023A912742.jpeg"
 ---
 

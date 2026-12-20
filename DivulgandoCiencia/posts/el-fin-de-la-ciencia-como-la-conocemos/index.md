@@ -2,9 +2,9 @@
 destacado: true
 title: "¿El fin del método científico...?"
 date: 2019-03-15
-categories: 
-  - "ciencia"
-  - "publicaciones"
+categories:
+  - "filosofia-de-la-ciencia"
+  - "inteligencia-artificial"
 coverImage: "E6AB2DEB-DE63-46FE-B959-3E6A4F6A9E71.jpeg"
 ---
 

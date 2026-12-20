@@ -3,8 +3,9 @@ aliases:
   - "/los-limites-del-metodo-cientifico-investigacion-y-ciencia-investigacion-y-cienc-ia/"
 title: "Los límites del método científico"
 date: 2016-05-15
-categories: 
-  - "ciencia"
+categories:
+  - "filosofia-de-la-ciencia"
+  - "teorias-del-todo"
 coverImage: "E6AB2DEB-DE63-46FE-B959-3E6A4F6A9E71.jpeg"
 ---
 

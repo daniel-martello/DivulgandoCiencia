@@ -3,7 +3,7 @@ aliases:
   - "/el-problema-de-la-bella-durmiente-investigacion-y-ciencia-investigacion-y-ciencia/"
 title: "Explicación del dilema de la bella durmiente"
 date: 2019-11-21
-categories: 
+categories:
   - "acertijos"
   - "matematicas"
 coverImage: "1F64EDFC-49E7-49FE-9F8A-582D18B24857.jpeg"

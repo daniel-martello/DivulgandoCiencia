@@ -3,8 +3,9 @@ aliases:
   - "/cuatro-materiales-prodigio-que-pueden-revolucionar-la-electronica/"
 title: "Supermateriales sintéticos : grafeno, siliceno y carbino"
 date: 2018-08-15
-categories: 
-  - "ciencia"
+categories:
+  - "tecnologia"
+  - "fisica"
   - "noticias"
 coverImage: "0E764856-C36E-457C-9D47-EF6BD55759CC.jpeg"
 ---

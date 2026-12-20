@@ -1,8 +1,10 @@
 ---
 title: "Misión DART de impacto en asteroide"
 date: 2022-10-05
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "astronomia"
+  - "noticias"
 coverImage: "image-1.png"
 ---
 

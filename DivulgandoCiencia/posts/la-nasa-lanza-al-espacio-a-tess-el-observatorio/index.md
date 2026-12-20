@@ -3,7 +3,9 @@ aliases:
   - "/la-nasa-lanza-al-espacio-a-tess-el-observatorio-espacial-sucesor-del-kepler/"
 title: "La NASA lanza al espacio a TESS, el observatorio espacial sucesor del Kepler"
 date: 2018-04-22
-categories: 
+categories:
+  - "exploracion-espacial"
+  - "astrobiologia"
   - "astronomia"
   - "noticias"
 coverImage: "TESS.jpg"

@@ -1,8 +1,9 @@
 ---
 title: "Q&A sobre Inteligencia Artificial"
 date: 2024-10-26
-categories: 
-  - "ciencia"
+categories:
+  - "inteligencia-artificial"
+  - "tecnologia"
 coverImage: "960x0.jpg"
 ---
 

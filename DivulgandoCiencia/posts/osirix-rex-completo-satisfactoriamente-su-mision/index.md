@@ -3,8 +3,10 @@ aliases:
   - "/osirix-rex-completo-satisfactoriamente-su-mision-en-el-asteroide-bennu/"
 title: "OSIRIX-REx completo satisfactoriamente su misión en el asteroide Bennu"
 date: 2020-10-21
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "astronomia"
+  - "noticias"
 coverImage: "img_8880.jpg"
 ---
 

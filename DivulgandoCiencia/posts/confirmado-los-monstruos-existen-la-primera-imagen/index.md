@@ -3,9 +3,10 @@ aliases:
   - "/confirmado-los-monstruos-existen-la-primera-imagen-directa-obtenida-de-un-agujero-negro/"
 title: "Confirmado: los monstruos existen. Esta es la primera imagen directa obtenida de un agujero negro"
 date: 2019-04-10
-categories: 
+categories:
   - "astronomia"
-  - "ciencia"
+  - "cosmologia"
+  - "fisica"
   - "noticias"
 coverImage: "22B9AD98-36A0-4E08-B0B3-7C36C2C8299F.jpeg"
 ---

@@ -3,10 +3,9 @@ aliases:
   - "/el-universo-inflacionario-autorregenerante-investigacion-y-ciencia-investigacion-y-ciencia-2/"
 title: "El universo inflacionario autorregenerante y eterno"
 date: 2013-04-14
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
-  - "publicaciones"
+  - "fisica"
 coverImage: "7C546614-0C8B-4760-B04F-C69EACA90B81.jpeg"
 ---
 

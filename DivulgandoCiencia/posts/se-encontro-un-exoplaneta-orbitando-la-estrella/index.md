@@ -3,10 +3,10 @@ aliases:
   - "/se-encontro-un-exoplaneta-orbitando-la-estrella-mas-cercana-y-podria-ser-apto-para-albergar-vida/"
 title: "Se encontró un exoplaneta orbitando la estrella mas cercana y podría ser apto para albergar vida"
 date: 2016-08-27
-categories: 
+categories:
   - "astrobiologia"
   - "astronomia"
-  - "ciencia"
+  - "noticias"
 coverImage: "20160824_eso1629a.jpg"
 ---
 

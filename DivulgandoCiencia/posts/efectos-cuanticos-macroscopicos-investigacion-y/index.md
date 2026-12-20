@@ -3,11 +3,9 @@ aliases:
   - "/efectos-cuanticos-macroscopicos-investigacion-y-ciencia-investigacion-y-ciencia/"
 title: "Efectos cuánticos macroscópicos"
 date: 2016-08-17
-categories: 
-  - "ciencia"
+categories:
   - "mecanica-cuantica"
-  - "noticias"
-  - "publicaciones"
+  - "fisica"
 coverImage: "0C5FF1E0-2ECC-4030-AE44-DC49782948B8.jpeg"
 ---
 

@@ -3,8 +3,9 @@ aliases:
   - "/no-el-covid-19-no-es-parecido-a-la-gripe-es-mucho-peor/"
 title: "No, el COVID-19 no es como la gripe."
 date: 2020-03-15
-categories: 
-  - "ciencia"
+categories:
+  - "biologia-y-salud"
+  - "noticias"
 coverImage: "img_1055.jpg"
 ---
 

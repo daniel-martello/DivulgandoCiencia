@@ -1,8 +1,9 @@
 ---
 title: "La ciencia del calentamiento global"
 date: 2023-03-04
-categories: 
-  - "ciencia"
+categories:
+  - "energia-y-clima"
+  - "fisica"
 coverImage: "a97568215ab.jpg"
 ---
 

@@ -3,8 +3,10 @@ aliases:
   - "/se-esclarece-la-abiogenesis-el-camino-de-la-quimica-organica-a-la-biologia-a-traves-de-un-mundo-prebiotico-hibrido-rna-peptidos/"
 title: "Se esclarece la abiogénesis (el camino de la química orgánica a la biología) a través de un mundo prebiótico hibrido RNA-péptidos"
 date: 2022-06-09
-categories: 
-  - "ciencia"
+categories:
+  - "astrobiologia"
+  - "biologia-y-salud"
+  - "noticias"
 coverImage: "rnaworld.png"
 ---
 

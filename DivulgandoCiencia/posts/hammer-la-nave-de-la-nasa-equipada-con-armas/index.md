@@ -3,10 +3,10 @@ aliases:
   - "/hammer-la-nave-de-la-nasa-equipada-con-armas-nucleares-cuyo-objetivo-es-destruir-un-asteroide-en-2135/"
 title: "Hammer: la nave de la NASA equipada con armas nucleares cuyo objetivo es destruir un asteroide en 2135"
 date: 2018-11-21
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "astronomia"
   - "noticias"
-  - "publicaciones"
 coverImage: "DA72807B-D159-490F-A56A-3C008CE4F9C9.jpeg"
 ---
 

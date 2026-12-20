@@ -3,10 +3,10 @@ aliases:
   - "/riesgos-del-razonamiento-intuitivo-investigacion-y-ciencia-investigacion-y-ciencia/"
 title: "Riesgos del razonamiento intuitivo"
 date: 2016-07-29
-categories: 
-  - "ciencia"
+categories:
+  - "acertijos"
   - "matematicas"
-  - "publicaciones"
+  - "neurociencia"
 coverImage: "A84A9C57-E626-47FD-9BE8-21B631C96ADA.jpeg"
 ---
 

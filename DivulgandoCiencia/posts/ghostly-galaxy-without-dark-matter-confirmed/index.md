@@ -3,9 +3,9 @@ aliases:
   - "/ghostly-galaxy-without-dark-matter-confirmed-astronomy-com-2/"
 title: "Confirman la existencia de la segunda galaxia sin materia oscura"
 date: 2019-04-01
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
+  - "astronomia"
   - "noticias"
 coverImage: "C27341BE-EFA4-4F00-814C-3B0B1ED35487.gif"
 ---

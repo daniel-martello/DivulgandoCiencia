@@ -1,10 +1,9 @@
 ---
 title: "El fin de la cosmología"
 date: 2016-07-25
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
-  - "publicaciones"
+  - "astronomia"
 coverImage: "E7ADCC5E-F2BB-429C-AC54-14955286B305.jpeg"
 ---
 

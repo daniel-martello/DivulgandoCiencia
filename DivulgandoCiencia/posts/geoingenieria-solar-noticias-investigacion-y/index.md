@@ -3,8 +3,8 @@ aliases:
   - "/geoingenieria-solar-noticias-investigacion-y-ciencia/"
 title: "Geoingeniería solar para reducir el calentamiento global"
 date: 2018-12-13
-categories: 
-  - "ciencia"
+categories:
+  - "energia-y-clima"
   - "noticias"
 coverImage: "7188531C-ADF9-4303-A1F9-CA3A55878342.jpeg"
 ---

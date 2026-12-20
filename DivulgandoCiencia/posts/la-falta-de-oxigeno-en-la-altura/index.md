@@ -1,9 +1,9 @@
 ---
 title: "La altitud y la falta de oxígeno"
 date: 2017-08-11
-categories: 
-  - "ciencia"
-  - "publicaciones"
+categories:
+  - "biologia-y-salud"
+  - "fisica"
 ---
 
 El contenido de oxígeno de la atmósfera es del 21% sin importar a que altura nos encontramos. Sin embargo a medida que subimos en altura la densidad del aire se hace menor y como consecuencia la cantidad de moléculas de oxígeno disponibles en el aire, disminuye drásticamente. A 4000 m de altura la cantidad de moléculas de oxígeno es un 40% menor y a 5500 m, un 50% menor.

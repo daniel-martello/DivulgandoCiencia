@@ -3,10 +3,9 @@ aliases:
   - "/1326-2/"
 title: "Física de la aceleración"
 date: 2010-05-09
-categories: 
+categories:
+  - "fisica"
   - "automoviles"
-  - "ciencia"
-  - "publicaciones"
 coverImage: "05DB197F-6CE2-4D3B-9401-035E872A7FE9.jpeg"
 ---
 

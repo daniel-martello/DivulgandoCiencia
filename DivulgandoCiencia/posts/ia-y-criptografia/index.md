@@ -3,8 +3,8 @@ title: "IA y criptografía: qué pasó realmente en las últimas semanas"
 date: 2026-12-05
 categories:
   - "inteligencia-artificial"
+  - "criptografia-y-seguridad"
   - "computacion-cuantica"
-  - "tecnologia"
   - "noticias"
 coverImage: "portada.jpg"
 ---

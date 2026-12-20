@@ -1,8 +1,9 @@
 ---
 title: "Un orgullo argentino en casa"
 date: 2019-10-22
-categories: 
-  - "ciencia"
+categories:
+  - "teorias-del-todo"
+  - "fisica"
 ---
 
 El físico teórico Argentino más influyente Juan Maldacena fue reconocido como Dr Honoris Causa de la UBA.

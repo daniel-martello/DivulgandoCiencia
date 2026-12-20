@@ -1,8 +1,10 @@
 ---
 title: "Misión Espacial Europa Clipper"
 date: 2020-05-25
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "astrobiologia"
+  - "astronomia"
 coverImage: "img_1663-1.jpg"
 ---
 

@@ -1,8 +1,9 @@
 ---
 title: "WASP-12b: un gigante gaseoso en forma de huevo"
 date: 2020-05-17
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "astrobiologia"
 coverImage: "Anotación-2020-05-17-011531.jpg"
 ---
 

@@ -4,8 +4,8 @@ date: 2026-11-26T22:15:00-03:00
 categories:
   - "inteligencia-artificial"
   - "matematicas"
+  - "criptografia-y-seguridad"
   - "computacion-cuantica"
-  - "tecnologia"
 coverImage: "portada.jpg"
 ---
 

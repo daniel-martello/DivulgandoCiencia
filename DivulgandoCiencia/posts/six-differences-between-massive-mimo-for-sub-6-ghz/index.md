@@ -3,10 +3,9 @@ aliases:
   - "/six-differences-between-massive-mimo-for-sub-6-ghz-and-mmwave-massive-mimo/"
 title: "Diferencias entre Massive MIMO en espectro sub 6 GHz y mmWave"
 date: 2018-02-09
-categories: 
-  - "publicaciones"
-  - "tecnologia"
+categories:
   - "telecomunicaciones"
+  - "tecnologia"
 ---
 
 Massive MIMO en bandas Sub 6 GHz permite incrementar la eficiencia espectral haciendo uso intensivo de la multiplexacion espacial de usuarios (MU-MIMO).

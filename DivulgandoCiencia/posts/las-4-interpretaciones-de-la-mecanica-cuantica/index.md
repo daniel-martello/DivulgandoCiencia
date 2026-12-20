@@ -1,8 +1,9 @@
 ---
 title: "Las 4 interpretaciones más importantes de la Mecánica Cuántica"
 date: 2019-12-01
-categories: 
-  - "ciencia"
+categories:
+  - "mecanica-cuantica"
+  - "filosofia-de-la-ciencia"
 coverImage: "img_0959.jpg"
 ---
 

@@ -4,8 +4,10 @@ aliases:
   - "/4577-2/"
 title: "A un Siglo desde que Alexander Friedmann hiciera Expandir al Universo"
 date: 2022-05-02
-categories: 
-  - "ciencia"
+categories:
+  - "cosmologia"
+  - "historia-de-la-ciencia"
+  - "fisica"
 coverImage: "Friedmann-EQS.jpg"
 ---
 

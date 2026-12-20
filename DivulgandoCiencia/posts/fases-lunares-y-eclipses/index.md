@@ -1,8 +1,9 @@
 ---
 title: "Fases Lunares y Eclipses"
 date: 2020-10-21
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "observacion-del-cielo"
 coverImage: "img_1888.jpg"
 ---
 

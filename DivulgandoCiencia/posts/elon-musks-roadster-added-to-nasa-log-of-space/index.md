@@ -3,10 +3,10 @@ aliases:
   - "/elon-musks-roadster-added-to-nasa-log-of-space-objects-daily-mail-online/"
 title: "El Tesla Roadster de Elon Musk se suma a la lista de objetos espaciales de la NASA"
 date: 2018-02-10
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "automoviles"
   - "noticias"
-  - "publicaciones"
 coverImage: "982F5133-C1AF-48B3-8709-7E6D0DBD960D.jpeg"
 ---
 

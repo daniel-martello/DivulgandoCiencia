@@ -3,8 +3,9 @@ aliases:
   - "/astrobiology-and-the-search-for-extraterrestrial-life-university-of-edinburgh/"
 title: "Astrobiology and the Search for Extraterrestrial Life"
 date: 2020-06-23
-categories: 
-  - "ciencia"
+categories:
+  - "cursos"
+  - "astrobiologia"
 coverImage: "astrobiology-and-the-search-for-extrater.jpg"
 ---
 

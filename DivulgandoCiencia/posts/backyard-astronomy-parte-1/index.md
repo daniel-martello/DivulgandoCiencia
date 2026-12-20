@@ -1,8 +1,10 @@
 ---
 title: "Backyard Astronomy - Parte 1"
 date: 2020-10-17
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "observacion-del-cielo"
+  - "fotografia"
 coverImage: "backyard-astronomy-parte-1.jpg"
 ---
 

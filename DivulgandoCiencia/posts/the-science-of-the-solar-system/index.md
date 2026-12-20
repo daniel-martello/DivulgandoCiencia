@@ -1,8 +1,9 @@
 ---
 title: "The Science of the Solar System"
 date: 2020-08-30
-categories: 
-  - "ciencia"
+categories:
+  - "cursos"
+  - "astronomia"
 coverImage: "the-science-of-the-solar-system-caltech-certificate-1.jpg"
 ---
 

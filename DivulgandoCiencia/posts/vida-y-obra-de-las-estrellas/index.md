@@ -1,8 +1,9 @@
 ---
 title: "Ciclo de Vida de las Estrellas"
 date: 2020-10-27
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "fisica"
 coverImage: "red_dwarf_star_1200.jpg"
 ---
 

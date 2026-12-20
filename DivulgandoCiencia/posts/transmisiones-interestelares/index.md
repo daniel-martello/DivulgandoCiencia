@@ -2,10 +2,10 @@
 title: "Transmisiones interestelares de RF: ¿hasta dónde pueden detectarnos?"
 date: 2026-12-18
 categories:
-  - "astronomia"
-  - "ciencia"
-  - "tecnologia"
   - "telecomunicaciones"
+  - "astrobiologia"
+  - "astronomia"
+  - "fisica"
 coverImage: "sinal.jpg"
 ---
 

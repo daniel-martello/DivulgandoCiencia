@@ -1,7 +1,9 @@
 ---
 title: "Planicie Elisea, Marte"
 date: 2018-11-29
-categories: 
+categories:
+  - "exploracion-espacial"
+  - "fotografia"
   - "noticias"
 coverImage: "D2544CA3-2375-4662-B5C0-97AD987A340B.jpeg"
 ---

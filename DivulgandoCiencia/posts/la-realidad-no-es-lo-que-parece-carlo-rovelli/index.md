@@ -1,8 +1,10 @@
 ---
 title: "La realidad no es lo que parece - Carlo Rovelli (2018)"
 date: 2019-02-13
-categories: 
+categories:
   - "analisis-de-libros"
+  - "teorias-del-todo"
+  - "fisica"
 coverImage: "14F92043-BD37-4EB9-972D-292B88642BDF.jpeg"
 ---
 

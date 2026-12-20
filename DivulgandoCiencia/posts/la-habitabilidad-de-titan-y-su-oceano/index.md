@@ -1,8 +1,9 @@
 ---
 title: "La habitabilidad de Titan y su oceano"
 date: 2019-05-26
-categories: 
-  - "ciencia"
+categories:
+  - "astrobiologia"
+  - "astronomia"
 coverImage: "PIA17179..jpg"
 ---
 

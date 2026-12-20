@@ -3,12 +3,10 @@ aliases:
   - "/1082-2/"
 title: "Los límites físicos de la privacidad"
 date: 2016-07-17
-categories: 
-  - "ciencia"
+categories:
+  - "criptografia-y-seguridad"
   - "computacion-cuantica"
   - "mecanica-cuantica"
-  - "publicaciones"
-  - "tecnologia"
   - "telecomunicaciones"
 coverImage: "C3A5F4B6-6AF3-454B-97CC-C7F436814BE9.jpeg"
 ---

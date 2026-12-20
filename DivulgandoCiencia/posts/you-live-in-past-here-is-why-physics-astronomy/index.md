@@ -1,8 +1,7 @@
 ---
 title: "Nuestra percepción del presente está 80 mili segundos en el pasado"
 date: 2018-12-25
-categories: 
-  - "ciencia"
+categories:
   - "neurociencia"
   - "noticias"
 coverImage: "C7F02A7A-14EA-42CF-9EE2-745F34CBC5FE.jpeg"

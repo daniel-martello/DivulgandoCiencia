@@ -3,9 +3,9 @@ aliases:
   - "/first-earth-size-planet-that-could-support-life-found-scientific-american/"
 title: "Primer planeta similar a la Tierra descubierto a 490 años luz de distancia"
 date: 2014-04-19
-categories: 
-  - "ciencia"
-  - "cosmologia"
+categories:
+  - "astrobiologia"
+  - "astronomia"
   - "noticias"
 coverImage: "BA3547FC-F795-4C0B-8853-7653EEE3631B.jpeg"
 ---

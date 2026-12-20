@@ -1,8 +1,9 @@
 ---
 title: "La verdad sobre el Mito de Tesla"
 date: 2021-04-13
-categories: 
-  - "ciencia"
+categories:
+  - "historia-de-la-ciencia"
+  - "tecnologia"
 coverImage: "nikola-tesla-frases-celebres-a-655x368-1.jpg"
 ---
 

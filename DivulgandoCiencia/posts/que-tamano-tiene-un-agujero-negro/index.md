@@ -1,10 +1,10 @@
 ---
 title: "¿Que tamaño tiene un agujero negro?"
 date: 2019-02-05
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
   - "cosmologia"
-  - "publicaciones"
+  - "fisica"
 coverImage: "09EF3B3D-D491-449F-B437-C8F629644120.jpeg"
 ---
 

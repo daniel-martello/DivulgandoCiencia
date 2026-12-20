@@ -1,8 +1,9 @@
 ---
 title: "Un cambio de paradigma en la conquista espacial"
 date: 2020-06-04
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "tecnologia"
 coverImage: "Anotación-2020-05-30-174644.jpg"
 ---
 

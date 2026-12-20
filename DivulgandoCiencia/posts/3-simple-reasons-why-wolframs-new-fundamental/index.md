@@ -3,8 +3,10 @@ aliases:
   - "/3-simple-reasons-why-wolframs-new-fundamental-theory-is-not-yet-science/"
 title: "Las razones por las que la nueva “Teoría fundamental de Wolfram” no es una Teoría Científica."
 date: 2020-05-22
-categories: 
-  - "ciencia"
+categories:
+  - "teorias-del-todo"
+  - "filosofia-de-la-ciencia"
+  - "fisica"
 coverImage: "img_1631.jpg"
 ---
 

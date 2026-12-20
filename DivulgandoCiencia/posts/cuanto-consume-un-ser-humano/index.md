@@ -1,8 +1,10 @@
 ---
 title: "Cuanto consume un Ser Humano?"
 date: 2021-06-03
-categories: 
-  - "ciencia"
+categories:
+  - "biologia-y-salud"
+  - "energia-y-clima"
+  - "fisica"
 coverImage: "CCB9C0EB-ABB1-43EB-B44374263DE10D40_source.jpg"
 ---
 

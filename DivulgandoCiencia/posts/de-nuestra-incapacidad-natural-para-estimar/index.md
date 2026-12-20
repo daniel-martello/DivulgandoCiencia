@@ -3,7 +3,7 @@ aliases:
   - "/de-nuestra-incapacidad-natural-para-estimar-probabilidades-condicionadas/"
 title: "La anti intuitiva probabilidad condicionada y la paradoja de los 2 hijos"
 date: 2019-03-21
-categories: 
+categories:
   - "acertijos"
   - "matematicas"
 coverImage: "95F749B3-CC81-4103-85E5-DDFAF0B58F87.jpeg"

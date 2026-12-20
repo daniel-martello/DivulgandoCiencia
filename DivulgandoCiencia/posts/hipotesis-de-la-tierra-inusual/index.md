@@ -1,8 +1,10 @@
 ---
 title: "Hipótesis de la Tierra Inusual"
 date: 2020-10-25
-categories: 
-  - "ciencia"
+categories:
+  - "astrobiologia"
+  - "astronomia"
+  - "analisis-de-libros"
 coverImage: "img_1923-2-1.jpg"
 ---
 

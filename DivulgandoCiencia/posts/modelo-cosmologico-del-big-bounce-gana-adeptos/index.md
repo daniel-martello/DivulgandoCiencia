@@ -1,8 +1,10 @@
 ---
 title: "Modelo Cosmológico del Big Bounce gana adeptos"
 date: 2020-08-07
-categories: 
-  - "ciencia"
+categories:
+  - "cosmologia"
+  - "fisica"
+  - "noticias"
 coverImage: "img_1903-scaled.jpg"
 ---
 

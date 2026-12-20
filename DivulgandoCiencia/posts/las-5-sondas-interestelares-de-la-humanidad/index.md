@@ -1,8 +1,9 @@
 ---
 title: "Las 5 sondas interestelares de la humanidad"
 date: 2020-06-20
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "astronomia"
 coverImage: "3267_KBO-Paths_LegacyMissions2-2.jpg"
 ---
 

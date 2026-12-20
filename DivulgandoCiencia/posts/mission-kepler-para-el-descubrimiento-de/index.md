@@ -3,10 +3,10 @@ aliases:
   - "/mission-kepler-para-el-descubrimiento-de-exoplanetas/"
 title: "Misión Espacial Kepler para el descubrimiento de Exoplanetas"
 date: 2018-11-05
-categories: 
+categories:
+  - "exploracion-espacial"
   - "astrobiologia"
   - "astronomia"
-  - "ciencia"
 coverImage: "Kepler.jpg"
 ---
 

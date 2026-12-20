@@ -1,8 +1,9 @@
 ---
 title: "Los mitos que debemos erradicar"
 date: 2020-12-05
-categories: 
-  - "ciencia"
+categories:
+  - "filosofia-de-la-ciencia"
+  - "biologia-y-salud"
 coverImage: "960x0.jpg"
 ---
 

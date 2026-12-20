@@ -1,10 +1,10 @@
 ---
 title: "El gato de Schrödinger"
 date: 2019-03-03
-categories: 
-  - "ciencia"
+categories:
   - "mecanica-cuantica"
-  - "publicaciones"
+  - "fisica"
+  - "filosofia-de-la-ciencia"
 coverImage: "CC39F1BB-4C33-4A99-B342-5F4E63F757EF.gif"
 ---
 

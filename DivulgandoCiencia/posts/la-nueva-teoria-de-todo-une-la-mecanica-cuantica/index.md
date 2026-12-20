@@ -3,8 +3,10 @@ aliases:
   - "/la-nueva-teoria-de-todo-une-la-mecanica-cuantica-con-la-relatividad-y-mucho-mas/"
 title: "La nueva teoría de todo une la mecánica cuántica con la relatividad .. y mucho más."
 date: 2020-05-04
-categories: 
-  - "ciencia"
+categories:
+  - "teorias-del-todo"
+  - "fisica"
+  - "noticias"
 ---
 
 Stephen Wolfram, un controvertido físico e informático, declara haber unido la relatividad, la mecánica cuántica y la complejidad computacional en una sola teoría de todo. Pero, ¿ convencerán a otros físicos?

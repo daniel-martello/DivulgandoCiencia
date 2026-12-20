@@ -3,8 +3,10 @@ aliases:
   - "/seguimos-encontrando-sistemas-planetarios-que-no-se-parecen-al-nuestro/"
 title: "Nuevos Sistemas Planetarios que no se parecen al nuestro"
 date: 2020-08-20
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "astrobiologia"
+  - "noticias"
 ---
 
 Se ha logrado captar por primera vez imágenes de varios planetas girando alrededor de una misma estrella semejante al Sol. Sin embargo, aunque su estrella se parezca a la nuestra, las fotografías de este sistema planetario no muestran nada que nos recuerde al hogar.

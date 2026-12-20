@@ -1,8 +1,10 @@
 ---
 title: "Una nueva Teoría Fundamental de la Física fue propuesta por el físico de partículas y empresario creador de Wolfram Alfa y Mathematica"
 date: 2020-04-17
-categories: 
-  - "ciencia"
+categories:
+  - "teorias-del-todo"
+  - "fisica"
+  - "noticias"
 coverImage: "Anotación-2020-05-17-183216.jpg"
 ---
 

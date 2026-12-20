@@ -3,9 +3,9 @@ aliases:
   - "/mas-que-humanos-investigacion-y-ciencia-investigacion-y-ciencia/"
 title: "Más que humanos"
 date: 2016-11-29
-categories: 
-  - "ciencia"
+categories:
   - "inteligencia-artificial"
+  - "neurociencia"
   - "noticias"
 coverImage: "717573CA-C0A2-4F45-975C-CB9CB85ABE02.jpeg"
 ---

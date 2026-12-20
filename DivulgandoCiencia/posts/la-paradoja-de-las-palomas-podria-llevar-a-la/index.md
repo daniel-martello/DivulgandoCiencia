@@ -3,8 +3,10 @@ aliases:
   - "/la-paradoja-de-las-palomas-podria-llevar-a-la-extraneza-cuantica-a-un-nivel-aun-mas-profundo-que-la-paradoja-epr/"
 title: "La Paradoja de las Palomas podría llevar a la extrañeza cuántica a un nivel aún más profundo que la paradoja EPR"
 date: 2019-07-30
-categories: 
-  - "ciencia"
+categories:
+  - "mecanica-cuantica"
+  - "fisica"
+  - "noticias"
 coverImage: "img_0015.jpg"
 ---
 

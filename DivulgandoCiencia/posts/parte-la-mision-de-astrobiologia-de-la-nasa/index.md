@@ -3,8 +3,10 @@ aliases:
   - "/parte-la-mision-de-astrobiologia-de-la-nasa-perseverance/"
 title: "Parte la misión de astrobiologia de la NASA Perseverance"
 date: 2020-07-28
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "astrobiologia"
+  - "noticias"
 coverImage: "img_1904.jpg"
 ---
 

@@ -3,10 +3,9 @@ aliases:
   - "/27-february-2019-2012/"
 title: "¿Por que no nos expandimos junto con el universo?"
 date: 2019-02-19
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
-  - "noticias"
+  - "fisica"
 coverImage: "7281F678-6362-4C0B-8E2E-7B4BC4BEDD1A.jpeg"
 ---
 

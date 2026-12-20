@@ -3,9 +3,9 @@ aliases:
   - "/the-problem-with-quantum-computers-scientific-american-blog-network/"
 title: "La decoherencia: el problema de las computadoras cuánticas"
 date: 2019-06-15
-categories: 
-  - "ciencia"
+categories:
   - "computacion-cuantica"
+  - "mecanica-cuantica"
 coverImage: "999782D9-CB8D-4FF1-9436-C73E54BFB7AE.jpeg"
 ---
 

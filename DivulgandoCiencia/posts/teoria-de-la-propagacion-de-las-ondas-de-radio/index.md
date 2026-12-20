@@ -3,9 +3,9 @@ aliases:
   - "/teoria-de-la-propagacion-de-las-ondas-de-radio-ecuacion-de-friis/"
 title: "Teoría de la Propagación de las Ondas de Radio Frecuencia"
 date: 2020-07-05
-categories: 
-  - "ciencia"
+categories:
   - "telecomunicaciones"
+  - "fisica"
 coverImage: "image-32.png"
 ---
 

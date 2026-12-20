@@ -3,9 +3,9 @@ aliases:
   - "/27-february-2019-1523/"
 title: "El conocimiento alienígena de las máquinas"
 date: 2019-02-17
-categories: 
+categories:
   - "inteligencia-artificial"
-  - "noticias"
+  - "filosofia-de-la-ciencia"
   - "tecnologia"
 coverImage: "BFC0F50F-A95B-45FF-88D1-71F55B94974F.jpeg"
 ---

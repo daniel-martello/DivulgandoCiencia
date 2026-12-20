@@ -3,9 +3,10 @@ aliases:
   - "/gig/"
 title: "Nuevo paso dado por la misión espacial OSIRIS-REx"
 date: 2019-06-30
-categories: 
+categories:
+  - "exploracion-espacial"
   - "astronomia"
-  - "ciencia"
+  - "noticias"
 coverImage: "image-1.png"
 ---
 

@@ -1,9 +1,9 @@
 ---
 title: "Misión espacial OSIRIS-REx"
 date: 2018-07-08
-categories: 
+categories:
+  - "exploracion-espacial"
   - "astronomia"
-  - "ciencia"
 coverImage: "img_1500.jpg"
 ---
 

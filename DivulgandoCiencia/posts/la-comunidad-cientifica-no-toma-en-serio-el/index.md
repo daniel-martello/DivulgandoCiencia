@@ -3,8 +3,9 @@ aliases:
   - "/la-comunidad-cientifica-no-toma-en-serio-el-trabajo-de-wolfram/"
 title: "La comunidad científica no toma en serio el trabajo de Wolfram"
 date: 2020-05-17
-categories: 
-  - "ciencia"
+categories:
+  - "teorias-del-todo"
+  - "filosofia-de-la-ciencia"
   - "noticias"
 coverImage: "10E6E611-2E7A-4073-9540042ABF851479_source.jpg"
 ---

@@ -3,9 +3,10 @@ aliases:
   - "/meltdown-y-spectre-asi-es-la-pesadilla-en-la-seguridad-de-las-cpus-de-intel-amd-y-arm/"
 title: "Meltdown y Spectre: así es la pesadilla en la seguridad de las CPUs de Intel, AMD y ARM"
 date: 2018-01-04
-categories: 
-  - "noticias"
+categories:
+  - "criptografia-y-seguridad"
   - "tecnologia"
+  - "noticias"
 coverImage: "5863E709-A9A7-4D52-A849-A91C855ACAE4.jpeg"
 ---
 

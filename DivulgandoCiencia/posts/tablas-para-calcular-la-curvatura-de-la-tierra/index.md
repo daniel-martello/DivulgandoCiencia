@@ -1,8 +1,9 @@
 ---
 title: "Tablas para calcular la Curvatura de la Tierra"
 date: 2025-01-22
-categories: 
-  - "ciencia"
+categories:
+  - "matematicas"
+  - "astronomia"
 coverImage: "Sin-tulo-1.jpg"
 ---
 

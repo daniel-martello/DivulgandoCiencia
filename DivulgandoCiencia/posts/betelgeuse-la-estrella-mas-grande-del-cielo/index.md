@@ -3,8 +3,10 @@ aliases:
   - "/betelgeuse-la-estrella-mas-grande-del-cielo-visible-se-convertira-en-una-supernova-en-cualquier-momento/"
 title: "Betelgeuse, una de las estrellas más grandes visible a simple vista se convertirá en una supernova en “cualquier momento”"
 date: 2020-10-12
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "observacion-del-cielo"
+  - "noticias"
 coverImage: "Orion.jpg"
 ---
 

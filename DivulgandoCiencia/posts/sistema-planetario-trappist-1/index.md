@@ -1,10 +1,9 @@
 ---
 title: "Las 7 maravillas de TRAPPIST-1"
 date: 2017-04-09
-categories: 
+categories:
   - "astrobiologia"
   - "astronomia"
-  - "ciencia"
   - "noticias"
 ---
 

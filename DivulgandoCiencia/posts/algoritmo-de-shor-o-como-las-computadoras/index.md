@@ -3,8 +3,11 @@ aliases:
   - "/algoritmo-de-shor-o-como-las-computadoras-cuanticas-pueden-romper-la-base-de-la-criptografia-actual/"
 title: "Algoritmo de Shor: como las computadoras cuánticas pueden romper los cimientos de la criptografía actual"
 date: 2021-06-23
-categories: 
-  - "ciencia"
+categories:
+  - "computacion-cuantica"
+  - "criptografia-y-seguridad"
+  - "mecanica-cuantica"
+  - "matematicas"
 coverImage: "Sin-titulo.png"
 ---
 

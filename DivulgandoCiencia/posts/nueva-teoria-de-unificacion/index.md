@@ -1,8 +1,11 @@
 ---
 title: "Nueva Teoria de Unificación"
 date: 2023-12-03
-categories: 
-  - "ciencia"
+categories:
+  - "teorias-del-todo"
+  - "fisica"
+  - "mecanica-cuantica"
+  - "noticias"
 coverImage: "new-theory-unites-eins.jpg"
 ---
 

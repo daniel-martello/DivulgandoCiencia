@@ -4,8 +4,9 @@ aliases:
   - "/3949-2/"
 title: "Por que la humanidad podría ser única en toda la galaxia"
 date: 2020-10-25
-categories: 
-  - "ciencia"
+categories:
+  - "astrobiologia"
+  - "astronomia"
 coverImage: "img_1920.jpg"
 ---
 

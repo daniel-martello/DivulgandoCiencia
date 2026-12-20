@@ -3,8 +3,9 @@ aliases:
   - "/que-es-la-fusion-nuclear-y-por-que-cambiara-el-destino-de-la-humanidad/"
 title: "Que es la fusion nuclear y por qué cambiara el destino de la humanidad"
 date: 2022-12-03
-categories: 
-  - "ciencia"
+categories:
+  - "energia-y-clima"
+  - "fisica"
 coverImage: "img_0008.jpg"
 ---
 

@@ -1,8 +1,9 @@
 ---
 title: "Por que el Crater Jezero?"
 date: 2021-02-19
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "astrobiologia"
 coverImage: "pia24172.jpg"
 ---
 

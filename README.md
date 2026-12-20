@@ -24,7 +24,7 @@ GitHub arma y publica el sitio solo cada vez que se agrega o cambia algo en `mai
 2. Abrí `index.md` y completá arriba, entre las líneas `---`:
    - `title`: el título.
    - `date`: la fecha (año-mes-día). Si ponés una fecha futura, la entrada se publica sola ese día (el sitio se vuelve a armar todas las mañanas).
-   - `categories`: una o más de las categorías de `DivulgandoCiencia/categories/` (ejemplo: `"cosmologia"`).
+   - `categories`: una o más de las categorías de `DivulgandoCiencia/categories/` (ejemplo: `"cosmologia"`). Lo ideal son 2 a 4 categorías por entrada.
    - `coverImage`: el nombre de la imagen de portada, guardada en `images/`. Si no hay portada, borrá la línea.
 3. Escribí el texto debajo, en Markdown. Las imágenes van en la carpeta `images` de la entrada.
 4. Guardá los cambios en GitHub (commit y push, o "Add file > Upload files" desde la web).

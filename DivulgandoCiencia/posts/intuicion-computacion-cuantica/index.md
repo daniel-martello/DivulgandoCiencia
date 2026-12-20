@@ -4,7 +4,6 @@ date: 2026-05-12
 categories:
   - "computacion-cuantica"
   - "mecanica-cuantica"
-  - "ciencia"
   - "tecnologia"
 coverImage: "portada.jpg"
 ---

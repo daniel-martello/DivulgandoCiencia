@@ -4,8 +4,7 @@ aliases:
   - "/24-february-2019-1857/"
 title: "La discrepancia en las mediciones de la constante de Hubble plantean dudas sobre el modelo cosmológico vigente"
 date: 2019-02-24
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
   - "noticias"
 coverImage: "796726FC-AF0C-4E7C-B7AC-BC94387D0500.jpeg"

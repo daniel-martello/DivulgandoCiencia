@@ -1,8 +1,9 @@
 ---
 title: "Tiene la ciencia la verdad ultima?"
 date: 2022-06-15
-categories: 
-  - "ciencia"
+categories:
+  - "filosofia-de-la-ciencia"
+  - "fisica"
 coverImage: "origin-28.jpg"
 ---
 

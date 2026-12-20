@@ -2,10 +2,9 @@
 destacado: true
 title: "Listado de Exoplanetas confirmados a marzo de 2024: 5600. Solo unos 200 (3,5%) son similares a la Tierra"
 date: 2022-06-16
-categories: 
+categories:
   - "astrobiologia"
   - "astronomia"
-  - "ciencia"
 coverImage: "Anotación-2020-05-16-233353-2.jpg"
 ---
 

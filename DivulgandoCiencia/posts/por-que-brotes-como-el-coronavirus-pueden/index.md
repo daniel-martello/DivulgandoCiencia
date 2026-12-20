@@ -3,8 +3,9 @@ aliases:
   - "/por-que-brotes-como-el-coronavirus-pueden-difundirse-exponencialmente-y-como-aplanar-la-curva/"
 title: "Por qué brotes como el coronavirus pueden difundirse exponencialmente, y cómo el “distanciamiento social” puede contener la pandemia"
 date: 2020-03-15
-categories: 
-  - "ciencia"
+categories:
+  - "biologia-y-salud"
+  - "matematicas"
 coverImage: "img_1053.jpg"
 ---
 

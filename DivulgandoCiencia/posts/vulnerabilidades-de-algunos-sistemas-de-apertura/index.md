@@ -3,8 +3,10 @@ aliases:
   - "/vulnerabilidades-de-algunos-sistemas-de-apertura-arranque-sin-llave-de-vehiculos-modernos/"
 title: "Vulnerabilidades de algunos sistemas de apertura/arranque sin llave de vehículos modernos"
 date: 2024-09-07
-categories: 
-  - "ciencia"
+categories:
+  - "criptografia-y-seguridad"
+  - "automoviles"
+  - "tecnologia"
 coverImage: "464358519_18422202664078141_231072617561.jpg"
 ---
 

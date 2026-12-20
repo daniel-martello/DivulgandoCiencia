@@ -1,8 +1,9 @@
 ---
 title: "Los días serán más largos y los años menos días"
 date: 2021-12-31
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "fisica"
 coverImage: "img_2371.gif"
 ---
 

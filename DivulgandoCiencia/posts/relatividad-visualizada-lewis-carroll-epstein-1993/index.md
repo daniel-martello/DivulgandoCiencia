@@ -1,8 +1,9 @@
 ---
 title: "Relatividad visualizada - Lewis Carroll Epstein (1993)"
 date: 2010-05-24
-categories: 
+categories:
   - "analisis-de-libros"
+  - "fisica"
 ---
 
 ![](images/0C2A3749-BE5E-4A33-A0C6-8BF16BBB5559.jpeg)

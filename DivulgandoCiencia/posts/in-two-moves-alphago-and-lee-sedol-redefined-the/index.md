@@ -3,9 +3,9 @@ aliases:
   - "/in-two-moves-alphago-and-lee-sedol-redefined-the-future-wired/"
 title: "AlphaGo derrota al campeón del mundo de Go, Lee Sedol y redefine el futuro"
 date: 2016-05-15
-categories: 
-  - "ciencia"
+categories:
   - "inteligencia-artificial"
+  - "tecnologia"
   - "noticias"
 coverImage: "412E6F01-0128-4F1B-A3FE-3164E150A740.png"
 ---

@@ -1,9 +1,10 @@
 ---
 title: "Venus expuesto"
 date: 2019-03-13
-categories: 
+categories:
   - "astronomia"
-  - "ciencia"
+  - "observacion-del-cielo"
+  - "fotografia"
 tags: 
   - "astronomia"
 coverImage: "img_7352.jpg"

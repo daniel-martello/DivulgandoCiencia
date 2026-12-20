@@ -1,10 +1,10 @@
 ---
 title: "Les sorprendió LaMDA, esperen a ver a PaLM 540B"
 date: 2022-06-22
-categories: 
-  - "ciencia"
+categories:
   - "inteligencia-artificial"
   - "neurociencia"
+  - "tecnologia"
 coverImage: "3504023746-artificial-intelligence-1000x500-1.jpg"
 ---
 

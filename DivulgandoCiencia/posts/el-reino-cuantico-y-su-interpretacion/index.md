@@ -2,10 +2,10 @@
 destacado: true
 title: "El Reino Cuántico y su Interpretación"
 date: 2018-05-31
-categories: 
-  - "ciencia"
+categories:
   - "mecanica-cuantica"
-  - "publicaciones"
+  - "fisica"
+  - "filosofia-de-la-ciencia"
 coverImage: "C2DD5CC3-4221-49C9-8005-5725AB23EF72-e1552677744896.jpeg"
 ---
 

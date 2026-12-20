@@ -3,9 +3,9 @@ aliases:
   - "/solos-en-la-galaxia-a-pesar-de-la-enorme-cantidad-de-estrellas-que-existen-en-nuestra-galaxia-la-probabilidad-de-que-exista-una-civilizacion-como-la-nuestra-parece-altamente-improbable/"
 title: "¿Solos en la galaxia?"
 date: 2018-11-25
-categories: 
-  - "ciencia"
-  - "cosmologia"
+categories:
+  - "astrobiologia"
+  - "astronomia"
   - "noticias"
 coverImage: "FBB44855-5475-471E-A4C1-1FB6E5C31D20.jpeg"
 ---

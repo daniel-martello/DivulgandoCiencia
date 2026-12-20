@@ -3,8 +3,9 @@ aliases:
   - "/4301-2/"
 title: "Un repaso de los diferentes tipos de vacunas"
 date: 2020-12-12
-categories: 
-  - "ciencia"
+categories:
+  - "biologia-y-salud"
+  - "noticias"
 coverImage: "file-20200915-24-jjbru4.jpg"
 ---
 

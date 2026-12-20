@@ -1,9 +1,10 @@
 ---
 title: "Satélite TESS para estudio de Exoplanetas"
 date: 2020-06-21
-categories: 
+categories:
+  - "exploracion-espacial"
+  - "astrobiologia"
   - "astronomia"
-  - "ciencia"
 coverImage: "1469724312-thetoolsneed.png"
 ---
 

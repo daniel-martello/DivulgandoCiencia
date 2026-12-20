@@ -1,10 +1,9 @@
 ---
 title: "Capa física de 5G NR"
 date: 2018-07-21
-categories: 
-  - "publicaciones"
-  - "tecnologia"
+categories:
   - "telecomunicaciones"
+  - "tecnologia"
 ---
 
 Buen resumen de la capa física de NR
