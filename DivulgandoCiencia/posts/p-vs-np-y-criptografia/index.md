@@ -1,6 +1,6 @@
 ---
 title: "La IA multiagéntica ataca uno de los siete Problemas del Milenio, del que depende la mayor parte de la criptografía: ¿es P = NP?"
-date: 2026-12-19
+date: 2026-11-26T22:15:00-03:00
 categories:
   - "inteligencia-artificial"
   - "matematicas"
