@@ -1,6 +1,0 @@
-{{- /* Devuelve la imagen de portada (coverImage) de una entrada, si existe. */ -}}
-{{- $img := false -}}
-{{- with .Params.coverImage -}}
-  {{- $img = or ($.Resources.GetMatch (printf "images/%s" .)) ($.Resources.GetMatch .) -}}
-{{- end -}}
-{{- return $img -}}

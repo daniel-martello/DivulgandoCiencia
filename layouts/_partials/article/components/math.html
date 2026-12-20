@@ -1,0 +1,6 @@
+{{- /* Divulgando Ciencia: KaTeX servido desde el propio sitio (static/katex).
+       No se usa $ ... $ para fórmulas en línea, porque el signo $ aparece en textos con precios. */ -}}
+<link rel="stylesheet" href="{{ "katex/katex.min.css" | relURL }}">
+<script defer src="{{ "katex/katex.min.js" | relURL }}"></script>
+<script defer src="{{ "katex/contrib/auto-render.min.js" | relURL }}"
+  onload="document.querySelectorAll('.main-article, .widget--toc').forEach(e=>renderMathInElement(e,{delimiters:[{left:'$$',right:'$$',display:true},{left:'\\[',right:'\\]',display:true},{left:'\\(',right:'\\)',display:false}],ignoredClasses:['gist']}))"></script>

@@ -1,17 +1,15 @@
 baseURL = "https://daniel-martello.github.io/DivulgandoCiencia/"
 locale = "es-AR"
 defaultContentLanguage = "es"
-title = "Blog de Divulgación Científica y Tecnológica"
+title = "Divulgando Ciencia"
+copyright = "Daniel Martello"
+theme = "hugo-theme-stack"           # diseño: themes/hugo-theme-stack (versión 4.0.4)
 timeZone = "America/Argentina/Buenos_Aires"
 enableRobotsTXT = true
 contentDir = "DivulgandoCiencia"   # carpeta con las entradas (también es la bóveda de Obsidian)
 
 [pagination]
   pagerSize = 10
-
-[params]
-  autor = "Daniel Martello"
-  descripcion = "Divulgando Ciencia"
 
 [taxonomies]
   category = "categories"
@@ -22,9 +20,6 @@ contentDir = "DivulgandoCiencia"   # carpeta con las entradas (también es la b�
   [permalinks.term]
     categories = "/category/:contentbasename/"
 
-[outputs]
-  home = ["html", "rss", "json"]
-
 [markup.goldmark.renderer]
   unsafe = true
 [markup.goldmark.extensions.passthrough]
@@ -32,27 +27,61 @@ contentDir = "DivulgandoCiencia"   # carpeta con las entradas (también es la b�
   [markup.goldmark.extensions.passthrough.delimiters]
     block = [["\\[", "\\]"], ["$$", "$$"]]
     inline = [["\\(", "\\)"]]
+[markup.tableOfContents]
+  startLevel = 2
+  endLevel = 3
+
+[params]
+  mainSections = ["posts"]
+  description = "Blog de divulgación científica y tecnológica"
+  favicon = "img/gato.jpg"
+  rssFullContent = true
+  [params.sidebar]
+    avatar = "img/gato.jpg"
+    subtitle = "Blog de divulgación científica y tecnológica"
+  [params.footer]
+    since = 2019
+  [params.dateFormat]
+    published = ":date_long"
+    lastUpdated = ":date_long"
+  [params.article]
+    toc = true
+    readingTime = true
+    math = false        # las fórmulas se activan solas en las entradas que las tienen
+  [params.widgets]
+    homepage = [
+      { type = "search" },
+      { type = "categories", params = { limit = 30 } },
+      { type = "archives", params = { limit = 5 } },
+    ]
+    page = [ { type = "toc" } ]
+  [params.colorScheme]
+    toggle = true
+    default = "auto"
+  [params.imageProcessing.content]
+    enabled = true
 
 [[menus.main]]
-  name = "Publicaciones"
-  pageRef = "/categories/publicaciones"
+  name = "Inicio"
+  pageRef = "/"
   weight = 1
-  identifier = "publicaciones"
+  [menus.main.params]
+    icon = "home"
 [[menus.main]]
-  name = "Mecánica Cuantica"
-  pageRef = "/categories/mecanica-cuantica"
-  parent = "publicaciones"
-  weight = 1
-[[menus.main]]
-  name = "Cosmología"
-  pageRef = "/categories/cosmologia"
-  parent = "publicaciones"
+  name = "Archivo"
+  pageRef = "/archivo"
   weight = 2
+  [menus.main.params]
+    icon = "archives"
 [[menus.main]]
-  name = "Noticias"
-  pageRef = "/categories/noticias"
-  weight = 2
+  name = "Buscar"
+  pageRef = "/buscar"
+  weight = 3
+  [menus.main.params]
+    icon = "search"
 [[menus.main]]
   name = "Contáctame"
   pageRef = "/contact-us"
-  weight = 3
+  weight = 4
+  [menus.main.params]
+    icon = "user"
