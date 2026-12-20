@@ -15,6 +15,11 @@
         --left-sidebar-max-width: 13%;
         --right-sidebar-max-width: 20%;
     }
+    /* En pantallas grandes el diseño usa más ancho (antes llegaba hasta 1536 px
+       y dejaba un margen vacío a la izquierda que hacía ver la columna corrida). */
+    @include respond(2xl) {
+        max-width: 1800px;
+    }
 }
 
 /* 2. Foto del gato más grande y nombre del blog centrado. */
@@ -40,5 +45,24 @@
 
     &::-webkit-scrollbar {
         display: none;
+    }
+}
+
+/* 4. Foto del gato cuadrada con esquinas redondeadas (antes era un círculo
+      y se perdían las esquinas de la imagen). */
+.sidebar header .site-avatar .site-logo {
+    border-radius: 12px;
+}
+
+/* 5. Menú de la izquierda centrado debajo del gato, para que todo
+      quede alineado sobre el mismo eje. */
+@include respond(md) {
+    #main-menu {
+        align-items: center;
+
+        & > li {
+            width: 150px;
+            max-width: 100%;
+        }
     }
 }
