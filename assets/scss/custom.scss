@@ -1,0 +1,44 @@
+/* Ajustes propios de Divulgando Ciencia sobre el tema Stack.
+   Este archivo reemplaza al custom.scss (vacío) que trae el tema. */
+
+/* 1. Columnas laterales más angostas y columna central más ancha. */
+.container.extended {
+    @include respond(md) {
+        --left-sidebar-max-width: 22%;
+        --right-sidebar-max-width: 26%;
+    }
+    @include respond(lg) {
+        --left-sidebar-max-width: 17%;
+        --right-sidebar-max-width: 25%;
+    }
+    @include respond(xl) {
+        --left-sidebar-max-width: 13%;
+        --right-sidebar-max-width: 20%;
+    }
+}
+
+/* 2. Foto del gato más grande y nombre del blog centrado. */
+.left-sidebar {
+    --sidebar-avatar-size: 130px;
+
+    @include respond(2xl) {
+        --sidebar-avatar-size: 160px;
+    }
+}
+
+@include respond(md) {
+    .left-sidebar header {
+        align-items: center;
+        text-align: center;
+    }
+}
+
+/* 3. Sin barra de desplazamiento en el menú de la izquierda
+      (si alguna vez no entra, igual se puede bajar con la rueda del mouse). */
+#main-menu {
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+        display: none;
+    }
+}
