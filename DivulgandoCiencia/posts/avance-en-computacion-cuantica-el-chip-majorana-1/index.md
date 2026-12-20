@@ -3,8 +3,11 @@ aliases:
   - "/avance-en-computacion-cuantica-el-chip-majorana-1-de-microsoft/"
 title: "El Chip Majorana 1 de Microsoft: un avance significativo en la computación cuántica."
 date: 2025-02-23
-categories: 
-  - "ciencia"
+categories:
+  - "computacion-cuantica"
+  - "tecnologia"
+  - "mecanica-cuantica"
+  - "noticias"
 coverImage: "img_6443-1.jpg"
 ---
 

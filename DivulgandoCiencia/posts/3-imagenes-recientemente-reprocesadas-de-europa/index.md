@@ -3,8 +3,11 @@ aliases:
   - "/3-imagenes-recientemente-reprocesadas-de-europa-muestran-las-zonas-denominadas-como-terreno-del-caos-con-detalles-nitidos/"
 title: "3 imágenes recientemente reprocesadas de Europa muestran las zonas denominadas como “Terreno del caos” con detalles nítidos"
 date: 2020-05-24
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "exploracion-espacial"
+  - "astrobiologia"
+  - "fotografia"
 ---
 
 <figure>

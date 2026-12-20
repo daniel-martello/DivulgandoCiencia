@@ -1,8 +1,10 @@
 ---
 title: "¿Por que la luna de ve roja en un eclipse total?"
 date: 2018-01-31
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "observacion-del-cielo"
+  - "fisica"
 ---
 
 En el amanecer de la humanidad, donde ni siquiera se sabía que la tierra era esférica, cuando la luna se teñia de sangre nuestros antepasados entraban en pánico 😱

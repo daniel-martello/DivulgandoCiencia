@@ -3,10 +3,10 @@ aliases:
   - "/que-produjo-las-ondas-gravitacionales-que-dieron-lugar-al-descubrimiento-mas-importante-de-la-decada/"
 title: "La colisión de 2 agujeros negros produjo las ondas gravitacionales que dieron lugar al descubrimiento más importante de la década"
 date: 2016-03-29
-categories: 
-  - "ciencia"
+categories:
+  - "fisica"
   - "cosmologia"
-  - "publicaciones"
+  - "astronomia"
 coverImage: "1676E13F-62C1-4181-9B37-6C6B4DA42C64.jpeg"
 ---
 

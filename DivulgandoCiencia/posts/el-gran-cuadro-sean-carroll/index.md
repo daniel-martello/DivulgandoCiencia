@@ -1,8 +1,10 @@
 ---
 title: "El gran cuadro - Sean Carroll (2016)"
 date: 2017-09-24
-categories: 
+categories:
   - "analisis-de-libros"
+  - "filosofia-de-la-ciencia"
+  - "fisica"
 coverImage: "2C0C4A66-7F8C-49F4-B554-88B84150EC4B.jpeg"
 ---
 

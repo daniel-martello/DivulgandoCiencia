@@ -3,8 +3,10 @@ aliases:
   - "/jwst-descubre-un-gran-candidato-para-la-astrobiologia/"
 title: "JWST descubre un gran candidato para la astrobiología"
 date: 2023-12-03
-categories: 
-  - "ciencia"
+categories:
+  - "astrobiologia"
+  - "exploracion-espacial"
+  - "noticias"
 coverImage: "sep-11-23-stsci-01h9r8bbf7kfspgq2xx3a8sz34-1k.webp"
 ---
 

@@ -1,3 +1,3 @@
 ---
-title: "Fotografia"
+title: "Fotografía"
 ---

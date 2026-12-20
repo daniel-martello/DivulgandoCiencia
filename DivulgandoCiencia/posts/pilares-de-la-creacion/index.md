@@ -1,8 +1,9 @@
 ---
 title: "Pilares de la Creación"
 date: 2020-06-19
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "fotografia"
 coverImage: "img_1761.jpg"
 ---
 

@@ -3,8 +3,10 @@ aliases:
   - "/eratostenes-de-cirene-240-a-c-el-hombre-que-midio-la-circunferencia-de-la-tierra-hace-mas-de-2200-anos/"
 title: "Eratóstenes de Cirene (240 A.C.), el hombre que midió la circunferencia de la Tierra hace más de 2200 años."
 date: 2022-06-07
-categories: 
-  - "ciencia"
+categories:
+  - "historia-de-la-ciencia"
+  - "astronomia"
+  - "matematicas"
 coverImage: "img_2553.jpg"
 ---
 

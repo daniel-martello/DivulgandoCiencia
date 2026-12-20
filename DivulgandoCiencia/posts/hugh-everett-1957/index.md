@@ -1,10 +1,10 @@
 ---
 title: "Hugh Everett, 1957"
 date: 2019-11-14
-categories: 
-  - "ciencia"
+categories:
   - "mecanica-cuantica"
-  - "publicaciones"
+  - "historia-de-la-ciencia"
+  - "filosofia-de-la-ciencia"
 coverImage: "610eabf2-958b-4658-8224-4eb9de2094ae-421-0000003640a2a2e2.jpg"
 ---
 

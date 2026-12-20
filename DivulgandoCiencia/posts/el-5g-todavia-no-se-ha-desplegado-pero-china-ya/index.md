@@ -3,11 +3,10 @@ aliases:
   - "/el-5g-todavia-no-se-ha-desplegado-pero-china-ya-habla-del-6g/"
 title: "5G todavía no se ha desplegado, pero China ya habla de 6G"
 date: 2018-11-19
-categories: 
-  - "noticias"
-  - "publicaciones"
-  - "tecnologia"
+categories:
   - "telecomunicaciones"
+  - "tecnologia"
+  - "noticias"
 coverImage: "0873318E-B172-443A-A22B-4B3F97BABB08.jpeg"
 ---
 

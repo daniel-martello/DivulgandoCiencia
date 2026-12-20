@@ -1,7 +1,7 @@
 ---
 title: "Es LaMDA consciente de si misma?"
 date: 2022-06-21
-categories: 
+categories:
   - "inteligencia-artificial"
   - "neurociencia"
 coverImage: "H2DRW5KU7NH7LOPDTYH3SNIIIQ.jpg"

@@ -1,8 +1,10 @@
 ---
 title: "La estructura de la realidad - David Deutsch (1998)"
 date: 2010-02-26
-categories: 
+categories:
   - "analisis-de-libros"
+  - "mecanica-cuantica"
+  - "filosofia-de-la-ciencia"
 coverImage: "410CD5BA-6B6A-4250-BD49-48EB48FAF175.jpeg"
 ---
 

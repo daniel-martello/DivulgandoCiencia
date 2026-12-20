@@ -3,8 +3,10 @@ aliases:
   - "/que-son-las-computadoras-cuanticas-y-como-pueden-romper-los-cimientos-de-la-criptografia-actual/"
 title: "Que son las Computadoras Cuánticas y como pueden romper los cimientos de la criptografía actual"
 date: 2019-09-01
-categories: 
-  - "ciencia"
+categories:
+  - "computacion-cuantica"
+  - "criptografia-y-seguridad"
+  - "mecanica-cuantica"
 coverImage: "Sin-titulo.jpg"
 ---
 

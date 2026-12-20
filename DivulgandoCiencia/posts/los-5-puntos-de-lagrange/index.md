@@ -1,8 +1,10 @@
 ---
 title: "Los 5 puntos de Lagrange"
 date: 2020-06-14
-categories: 
-  - "ciencia"
+categories:
+  - "fisica"
+  - "exploracion-espacial"
+  - "matematicas"
 coverImage: "img_1718.jpg"
 ---
 

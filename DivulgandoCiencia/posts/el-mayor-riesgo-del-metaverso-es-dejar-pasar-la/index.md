@@ -3,7 +3,7 @@ aliases:
   - "/el-mayor-riesgo-del-metaverso-es-dejar-pasar-la-ola-de-cambio/"
 title: "El mayor riesgo del Metaverso es dejar pasar la ola de cambio"
 date: 2023-03-27
-categories: 
+categories:
   - "tecnologia"
   - "telecomunicaciones"
 coverImage: "Untitled.png"

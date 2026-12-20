@@ -3,8 +3,7 @@ aliases:
   - "/no-the-universe-cannot-be-a-billion-years-younger-than-we-think/"
 title: "No, el universo no puede ser mil millones de años más joven de lo que creemos"
 date: 2019-09-22
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
   - "noticias"
 coverImage: "79E2B732-FBDA-41C9-90E2-2777B24723FA.jpeg"

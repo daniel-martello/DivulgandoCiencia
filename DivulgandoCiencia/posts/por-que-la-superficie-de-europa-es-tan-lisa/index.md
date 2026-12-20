@@ -1,8 +1,9 @@
 ---
 title: "Por que  la superficie de Europa es tan lisa?"
 date: 2017-03-05
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "astrobiologia"
 coverImage: "img_1610.jpg"
 ---
 

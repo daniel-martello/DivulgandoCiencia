@@ -1,8 +1,9 @@
 ---
 title: "Los Ladrillos de la Vida"
 date: 2020-06-09
-categories: 
-  - "ciencia"
+categories:
+  - "astrobiologia"
+  - "biologia-y-salud"
 coverImage: "CHONP-V2S-1.jpg"
 ---
 

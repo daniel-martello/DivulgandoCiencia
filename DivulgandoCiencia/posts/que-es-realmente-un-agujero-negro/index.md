@@ -1,8 +1,10 @@
 ---
 title: "¿Qué es realmente un agujero negro?"
 date: 2019-04-06
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "cosmologia"
+  - "fisica"
 coverImage: "7EE50BFC-EEA8-44A2-8670-4AE327336F9C.jpeg"
 ---
 

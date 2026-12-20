@@ -3,11 +3,10 @@ aliases:
   - "/quantum-entanglement-demonstrated-at-a-level-visible-to-the-naked-eye-mnn-mother-nature-network/"
 title: "Entrelazamiento cuántico a nivel macroscópico"
 date: 2018-04-27
-categories: 
-  - "ciencia"
+categories:
   - "mecanica-cuantica"
+  - "fisica"
   - "noticias"
-  - "publicaciones"
 coverImage: "1FB1F1C4-10AC-4A67-8BC9-E899791F7F5C.jpeg"
 ---
 

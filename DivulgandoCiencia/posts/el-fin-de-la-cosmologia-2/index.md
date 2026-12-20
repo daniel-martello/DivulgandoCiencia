@@ -1,8 +1,9 @@
 ---
 title: "El fin de la Cosmologia"
 date: 2023-10-15
-categories: 
-  - "ciencia"
+categories:
+  - "cosmologia"
+  - "astronomia"
 coverImage: "artworks-000425310084-p01d6g-t500x500.jpg"
 ---
 

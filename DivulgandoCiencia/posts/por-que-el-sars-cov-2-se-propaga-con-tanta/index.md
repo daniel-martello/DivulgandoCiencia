@@ -3,8 +3,9 @@ aliases:
   - "/por-que-el-sars-cov-2-se-propaga-con-tanta-facilidad-entre-humanos/"
 title: "Por que el SARS-CoV-2 se propaga con tanta facilidad entre humanos"
 date: 2020-03-14
-categories: 
-  - "ciencia"
+categories:
+  - "biologia-y-salud"
+  - "noticias"
 coverImage: "img_1054.jpg"
 ---
 

@@ -3,9 +3,9 @@ aliases:
   - "/why-is-m-theory-the-leading-candidate-for-theory-of-everything-quanta-magazine/"
 title: "¿Por que la teoría M es la candidata más importante a convertirse en la tan ansiada   teoría del todo?"
 date: 2018-12-23
-categories: 
-  - "ciencia"
-  - "teoria-de-cuerdas-teoria-m"
+categories:
+  - "teorias-del-todo"
+  - "fisica"
 coverImage: "09C87F8D-D074-4AA4-85C6-6ACD2CD0C3B1.jpeg"
 ---
 

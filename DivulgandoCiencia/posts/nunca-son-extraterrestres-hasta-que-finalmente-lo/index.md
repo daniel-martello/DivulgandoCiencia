@@ -3,8 +3,11 @@ aliases:
   - "/nunca-son-extraterrestres-hasta-que-finalmente-lo-sean/"
 title: "Nunca son extraterrestres, hasta que finalmente lo sean"
 date: 2020-12-21
-categories: 
-  - "ciencia"
+categories:
+  - "astrobiologia"
+  - "astronomia"
+  - "telecomunicaciones"
+  - "noticias"
 coverImage: "FD4F03ED-0D98-4012-A6E3A15B699D2060_source.jpg"
 ---
 

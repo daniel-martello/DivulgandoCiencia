@@ -3,9 +3,9 @@ aliases:
   - "/el-camino-a-la-creacion-de-la-inteligencia-artificial-emulacion-cerebro-humano-versus-inteligencias-sinteticas/"
 title: "Inteligencia artificial: emulación del cerebro humano versus inteligencias sintéticas"
 date: 2017-07-21
-categories: 
+categories:
   - "inteligencia-artificial"
-  - "publicaciones"
+  - "neurociencia"
   - "tecnologia"
 coverImage: "B6F5A74C-668B-433B-A231-6D487746899A.jpeg"
 ---

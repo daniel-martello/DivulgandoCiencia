@@ -3,8 +3,9 @@ aliases:
   - "/como-medimos-la-antiguedad-de-las-muestras-geologicas-y-arqueologicas-y-de-nuestro-planeta-2/"
 title: "Como medimos la antigüedad de las muestras geológicas y arqueológicas y la edad de nuestro planeta."
 date: 2025-01-02
-categories: 
-  - "ciencia"
+categories:
+  - "fisica"
+  - "historia-de-la-ciencia"
 coverImage: "radiometric-dating.webp"
 ---
 

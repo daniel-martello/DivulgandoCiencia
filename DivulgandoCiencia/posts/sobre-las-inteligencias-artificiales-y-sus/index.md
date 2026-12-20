@@ -3,8 +3,10 @@ aliases:
   - "/sobre-las-inteligencias-artificiales-y-sus-potenciales-riesgos/"
 title: "Sobre la Inteligencia Artificial y sus potenciales riesgos"
 date: 2023-04-01
-categories: 
-  - "ciencia"
+categories:
+  - "inteligencia-artificial"
+  - "tecnologia"
+  - "filosofia-de-la-ciencia"
 coverImage: "image-12.png"
 ---
 

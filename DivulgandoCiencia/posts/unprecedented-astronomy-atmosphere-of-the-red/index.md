@@ -3,8 +3,10 @@ aliases:
   - "/unprecedented-astronomy-atmosphere-of-the-red-supergiant-star-antares-revealed-by-radio-telescopes/"
 title: "Nueva radiografía de la súper gigante roja Antares"
 date: 2020-10-03
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "observacion-del-cielo"
+  - "noticias"
 coverImage: "Escorpio.jpg"
 ---
 

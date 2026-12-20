@@ -1,7 +1,7 @@
 ---
 title: "Los 5 Exoplanetas mas parecidos a las Tierra (2015)"
 date: 2015-09-17
-categories: 
+categories:
   - "astrobiologia"
   - "astronomia"
 coverImage: "Anotación-2020-05-17-022438.jpg"

@@ -3,9 +3,10 @@ aliases:
   - "/las-personas-inteligentes-tienen-neuronas-mas-grandes-noticias-investigacion-y-ciencia/"
 title: "Las personas inteligentes tienen neuronas más grandes"
 date: 2019-01-12
-categories: 
-  - "ciencia"
+categories:
   - "neurociencia"
+  - "biologia-y-salud"
+  - "noticias"
 coverImage: "8E1F1CE0-07E0-401B-B260-FE0481198AE4.jpeg"
 ---
 

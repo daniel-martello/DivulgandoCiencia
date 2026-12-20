@@ -1,8 +1,10 @@
 ---
 title: "Hito crucial para la fusion nuclear"
 date: 2023-11-25
-categories: 
-  - "ciencia"
+categories:
+  - "energia-y-clima"
+  - "fisica"
+  - "noticias"
 coverImage: "1200_800.jpeg"
 ---
 

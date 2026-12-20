@@ -3,8 +3,9 @@ aliases:
   - "/deneb-la-estrella-mas-luminosa-y-lejana-que-puede-verse-a-simple-vista/"
 title: "Deneb, una de las estrellas más lejana que puede verse a simple vista"
 date: 2020-09-28
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "observacion-del-cielo"
 coverImage: "img_1875.jpg"
 ---
 

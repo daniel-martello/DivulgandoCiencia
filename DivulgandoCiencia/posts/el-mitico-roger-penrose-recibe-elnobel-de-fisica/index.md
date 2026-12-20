@@ -1,8 +1,10 @@
 ---
 title: "El Mítico Roger Penrose recibe el Nobel de Física"
 date: 2020-10-06
-categories: 
-  - "ciencia"
+categories:
+  - "fisica"
+  - "cosmologia"
+  - "noticias"
 coverImage: "img_1908.jpg"
 ---
 

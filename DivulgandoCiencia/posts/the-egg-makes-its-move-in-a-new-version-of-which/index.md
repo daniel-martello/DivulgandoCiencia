@@ -3,8 +3,8 @@ aliases:
   - "/the-egg-makes-its-move-in-a-new-version-of-which-came-first-the-chicken-or-the-egg-krulwich-wonders-npr/"
 title: "Primero fue el huevo"
 date: 2018-10-25
-categories: 
-  - "ciencia"
+categories:
+  - "biologia-y-salud"
   - "noticias"
 coverImage: "5E65E457-871C-4AF2-B3A7-6625F1430DAA.jpeg"
 ---

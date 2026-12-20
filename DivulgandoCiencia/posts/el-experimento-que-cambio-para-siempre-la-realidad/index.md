@@ -1,10 +1,10 @@
 ---
 title: "El experimento que cambió para siempre nuestra percepción de la realidad física"
 date: 2019-02-23
-categories: 
-  - "ciencia"
+categories:
   - "mecanica-cuantica"
-  - "publicaciones"
+  - "fisica"
+  - "filosofia-de-la-ciencia"
 coverImage: "39D84591-79B8-426A-9527-2A2B891D5FBD.jpeg"
 ---
 

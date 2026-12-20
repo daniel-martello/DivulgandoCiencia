@@ -1,8 +1,9 @@
 ---
 title: "La gran 'estafa' de la dieta vegana"
 date: 2024-02-15
-categories: 
-  - "ciencia"
+categories:
+  - "biologia-y-salud"
+  - "energia-y-clima"
 coverImage: "image-1.png"
 ---
 

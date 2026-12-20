@@ -1,9 +1,9 @@
 ---
 title: "Una solución a la Paradoja de Fermi"
 date: 2020-10-24
-categories: 
+categories:
   - "astrobiologia"
-  - "ciencia"
+  - "astronomia"
 coverImage: "img_1917-1.jpg"
 ---
 

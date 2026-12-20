@@ -3,8 +3,9 @@ aliases:
   - "/2452-2/"
 title: "Es el SARS-CoV-2 un virus diseñado en laboratorio?"
 date: 2020-04-01
-categories: 
-  - "ciencia"
+categories:
+  - "biologia-y-salud"
+  - "noticias"
 coverImage: "img_5556.jpg"
 ---
 

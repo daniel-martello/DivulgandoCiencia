@@ -1,8 +1,9 @@
 ---
 title: "Entendiendo la expansión del universo"
 date: 2022-05-09
-categories: 
-  - "ciencia"
+categories:
+  - "cosmologia"
+  - "fisica"
 coverImage: "Captura-de-pantalla-2022-05-08-223038.jpg"
 ---
 

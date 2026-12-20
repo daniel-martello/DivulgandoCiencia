@@ -1,8 +1,9 @@
 ---
 title: "¿Estamos solos en el Universo?"
 date: 2024-12-30
-categories: 
-  - "ciencia"
+categories:
+  - "astrobiologia"
+  - "astronomia"
 coverImage: "imagen.png"
 ---
 

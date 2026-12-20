@@ -3,11 +3,10 @@ aliases:
   - "/atomos-del-espacio-y-del-tiempo-investigacion-y-ciencia-investigacion-y-ciencia/"
 title: "Átomos de espacio y tiempo"
 date: 2010-08-23
-categories: 
-  - "ciencia"
-  - "gravedad-cuantica-de-lazos"
-  - "noticias"
-  - "publicaciones"
+categories:
+  - "teorias-del-todo"
+  - "fisica"
+  - "mecanica-cuantica"
 coverImage: "2640D73F-9860-471D-9FEA-214E3238506E.jpeg"
 ---
 

@@ -1,10 +1,10 @@
 ---
 title: "Filosofía de la Mecánica Cuántica"
 date: 2019-12-01
-categories: 
-  - "ciencia"
+categories:
   - "mecanica-cuantica"
-  - "publicaciones"
+  - "filosofia-de-la-ciencia"
+  - "fisica"
 coverImage: "img_0960.jpg"
 ---
 

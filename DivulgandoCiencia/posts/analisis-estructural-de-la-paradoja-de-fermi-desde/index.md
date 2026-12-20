@@ -3,8 +3,10 @@ aliases:
   - "/analisis-estructural-de-la-paradoja-de-fermi-desde-la-astrobiologia-y-el-tiempo-cosmico/"
 title: "Análisis estructural de la Paradoja de Fermi desde la astrobiología y el tiempo cósmico"
 date: 2025-05-16
-categories: 
-  - "ciencia"
+categories:
+  - "astrobiologia"
+  - "astronomia"
+  - "filosofia-de-la-ciencia"
 coverImage: "drake-equation.jpg"
 ---
 

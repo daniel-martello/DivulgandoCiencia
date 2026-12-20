@@ -3,10 +3,9 @@ aliases:
   - "/la-expansion-del-universo-y-su-estructura-a-gran-escala/"
 title: "Origen del universo - Cap 3: La expansión del universo y su estructura a gran escala"
 date: 2016-10-22
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
-  - "publicaciones"
+  - "astronomia"
 coverImage: "48104C6C-A85B-47AA-BDC2-76655D11DB28.jpeg"
 ---
 

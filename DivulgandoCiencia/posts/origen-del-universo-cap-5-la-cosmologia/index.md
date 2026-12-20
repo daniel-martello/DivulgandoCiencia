@@ -4,10 +4,9 @@ aliases:
   - "/1474-2/"
 title: "Origen del universo - Cap 5: La cosmología inflacionaria"
 date: 2016-10-24
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
-  - "publicaciones"
+  - "fisica"
 coverImage: "48104C6C-A85B-47AA-BDC2-76655D11DB28.jpeg"
 ---
 

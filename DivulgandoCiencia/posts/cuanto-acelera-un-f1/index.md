@@ -1,9 +1,9 @@
 ---
 title: "La aceleración de un F1"
 date: 2017-07-30
-categories: 
+categories:
   - "automoviles"
-  - "publicaciones"
+  - "fisica"
 coverImage: "5E3278E4-EC00-426B-B4BA-4C30626011B4.jpeg"
 ---
 

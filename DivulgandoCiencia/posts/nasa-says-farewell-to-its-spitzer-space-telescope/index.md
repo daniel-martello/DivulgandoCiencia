@@ -3,8 +3,10 @@ aliases:
   - "/nasa-says-farewell-to-its-spitzer-space-telescope-los-angeles-times/"
 title: "La NASA despide al Telescopio Espacial Spitzer"
 date: 2020-01-26
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "astronomia"
+  - "noticias"
 coverImage: "img_1721.png"
 ---
 

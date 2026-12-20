@@ -1,10 +1,10 @@
 ---
 title: "Misión Espacial TESS para búsqueda de Exoplanetas"
 date: 2018-05-07
-categories: 
+categories:
+  - "exploracion-espacial"
   - "astrobiologia"
   - "astronomia"
-  - "ciencia"
 coverImage: "tess-mit_image.jpg"
 ---
 

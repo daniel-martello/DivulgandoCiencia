@@ -3,8 +3,10 @@ aliases:
   - "/anatomia-de-una-funcion-hash-el-secreto-de-la-irreversibilidad-criptografica/"
 title: "Anatomía de una Función Hash: El Secreto de la Irreversibilidad Criptográfica"
 date: 2025-06-22
-categories: 
-  - "ciencia"
+categories:
+  - "criptografia-y-seguridad"
+  - "matematicas"
+  - "tecnologia"
 coverImage: "Sin-titulo.png"
 ---
 

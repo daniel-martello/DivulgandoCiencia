@@ -3,9 +3,9 @@ aliases:
   - "/pseudo-ciencias-y-el-limite-de-lo-fisicamente-posible-basado-en-el-libro-el-gran-cuadro-de-sean-carroll/"
 title: "Pseudo ciencias y como podemos estar seguros de lo que sabemos"
 date: 2017-10-08
-categories: 
-  - "ciencia"
-  - "publicaciones"
+categories:
+  - "filosofia-de-la-ciencia"
+  - "fisica"
 ---
 
 Quien no se ha sentido fascinado por los poderes sobrenaturales que poseen los superhéroes de cómics o personajes ficticios de series televisivas? Yo reconozco que si. Y mi superpoder favorito era la tele transportación. Pero hay muchos más: percepción extrasensorial, telequinesis, clarividencia, precognicion, etc.   

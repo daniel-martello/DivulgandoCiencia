@@ -3,9 +3,10 @@ aliases:
   - "/el-universo-tiene-diez-veces-mas-galaxias-de-las-que-se-pensaba-scientific-american-espanol/"
 title: "El universo tiene diez veces más galaxias de las que se pensaba"
 date: 2017-10-14
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
+  - "astronomia"
+  - "noticias"
 coverImage: "6AD753FA-306B-46A1-8CF7-CD928D152B41.jpeg"
 ---
 

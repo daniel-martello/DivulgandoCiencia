@@ -3,9 +3,9 @@ aliases:
   - "/voyager-2-has-finally-entered-interstellar-space-more-than-40-years-after-its-launch-mit-technology-review/"
 title: "El Voyager 2 finalmente entró en el espacio interestelar luego de más de 40 años de haber sido lanzado."
 date: 2018-12-10
-categories: 
+categories:
+  - "exploracion-espacial"
   - "astronomia"
-  - "ciencia"
   - "noticias"
 coverImage: "BFE2E572-E096-4777-9639-59C326048AE3.jpeg"
 ---

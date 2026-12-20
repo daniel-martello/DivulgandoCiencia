@@ -1,12 +1,10 @@
 ---
 title: "Conciencia cuántica"
 date: 2018-04-04
-categories: 
-  - "ciencia"
-  - "mecanica-cuantica"
+categories:
   - "neurociencia"
-  - "noticias"
-  - "publicaciones"
+  - "mecanica-cuantica"
+  - "filosofia-de-la-ciencia"
 coverImage: "B53396E9-5219-4BF8-9A1A-9F096A516DB9.jpeg"
 ---
 

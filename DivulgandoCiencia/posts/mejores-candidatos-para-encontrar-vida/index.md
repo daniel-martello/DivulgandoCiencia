@@ -3,10 +3,9 @@ aliases:
   - "/mejores-candidatos-para-encontrar-vida-extraterrestre-en-nuestro-sistema-solar/"
 title: "Los 3 mejores candidatos para encontrar vida extraterrestre en nuestro sistema solar"
 date: 2018-12-02
-categories: 
+categories:
   - "astrobiologia"
   - "astronomia"
-  - "ciencia"
 coverImage: "imagen-7-1-1.jpg"
 ---
 

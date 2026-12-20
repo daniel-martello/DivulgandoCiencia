@@ -3,7 +3,9 @@ aliases:
   - "/volviendo-a-titan-la-luna-mas-interesante-del-sistema-solar-en-busca-de-vida-alienigena/"
 title: "Volviendo a Titán, la luna más interesante del sistema solar en, en busca de vida alienigena"
 date: 2019-06-29
-categories: 
+categories:
+  - "exploracion-espacial"
+  - "astrobiologia"
   - "astronomia"
 coverImage: "img_1491.jpg"
 ---

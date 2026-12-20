@@ -1,8 +1,9 @@
 ---
 title: "Los cuerpos mas brillantes del cielo nocturno"
 date: 2020-06-29
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "observacion-del-cielo"
 coverImage: "yourguidetos.jpg"
 ---
 

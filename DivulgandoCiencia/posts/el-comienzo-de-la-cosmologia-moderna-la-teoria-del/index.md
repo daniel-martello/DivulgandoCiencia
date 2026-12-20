@@ -3,10 +3,10 @@ aliases:
   - "/el-comienzo-de-la-cosmologia-moderna-la-teoria-del-big-bang-en-su-concepcion-inicial/"
 title: "Origen del universo - Cap 1: La teoría del Big-Bang (en su concepción inicial)"
 date: 2016-10-22
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
-  - "publicaciones"
+  - "fisica"
+  - "historia-de-la-ciencia"
 coverImage: "48104C6C-A85B-47AA-BDC2-76655D11DB28.jpeg"
 ---
 

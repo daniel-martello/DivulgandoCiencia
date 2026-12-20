@@ -1,8 +1,10 @@
 ---
 title: "En que se diferencia DeepSeek-R1 de otros LLMs"
 date: 2025-01-31
-categories: 
-  - "ciencia"
+categories:
+  - "inteligencia-artificial"
+  - "tecnologia"
+  - "noticias"
 coverImage: "DSvsCGPT.jpg"
 ---
 

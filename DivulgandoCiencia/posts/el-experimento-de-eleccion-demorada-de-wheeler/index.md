@@ -3,8 +3,10 @@ aliases:
   - "/el-experimento-de-eleccion-demorada-de-wheeler-1978/"
 title: "El Experimento de Eleccion Demorada de Wheeler, 1978"
 date: 2024-02-12
-categories: 
-  - "ciencia"
+categories:
+  - "mecanica-cuantica"
+  - "fisica"
+  - "historia-de-la-ciencia"
 coverImage: "Wheelers-delayed-choice-experiment.jpg"
 ---
 

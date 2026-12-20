@@ -1,8 +1,9 @@
 ---
 title: "De animales a dioses - Yuval Noah Harari (2011)"
 date: 2018-02-18
-categories: 
+categories:
   - "analisis-de-libros"
+  - "historia-de-la-ciencia"
 coverImage: "779F8D60-D93A-4F1A-957C-857E8063DD0B.jpeg"
 ---
 

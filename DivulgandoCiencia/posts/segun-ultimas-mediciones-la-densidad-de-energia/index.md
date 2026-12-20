@@ -4,8 +4,7 @@ aliases:
   - "/27-february-2019-1524/"
 title: "Según últimas mediciones, la densidad de energía oscura parecería haber sido menor en el pasado"
 date: 2019-02-05
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
   - "noticias"
 coverImage: "4BA5CCB3-F944-4FED-B91E-3A02D022BB65.jpeg"

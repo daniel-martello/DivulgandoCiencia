@@ -3,10 +3,9 @@ aliases:
   - "/los-mundos-alienigenas-con-mas-potencial-para-la-vida/"
 title: "Los mundos alienigenas con más potencial para la vida"
 date: 2012-05-13
-categories: 
+categories:
   - "astrobiologia"
   - "astronomia"
-  - "ciencia"
 coverImage: "a.jpg"
 ---
 

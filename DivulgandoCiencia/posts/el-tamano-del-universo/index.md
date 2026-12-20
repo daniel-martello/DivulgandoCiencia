@@ -1,10 +1,9 @@
 ---
 title: "Origen del universo - Cap 4: El tamaño del universo"
 date: 2016-10-23
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
-  - "publicaciones"
+  - "astronomia"
 coverImage: "48104C6C-A85B-47AA-BDC2-76655D11DB28.jpeg"
 ---
 

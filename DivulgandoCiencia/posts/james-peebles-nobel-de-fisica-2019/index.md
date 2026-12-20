@@ -1,8 +1,10 @@
 ---
 title: "James Peebles compartió el premio Nobel de Física 2019 con la dupla suiza Michel Mayor y Didier Queloz"
 date: 2019-10-08
-categories: 
-  - "ciencia"
+categories:
+  - "cosmologia"
+  - "astrobiologia"
+  - "noticias"
 coverImage: "img_1124.jpg"
 ---
 

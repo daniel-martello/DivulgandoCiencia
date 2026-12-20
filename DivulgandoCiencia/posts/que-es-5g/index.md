@@ -1,10 +1,9 @@
 ---
 title: "¿Que es 5G?"
 date: 2019-01-08
-categories: 
-  - "publicaciones"
-  - "tecnologia"
+categories:
   - "telecomunicaciones"
+  - "tecnologia"
 coverImage: "A9F9837D-D4F5-4EA9-AF5B-3C1A2F20B463.jpeg"
 ---
 

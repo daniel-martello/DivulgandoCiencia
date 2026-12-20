@@ -4,10 +4,10 @@ aliases:
   - "/eee/"
 title: "El universo se bifurca continuamente en infinitas copias"
 date: 2019-11-05
-categories: 
-  - "ciencia"
+categories:
   - "mecanica-cuantica"
-  - "publicaciones"
+  - "fisica"
+  - "filosofia-de-la-ciencia"
 coverImage: "img_0929.jpg"
 ---
 

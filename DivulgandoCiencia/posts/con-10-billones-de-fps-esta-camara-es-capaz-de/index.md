@@ -3,10 +3,11 @@ aliases:
   - "/con-10-billones-de-fps-esta-camara-es-capaz-de-capturar-la-luz-a-camara-lenta/"
 title: "Con 10 billones de fotos por segundo, esta cámara es capaz de capturar la luz en cámara lenta"
 date: 2018-10-15
-categories: 
-  - "ciencia"
-  - "noticias"
+categories:
   - "tecnologia"
+  - "fotografia"
+  - "fisica"
+  - "noticias"
 coverImage: "CCFAB328-476C-4D78-B89B-CAC7D0FD74D0.jpeg"
 ---
 

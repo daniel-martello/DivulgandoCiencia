@@ -2,9 +2,9 @@
 destacado: true
 title: "¿Que es una teoría científica?"
 date: 2019-01-05
-categories: 
-  - "ciencia"
-  - "publicaciones"
+categories:
+  - "filosofia-de-la-ciencia"
+  - "fisica"
 coverImage: "02825E66-FA31-4712-890B-91186104E4DF.jpeg"
 ---
 

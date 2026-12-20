@@ -3,8 +3,7 @@ aliases:
   - "/i-found-this-webpage/"
 title: "Modelo cosmológico actual en jaque"
 date: 2019-04-28
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
   - "noticias"
 coverImage: "6EF90F69-648C-4A07-B5B8-04DAF3A9D09A.jpeg"

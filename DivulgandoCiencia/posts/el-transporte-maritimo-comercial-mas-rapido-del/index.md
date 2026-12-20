@@ -3,9 +3,9 @@ aliases:
   - "/el-transporte-maritimo-comercial-mas-rapido-del-planeta/"
 title: "El transporte marítimo comercial más rápido del planeta"
 date: 2016-12-09
-categories: 
-  - "noticias"
+categories:
   - "tecnologia"
+  - "noticias"
 coverImage: "68CA4111-AF81-49B8-8ED0-934994C26DD9.jpeg"
 ---
 

@@ -3,8 +3,9 @@ aliases:
   - "/physicists-see-new-difference-between-matter-and-antimatter/"
 title: "Descubren una nueva diferencia entre materia y antimateria"
 date: 2019-03-24
-categories: 
-  - "ciencia"
+categories:
+  - "fisica"
+  - "cosmologia"
   - "noticias"
 coverImage: "16EE22EB-BBD5-4A54-A293-3F0938E5048A.jpeg"
 ---

@@ -1,10 +1,9 @@
 ---
 title: "Los 10 exoplanetas más parecidos a la Tierra (2024)"
 date: 2020-05-25
-categories: 
+categories:
   - "astrobiologia"
   - "astronomia"
-  - "ciencia"
 coverImage: "HEC_All_Distance.jpeg"
 ---
 

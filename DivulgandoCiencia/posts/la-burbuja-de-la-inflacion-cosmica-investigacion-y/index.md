@@ -3,8 +3,9 @@ aliases:
   - "/la-burbuja-de-la-inflacion-cosmica-investigacion-y-ciencia-investigacion-y-ciencia/"
 title: "La burbuja de la inflación cósmica"
 date: 2017-05-06
-categories: 
-  - "ciencia"
+categories:
+  - "cosmologia"
+  - "filosofia-de-la-ciencia"
 coverImage: "D0A1F683-CDAD-478A-AAB2-99E16492C4F8.jpeg"
 ---
 

@@ -3,11 +3,10 @@ aliases:
   - "/el-paisaje-de-la-teoria-de-cuerdas-investigacion-y-ciencia-investigacion-y-ciencia/"
 title: "El paisaje de la teoría de cuerdas"
 date: 2010-05-16
-categories: 
-  - "ciencia"
-  - "noticias"
-  - "publicaciones"
-  - "teoria-de-cuerdas-teoria-m"
+categories:
+  - "teorias-del-todo"
+  - "fisica"
+  - "cosmologia"
 coverImage: "1F9D7577-21CB-4A95-8BDF-7598206579D6.jpeg"
 ---
 

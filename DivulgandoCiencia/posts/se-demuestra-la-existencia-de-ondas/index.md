@@ -3,8 +3,11 @@ aliases:
   - "/se-demuestra-la-existencia-de-ondas-gravitacionales-inundando-el-universo/"
 title: "Se demuestra la existencia de ondas gravitacionales inundando el universo."
 date: 2023-06-29
-categories: 
-  - "ciencia"
+categories:
+  - "fisica"
+  - "cosmologia"
+  - "astronomia"
+  - "noticias"
 coverImage: "descargar.jpg"
 ---
 

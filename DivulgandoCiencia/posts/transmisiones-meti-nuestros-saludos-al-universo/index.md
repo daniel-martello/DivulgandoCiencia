@@ -1,8 +1,10 @@
 ---
 title: "Transmisiones METI: Nuestros saludos al Universo"
 date: 2020-06-27
-categories: 
-  - "ciencia"
+categories:
+  - "astrobiologia"
+  - "telecomunicaciones"
+  - "astronomia"
 coverImage: "img_1785-1.jpg"
 ---
 

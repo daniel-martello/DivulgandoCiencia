@@ -3,8 +3,9 @@ aliases:
   - "/the-most-embarrassing-graph-in-modern-physics-sean-carroll/"
 title: "El gráfico más vergonzoso de la física moderna por Sean Carroll"
 date: 2019-10-06
-categories: 
-  - "ciencia"
+categories:
+  - "mecanica-cuantica"
+  - "filosofia-de-la-ciencia"
 ---
 
 ![](images/img_2106-1-1.jpg)

@@ -3,10 +3,9 @@ aliases:
   - "/planck-satellite-image-maps-the-oldest-light-in-the-universe-time-com/"
 title: "La foto más antigua del universo tomada por el satélite Planck"
 date: 2014-04-20
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
-  - "noticias"
+  - "exploracion-espacial"
 coverImage: "FE4837C0-A19F-4D84-AF02-4ADC83329327.jpeg"
 ---
 

@@ -3,9 +3,9 @@ aliases:
   - "/aristarco-de-samos-250-ac-el-abuelo-olvidado-del-heliocentrismo-copernicano/"
 title: "Aristarco de Samos (280 A.C.), el abuelo olvidado del Heliocentrismo Copernicano"
 date: 2022-06-06
-categories: 
+categories:
   - "astronomia"
-  - "ciencia"
+  - "historia-de-la-ciencia"
 coverImage: "IMG_7199.jpg"
 ---
 

@@ -4,8 +4,9 @@ aliases:
   - "/27-february-2019-1520/"
 title: "Oumuamua: el inquietante objeto que vino de fuera de nuestro sistema solar y que se no parece a nada conocido"
 date: 2019-01-15
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "astrobiologia"
   - "noticias"
 coverImage: "4EED1F0E-A027-44A7-90A4-F0F22AF8EAC8.jpeg"
 ---

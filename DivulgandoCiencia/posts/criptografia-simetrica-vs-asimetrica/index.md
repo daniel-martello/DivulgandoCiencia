@@ -1,8 +1,10 @@
 ---
 title: "Criptografía: encriptación simétrica vs asimétrica"
 date: 2021-03-09
-categories: 
-  - "ciencia"
+categories:
+  - "criptografia-y-seguridad"
+  - "matematicas"
+  - "tecnologia"
 coverImage: "criptografia.jpg"
 ---
 

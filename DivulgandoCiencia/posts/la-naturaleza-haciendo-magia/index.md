@@ -1,10 +1,9 @@
 ---
 title: "La naturaleza haciendo magia"
 date: 2018-05-09
-categories: 
-  - "ciencia"
+categories:
   - "mecanica-cuantica"
-  - "publicaciones"
+  - "fisica"
 coverImage: "2A75CEF8-D377-41B1-A383-38C1EC0877CB.jpeg"
 ---
 

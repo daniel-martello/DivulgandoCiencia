@@ -1,8 +1,10 @@
 ---
 title: "Greatest Unsolved Mysteries of the Universe"
 date: 2021-02-15
-categories: 
-  - "ciencia"
+categories:
+  - "cursos"
+  - "cosmologia"
+  - "astronomia"
 coverImage: "Greatest-Unsolved-Mysteries-of-the-Unive.jpg"
 ---
 

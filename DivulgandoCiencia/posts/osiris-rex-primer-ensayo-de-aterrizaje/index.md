@@ -1,8 +1,10 @@
 ---
 title: "OSIRIS-REx primer ensayo de aterrizaje"
 date: 2020-05-04
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "astronomia"
+  - "noticias"
 ---
 
   

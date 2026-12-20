@@ -3,11 +3,9 @@ aliases:
   - "/los-dos-ingredientes-principales-del-cosmos-temas-iyc-investigacion-y-ciencia/"
 title: "Los dos ingredientes principales del cosmos son desconocidos y no pueden verse"
 date: 2016-07-20
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
-  - "noticias"
-  - "publicaciones"
+  - "fisica"
 coverImage: "944625ED-7951-4512-AC1F-4D7E0AD840CE.jpeg"
 ---
 

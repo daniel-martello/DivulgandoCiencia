@@ -3,9 +3,9 @@ aliases:
   - "/el-universo-inflacionario-investigacion-y-ciencia-investigacion-y-ciencia/"
 title: "El universo inflacionario"
 date: 2013-02-02
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
+  - "fisica"
 coverImage: "F2FFD79D-8876-4C6E-ABD8-8CFC466B8A47.jpeg"
 ---
 

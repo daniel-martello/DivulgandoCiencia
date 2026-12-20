@@ -3,11 +3,10 @@ aliases:
   - "/es-la-teoria-de-cuerdas-una-ciencia-investigacion-y-ciencia-investigacion-y-cienci-a/"
 title: "¿Es la teoría de cuerdas una teórica científica?"
 date: 2010-10-10
-categories: 
-  - "ciencia"
-  - "noticias"
-  - "publicaciones"
-  - "teoria-de-cuerdas-teoria-m"
+categories:
+  - "teorias-del-todo"
+  - "filosofia-de-la-ciencia"
+  - "fisica"
 coverImage: "AF551293-63C2-4960-9CA8-49D8CD81CAA5.jpeg"
 ---
 

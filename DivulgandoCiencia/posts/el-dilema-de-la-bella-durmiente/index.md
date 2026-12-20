@@ -1,7 +1,7 @@
 ---
 title: "El dilema de la bella durmiente"
 date: 2019-03-19
-categories: 
+categories:
   - "acertijos"
   - "matematicas"
 coverImage: "975149D2-E46C-41B1-99E2-08131B1E9B05.jpeg"

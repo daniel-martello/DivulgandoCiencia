@@ -3,8 +3,9 @@ aliases:
   - "/coronavirus-el-martillo-y-la-danza-tomas-pueyo-medium-2/"
 title: "Coronavirus: El Martillo y la Danza"
 date: 2020-03-26
-categories: 
-  - "ciencia"
+categories:
+  - "biologia-y-salud"
+  - "matematicas"
 coverImage: "img_1071-1.png"
 ---
 

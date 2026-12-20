@@ -3,8 +3,8 @@ aliases:
   - "/physicists-finally-calculated-where-the-protons-mass-comes-from-science-news/"
 title: "Físicos han calculado finalmente de dónde viene la masa de protón"
 date: 2018-12-02
-categories: 
-  - "ciencia"
+categories:
+  - "fisica"
   - "noticias"
 coverImage: "6BE82AF5-BCAA-4655-BDDD-A7F512DF92FC.jpeg"
 ---

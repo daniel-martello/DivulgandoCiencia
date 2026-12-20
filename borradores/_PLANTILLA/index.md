@@ -2,7 +2,7 @@
 title: "Título de la entrada"
 date: 2026-12-20
 categories:
-  - "ciencia"
+  - "fisica"
 coverImage: "portada.jpg"
 ---
 

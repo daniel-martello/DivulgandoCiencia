@@ -1,10 +1,9 @@
 ---
 title: "Origen del universo - Cap 2: La geometría del universo"
 date: 2016-10-22
-categories: 
-  - "ciencia"
+categories:
   - "cosmologia"
-  - "publicaciones"
+  - "matematicas"
 coverImage: "48104C6C-A85B-47AA-BDC2-76655D11DB28.jpeg"
 ---
 

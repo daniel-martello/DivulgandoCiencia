@@ -1,8 +1,9 @@
 ---
 title: "Como encontrar Exoplanetas"
 date: 2020-05-17
-categories: 
-  - "ciencia"
+categories:
+  - "astronomia"
+  - "astrobiologia"
 coverImage: "image-5.png"
 ---
 

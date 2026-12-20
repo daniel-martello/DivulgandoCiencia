@@ -3,8 +3,9 @@ aliases:
   - "/cuantos-seres-humanos-han-existido-actualidad-investigacion-y-ciencia/"
 title: "¿Cuántos seres humanos han existido?"
 date: 2019-11-05
-categories: 
-  - "ciencia"
+categories:
+  - "biologia-y-salud"
+  - "historia-de-la-ciencia"
 coverImage: "img_2110.jpg"
 ---
 

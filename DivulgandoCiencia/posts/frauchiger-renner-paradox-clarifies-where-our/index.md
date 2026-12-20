@@ -3,9 +3,9 @@ aliases:
   - "/frauchiger-renner-paradox-clarifies-where-our-views-of-reality-go-wrong-quanta-magazine/"
 title: "La paradoja Frauchiger-Renner clarifica donde nuestra visión de la realidad falla"
 date: 2019-03-03
-categories: 
-  - "ciencia"
+categories:
   - "mecanica-cuantica"
+  - "filosofia-de-la-ciencia"
   - "noticias"
 coverImage: "639378A3-E010-43BA-A163-ADB32446AF9F.jpeg"
 ---

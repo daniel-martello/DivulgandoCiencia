@@ -1,8 +1,10 @@
 ---
 title: "Como viajar a otro planeta"
 date: 2020-07-29
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "fisica"
+  - "astronomia"
 coverImage: "img_7825.jpg"
 ---
 

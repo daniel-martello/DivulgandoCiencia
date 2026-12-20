@@ -1,8 +1,11 @@
 ---
 title: "China marca el paso hacia la Fusión Nuclear"
 date: 2020-11-14
-categories: 
-  - "ciencia"
+categories:
+  - "energia-y-clima"
+  - "fisica"
+  - "tecnologia"
+  - "noticias"
 coverImage: "thehl2mtokam.jpg"
 ---
 

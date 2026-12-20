@@ -1,8 +1,10 @@
 ---
 title: "Los 4 telescopios espaciales de los próxima década"
 date: 2020-06-15
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "astronomia"
+  - "astrobiologia"
 coverImage: "ssasa.jpg"
 ---
 

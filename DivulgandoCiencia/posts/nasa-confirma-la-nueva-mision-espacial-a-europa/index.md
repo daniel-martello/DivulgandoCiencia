@@ -3,8 +3,10 @@ aliases:
   - "/nasa-confirma-la-nueva-mision-espacial-a-europa-para-el-2020/"
 title: "NASA confirma la nueva Misión Espacial a Europa para el 2025"
 date: 2019-08-24
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "astrobiologia"
+  - "noticias"
 ---
 
 Un mundo oceánico helado en nuestro sistema solar que podría decirnos más sobre el potencial de vida en otros mundos se está enfocando con la confirmación de la próxima fase de la misión Europa Clipper. La decisión permite que la misión avance hasta la finalización del diseño final, seguida de la construcción y prueba de toda la nave espacial y la carga útil científica.

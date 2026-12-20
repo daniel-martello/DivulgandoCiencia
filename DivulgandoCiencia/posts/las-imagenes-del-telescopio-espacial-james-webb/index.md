@@ -3,8 +3,10 @@ aliases:
   - "/las-imagenes-del-telescopio-espacial-james-webb-cuestionan-las-teorias-sobre-la-evolucion-del-universo/"
 title: "Las imágenes del telescopio espacial James Webb cuestionan las teorías sobre la evolución del universo"
 date: 2023-04-14
-categories: 
-  - "ciencia"
+categories:
+  - "cosmologia"
+  - "exploracion-espacial"
+  - "noticias"
 coverImage: "Sin-titulo.png"
 ---
 

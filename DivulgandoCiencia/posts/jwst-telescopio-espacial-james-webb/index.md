@@ -1,8 +1,9 @@
 ---
 title: "JWST: Telescopio Espacial James Webb"
 date: 2020-06-13
-categories: 
-  - "ciencia"
+categories:
+  - "exploracion-espacial"
+  - "astronomia"
 coverImage: "img_1700.jpg"
 ---
 
