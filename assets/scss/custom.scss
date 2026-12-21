@@ -66,3 +66,12 @@
         }
     }
 }
+
+/* 6. Imágenes con epígrafe (<figure>): el tema las estiraba hasta el borde
+      de la tarjeta y se recortaban a los costados. Ahora quedan del mismo
+      ancho que el texto y se ven enteras. */
+.article-content figure {
+    margin-left: 0;
+    margin-right: 0;
+    width: 100%;
+}
