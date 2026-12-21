@@ -6,7 +6,7 @@ lastmod: 2026-12-20
 categories:
   - "astrobiologia"
   - "astronomia"
-coverImage: "tipos-de-planetas-2026.png"
+coverImage: "portada-planetas-playa.png"
 ---
 
 Según la NASA, a diciembre de 2026 hay 6488 exoplanetas confirmados: 2242 (34,6%) son gaseosos del tipo Neptuno, 2185 (33,7%) son gigantes gaseosos y 1831 (28,2%) son Super Tierras. Solo 223 (3,4%) son estrictamente similares a la Tierra (terrestres), y de otros 7 todavía no se sabe de qué tipo son.
