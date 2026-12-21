@@ -1,38 +1,41 @@
 ---
 destacado: true
-title: "Listado de Exoplanetas confirmados a marzo de 2024: 5600. Solo unos 200 (3,5%) son similares a la Tierra"
+title: "Listado de Exoplanetas confirmados a diciembre de 2026: 6488. Solo 223 (3,4%) son similares a la Tierra"
 date: 2022-06-16
+lastmod: 2026-12-20
 categories:
   - "astrobiologia"
   - "astronomia"
-coverImage: "Anotación-2020-05-16-233353-2.jpg"
+coverImage: "tipos-de-planetas-2026.png"
 ---
 
-Según la NASA, de un total de 5587 exoplanetas, 1913 (34%) son gaseosos del tipo Neptuno, 1780 (32%) son gigantes gaseosos, y 1689 (30%) son Super Tierras. Solo 198 (3,5%) son estrictamente similares a la Tierra. Existe una lista de más de 10 mil candidatos a confirmar.
+Según la NASA, a diciembre de 2026 hay 6488 exoplanetas confirmados: 2242 (34,6%) son gaseosos del tipo Neptuno, 2185 (33,7%) son gigantes gaseosos y 1831 (28,2%) son Super Tierras. Solo 223 (3,4%) son estrictamente similares a la Tierra (terrestres), y de otros 7 todavía no se sabe de qué tipo son.
 
-Alrededor del 75% ha sido descubierto por el método del tránsito, algo más del 19% por el método de la velocidad radial. Solo el 3,8% han sido descubierto por el método de micro lente gravitacional apenas 19 exoplanetas han sido descubiertos por imagen directa (1,2%).
+![](images/tipos-de-planetas-2026.png)
 
-![](images/image-4-1024x534.png)
+Si miramos los planetas a los que se les pudo medir o estimar la masa y el período orbital (unos 6080), casi el 79% (4776) fue descubierto por el método del tránsito y casi el 20% (1196) por el método de la velocidad radial. Apenas 25 fueron descubiertos por imagen directa, 12 por micro lente gravitacional y 7 midiendo el pulso de un púlsar.
+
+![](images/censo-exoplanetas-2026.png)
 
 [https://exoplanets.nasa.gov/](https://exoplanets.nasa.gov/)
 
-Por su parte, la espacial europea publica 5638 exoplanetas descubiertos,
+Por su parte, la Enciclopedia de los Planetas Extrasolares, de origen europeo, lista 8771 objetos extrasolares (no solo planetas: también incluye otros cuerpos, como enanas marrones).
 
 [La Enciclopedia de los Planetas Extrasolares (exoplanet.eu)](http://exoplanet.eu/)
 
 ## Listado de Exoplanetas potencialmente habitables
 
-Según el catálogo de Mundos Habitables de la Universidad de Puerto Rico (febrero 2024), solo 69 exoplanetas reúnen las condiciones de habitabilidad de los cuales 29 de ellos serian del tipo rocoso similares en tamaño a la tierra y capaces de sostener agua líquida en superficie.
+Según el catálogo de Mundos Habitables de la Universidad de Puerto Rico (última actualización: marzo de 2024), solo 70 exoplanetas reúnen las condiciones de habitabilidad, de los cuales 29 serían del tipo rocoso, similares en tamaño a la Tierra y capaces de sostener agua líquida en su superficie.
 
-## Los 31 exoplanetas más similares a la Tierra
+## Los 29 exoplanetas más similares a la Tierra
 
 <figure>
 
-![](images/image-6-1024x576.png)
+![](images/mundos-habitables-phl.png)
 
 <figcaption>
 
-Lista de los 31 exoplanetas con más probabilidades de tener una composición rocosa y mantener el agua líquida superficial (radio de 0.5 a 1.6 radios terrestres y masa de 0.1 a 3 masas terrestres
+Los 29 exoplanetas con más probabilidades de tener una composición rocosa y mantener agua líquida en su superficie, ordenados por distancia a la Tierra (en años luz). La Tierra y Marte aparecen como escala.
 
 </figcaption>
 
@@ -40,8 +43,6 @@ Lista de los 31 exoplanetas con más probabilidades de tener una composición ro
 
 ## Lista de los 20 exoplanetas más similares a la Tierra y sus características
 
-![](images/image-7-1024x418.png)
+![](images/tabla-20-mas-similares-phl.png)
 
 [PHL @ UPR Arecibo - Habitable Worlds Catalog](https://phl.upr.edu/hwc)
-
-[Astrobiología](https://divulgando-ciencia.blog/category/astrobiologia/), [Astronomía](https://divulgando-ciencia.blog/category/astronomia/), [Ciencia](https://divulgando-ciencia.blog/category/ciencia/)
