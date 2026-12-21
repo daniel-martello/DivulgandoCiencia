@@ -1,0 +1,40 @@
+{{/* Copia del render-image del tema Stack, con un cambio: las imágenes de
+     al menos 500 px de ancho y 150 px de alto llevan la clase "img-ancha"
+     para estirarse al ancho del texto,
+     hasta 1,5 veces su tamaño (ver custom.scss, punto 7). Las chicas
+     y las tiras finas (fórmulas, íconos) quedan en su tamaño. */}}
+{{- $image := partial "helper/image" (dict "Resources" .Page.Resources "Image" .Destination "Context" .Page) -}}
+{{- $alt := .PlainText | safeHTML -}}
+{{- $title := .Title | markdownify -}}
+
+{{/* There are some types of images that don't have width and height attributes, such as SVG */}}
+{{- $galleryImage := and $image.Height $image.Width -}}
+
+{{- $ancha := and (ge (int (or $image.Width 0)) 500) (ge (int (or $image.Height 0)) 150) -}}
+{{- $attributes := dict -}}
+{{- if $ancha -}}
+    {{/* Se agranda como mucho una vez y media su tamaño, para que no se pixele. */}}
+    {{- $attributes = dict "style" (printf "max-width: %dpx" (div (mul (int $image.Width) 3) 2)) -}}
+{{- end -}}
+{{- if $galleryImage -}}
+    {{- $attributes = merge $attributes (dict 
+        "data-flex-grow" (div (mul $image.Width 100) $image.Height) 
+        "data-flex-basis" (printf "%dpx" (div (mul $image.Width 240) $image.Height))
+    ) -}}
+{{- end -}}
+
+{{ partial "helper/responsive-image" (dict 
+    "Resource" $image.Resource
+    "Widths" (cond .Page.Site.Params.ImageProcessing.Content.Enabled .Page.Site.Params.ImageProcessing.Content.Widths nil)
+    "Attributes" (merge $attributes (dict 
+        "src" $image.Permalink
+        "width" $image.Width
+        "height" $image.Height
+        "alt" $alt
+        "title" $title
+        "data-title-escaped" ($title | htmlEscape)
+        "class" (delimit (slice (cond $galleryImage "gallery-image" "") (cond $ancha "img-ancha" "")) " ")
+        "loading" "lazy"
+        "sizes" "(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px"
+    ))
+) }}

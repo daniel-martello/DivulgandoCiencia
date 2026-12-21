@@ -75,3 +75,11 @@
     margin-right: 0;
     width: 100%;
 }
+
+/* 7. Todas las imágenes medianas y grandes con el mismo ancho que el texto.
+      Las de menos de 500 px de ancho o 150 px de alto (fórmulas, íconos)
+      no se agrandan, y ninguna crece más de 1,5 veces, para que no se pixelen. La clase la pone layouts/_markup/render-image.html. */
+.article-content img.img-ancha {
+    width: 100%;
+    height: auto;
+}
