@@ -1,5 +1,5 @@
 ---
-title: "Los 10 exoplanetas más parecidos a la Tierra"
+title: "Los 10 exoplanetas más parecidos a la Tierra (dic 2026)"
 date: 2020-05-25
 lastmod: 2026-12-21
 categories:
@@ -10,7 +10,7 @@ coverImage: "mundos-habitables-phl.png"
 
 ¿Cuáles son los planetas fuera del sistema solar que más se parecen a la Tierra? Para responderlo, el Laboratorio de Habitabilidad Planetaria (PHL) de la Universidad de Puerto Rico usa el **Índice de Similitud con la Tierra (ESI)**: un número entre 0 y 1 que compara el tamaño, la masa y la cantidad de luz que recibe cada planeta con los de la Tierra. Un ESI de 1 sería un gemelo perfecto de nuestro planeta.
 
-Este listado sigue el Catálogo de Mundos Habitables del PHL (actualizado por última vez en marzo de 2024). La imagen de portada muestra los 29 más prometedores ordenados por distancia (la Tierra y Marte aparecen como escala). Y estos son los 20 más parecidos a la Tierra según el ESI:
+Este listado sigue el Catálogo de Mundos Habitables del PHL, consultado en diciembre de 2026. La imagen de portada muestra los 29 exoplanetas más prometedores ordenados por distancia, más la Tierra y Marte como escala (31 mundos en total). Y estos son los 20 más parecidos a la Tierra según el ESI:
 
 ![](images/tabla-20-mas-similares-phl.png)
 
