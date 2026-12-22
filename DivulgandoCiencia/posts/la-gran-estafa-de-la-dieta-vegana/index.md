@@ -86,7 +86,7 @@ Para Buxton, es una señal de que como sociedad estamos repensando cómo una die
 
 **Si tiene la sensación persistente de que la carne, los huevos y los lácteos son malos para usted, es posible que esté sufriendo resaca por la demonización del colesterol en la década de 1950. Hoy en día, los huevos y los lácteos con moderación se consideran parte de una dieta saludable, pero el daño reputacional de la carne roja persiste, a pesar de que no hay estudios que demuestren de manera concluyente que sea mala para nuestra salud.**
 
-“La carne roja se mezcla con la carne procesada, lo que según algunos estudios es perjudicial. Sin embargo, **estudios recientes en Annals of Internal Medicine \[2019\], que realizaron un meta análisis de todo el conjunto de investigaciones, concluyeron que no había evidencia suficiente para recomendar un consumo reducido de carne roja o procesada**”, dice Buxton.
+“La carne roja se mezcla con la carne procesada, lo que según algunos estudios es perjudicial. Sin embargo, **estudios recientes en Annals of Internal Medicine [2019], que realizaron un meta análisis de todo el conjunto de investigaciones, concluyeron que no había evidencia suficiente para recomendar un consumo reducido de carne roja o procesada**”, dice Buxton.
 
 **Ha habido varias críticas al informe de la OMS sobre el cáncer (2015), que es responsable de la noción de que comer carne procesada causa cáncer, incluida una de un miembro del comité que elaboró el informe, que consideró que no estaba basado en evidencia**.
 
