@@ -1,12 +1,12 @@
 ---
-title: "Los 4 telescopios espaciales de la próxima década"
+title: Los 4 telescopios espaciales de la próxima década que NO SE CONCRETARON
 date: 2020-06-15
 lastmod: 2026-12-22
 categories:
-  - "exploracion-espacial"
-  - "astronomia"
-  - "astrobiologia"
-coverImage: "ssasa.jpg"
+  - exploracion-espacial
+  - astronomia
+  - astrobiologia
+coverImage: ssasa.jpg
 aliases:
   - /telescopio-espacial-habex/
 ---
