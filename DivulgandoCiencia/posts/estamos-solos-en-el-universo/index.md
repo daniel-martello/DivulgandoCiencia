@@ -15,7 +15,7 @@ Y sin embargo, la humanidad todavía sólo es consciente de una civilización in
 
 Durante la década de 1950, la idea de usar radioastronomía para buscar señales de origen extraterrestre fue extendiéndose cada vez más dentro de la comunidad científica. La idea de escuchar las comunicaciones radioeléctricas extraterrestres había sido sugerida desde finales del siglo XIX (por Nikolai Tesla), pero estos esfuerzos se ocupaban en ese entonces solo en buscar signos de vida en Marte.
 
-![](images/drake-frank-at-board-540px.jpg)
+![Frank Drake y su ecuación](images/frank-drake.jpg)
 
 En septiembre de 1959, Giuseppe Cocconi y Philip Morrison (que eran profesores de física en la Universidad de Cornell en ese momento) publicaron un artículo en la revista Nature con el título “Buscando comunicaciones interestelares”. En él, argumentaron que los radiotelescopios se habían vuelto lo suficientemente sensibles como para poder captar transmisiones que se transmiten desde otros sistemas estelares.
 
@@ -23,7 +23,7 @@ Específicamente, argumentaron que estos mensajes podrían transmitirse a una lo
 
 Siete meses más tarde, el 8 de abril de 1960, Frank Drake hizo la primera búsqueda sistemática SETI en el Observatorio Nacional de Radioastronomía en Green Bank, Virginia Occidental. Conocido como Proyecto Ozma, esta búsqueda utilizo la antena de plato de 25 metros del observatorio para monitorear a Epsilon Eridani y Tau Ceti , dos estrellas cercanas similares al Sol, a frecuencias cercanas a 21 cm durante seis horas al día, entre abril y julio de 1960.
 
-![](images/Howard_E._Tatel_Radio_Telescope_-_side.jpg)
+![Radiotelescopio Howard E. Tatel. Foto: Z22, Wikimedia Commons, CC BY-SA 4.0](images/tatel.jpg)
 
 Aunque no tuvo éxito, la búsqueda despertó el interés de la comunidad científica, Poco después, fue seguida por una reunión en las instalaciones del Banco Verde en 1961, donde se discutieron los temas del SETI y la búsqueda de señales de radio de origen extraterrestre. En preparación para esta reunión, Drake preparó la ecuación que llegaría a llevar su nombre. Como dijo de la creación de la ecuación:
 

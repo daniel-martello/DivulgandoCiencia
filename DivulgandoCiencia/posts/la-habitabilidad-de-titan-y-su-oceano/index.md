@@ -13,11 +13,11 @@ La profundidad subterránea, sin embargo, es un asunto diferente. Las mediciones
 
 <figure>
 
-![](images/PIA14445_fig1.jpg)
+![](images/titan-interior.jpg)
 
 <figcaption>
 
-Cómo podría ser el interior de Titán: La superficie y atmosfera de Titan ricas en química orgánica se apoyan en una capa de hielo. A su vez un núcleo rocoso de silicatos estaría rodado de otra capa de hielo. Y en le medio un océano global.
+Cómo podría ser el interior de Titán: La superficie y atmosfera de Titan ricas en química orgánica se apoyan en una capa de hielo. A su vez un núcleo rocoso de silicatos estaría rodado de otra capa de hielo. Y en el medio un océano global. Crédito: A. D. Fortes/UCL/STFC
 
 </figcaption>
 
@@ -27,12 +27,11 @@ Un equipo dirigido por investigadores de la NASA está tratando de comprender me
 
 <figure>
 
-![The formation of organic compounds in Titan’s atmosphere, which contribute to the hazy that obscures the surface.
-Image credit: ESA/ATG Medialab. Image credit: None](PIA17240.jpg)
+![](images/titan-neblina.jpg)
 
 <figcaption>
 
-La formación de compuestos orgánicos en la atmósfera de Titán, que contribuyen a la neblina que oscurece la superficie.  
+La formación de compuestos orgánicos en la atmósfera de Titán, que contribuyen a la neblina que oscurece la superficie. Crédito: ESA/ATG medialab  
 
 </figcaption>
 
@@ -65,11 +64,11 @@ Las investigaciones restantes del objetivo 1 implican comprender cómo se transp
 
 <figure>
 
-![](images/PIA20026.jpg)
+![](images/titan-organicos.jpg)
 
 <figcaption>
 
-Un esquema que muestra la creación, precipitación y transporte sobre la superficie de compuestos orgánicos.
+Un esquema que muestra la creación, precipitación y transporte sobre la superficie de compuestos orgánicos. Crédito: ESA
 
 </figcaption>
 
@@ -111,11 +110,11 @@ Aunque todavía no se ha detectado un criovolcanismo activo en Titán, se han id
 
 <figure>
 
-![](images/506389main_pia13695_full.jpg)
+![](images/titan-sotra.jpg)
 
 <figcaption>
 
-Una representación 3D en colores falsos de datos de radar de Cassini que muestra una característica en Titán llamada Sotra Facula, que parece ser un crio volcán inactivo.
+Una representación 3D en colores falsos de datos de radar de Cassini que muestra una característica en Titán llamada Sotra Facula, que parece ser un crio volcán inactivo. Crédito: NASA/JPL-Caltech/ASI/USGS/University of Arizona
 
 </figcaption>
 

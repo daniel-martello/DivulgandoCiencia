@@ -100,11 +100,11 @@ En otras palabras: el disco de acreción, en sentido estricto, no llega hasta el
 
 En 2019, una red de radiotelescopios distribuidos por todo el planeta, operando de manera conjunta como un único instrumento del tamaño de la Tierra, obtuvo por primera vez la imagen de un agujero negro supermasivo en el centro de la galaxia Messier 87, a unos 55 millones de años luz de distancia. El objeto posee una masa de aproximadamente 6.500 millones de veces la del Sol. La imagen no muestra el agujero negro en sí, sino la radiación emitida por el plasma caliente del disco de acreción, amplificada y distorsionada por la curvatura del espacio-tiempo.
 
-![https://images.openai.com/static-rsc-3/6BGbRWIfoE7UpZPXDiFsf5SbbcFySwaQ3vVbnOjrDpsFotVlaMrbzPtue3P1VSqVib7Se0qclrQk\_sM\_m0-SSjlbvrklKtZKLjU99dRUOfQ?purpose=fullsize&v=1](6BGbRWIfoE7UpZPXDiFsf5SbbcFySwaQ3vVbnOjrDpsFotVlaMrbzPtue3P1VSqVib7Se0qclrQk_sM_m0-SSjlbvrklKtZKLjU99dRUOfQ)
+![M87*. Crédito: Event Horizon Telescope Collaboration, CC BY 4.0](images/m87.jpg)
 
 Sabemos también que en el centro de nuestra propia galaxia existe un agujero negro supermasivo, **Sagittarius A\***. Aunque es mucho más cercano, su menor masa y su mayor variabilidad hacen más difícil obtener una imagen con el mismo nivel de detalle. Aun así, las observaciones confirman que los agujeros negros no son simples curiosidades teóricas, sino componentes reales y fundamentales de la estructura del universo.
 
-![https://images.openai.com/static-rsc-3/h6NzpOxON3lfjstzDcq4EP8uAA8wsccjBSVWIa4Psly\_JqKG0bh8WqUX1WPFZbPfJfzlIABwkpcbaNezUxRatD0Lv3ltzb5YcQnY8rJyX9w?purpose=fullsize&v=1](h6NzpOxON3lfjstzDcq4EP8uAA8wsccjBSVWIa4Psly_JqKG0bh8WqUX1WPFZbPfJfzlIABwkpcbaNezUxRatD0Lv3ltzb5YcQnY8rJyX9w)
+![Sagittarius A*. Crédito: Event Horizon Telescope Collaboration, CC BY 4.0](images/sagittarius-a.jpg)
 
 ## El principio holográfico
 

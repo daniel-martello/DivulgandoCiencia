@@ -33,7 +33,7 @@ A junio de 2020
 
 ## Pioneer 10
 
-![Ver las imágenes de origen](Pioneer10.gif)
+![Ilustración de la Pioneer 10 en Júpiter. Crédito: NASA](images/pioneer-10.jpg)
 
 Pioneer 10 fue lanzada en marzo de 1972, siendo la primera sonda que atravesó con éxito el cinturón de asteroides y que llegó hasta el planeta Júpiter, el objetivo principal de su misión, desde donde envió las mejores imágenes hasta entonces de la atmósfera del planeta. En junio de 1983 se convirtió en el primer objeto fabricado por el hombre en atravesar la orbita de Neptuno.
 
@@ -71,7 +71,7 @@ Aunque no se dirige hacia ninguna estrella en particular, la Voyager 1 pasará a
 
 La Voyager 1 lleva un disco audiovisual chapado en oro, en caso de que la nave espacial se encuentre alguna vez con formas de vida inteligentes de otros sistemas planetarios. El disco lleva imágenes de la Tierra y sus formas de vida (animales y plantas), una gama de información científica, para dar idea de tamaños y composiciones químicas. También saludos hablados de personas como el Secretario General de las Naciones Unidas y el Presidente de los Estados Unidos y un popurrí, "Sonidos de la Tierra", que incluye los sonidos de las ballenas, un bebé llorando, olas rompiendo en una costa, y una colección de música que incluye obras de Wolfgang Amadeus Mozart, Blind Willie Johnson, Chuck Berry y Valya Balkanska. Otros clásicos orientales y occidentales están incluidos, así como varias actuaciones de música indígena de todo el mundo. El registro también contiene saludos en 55 idiomas diferentes.
 
-![](images/1024px-The_Sounds_of_Earth_-_GPN-2000-001976.jpg)
+![El disco de oro de las Voyager. Crédito: NASA](images/disco-de-oro.jpg)
 
 Carl Sagan señaló que "La nave espacial se encontrará y el récord sólo se reproducirá si hay civilizaciones avanzadas de espacio en el espacio interestelar, pero el lanzamiento de esta 'botella' en el 'océano' cósmico dice algo muy esperanzador sobre la vida en este planeta."
 
