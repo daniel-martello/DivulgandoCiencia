@@ -7,4 +7,4 @@ categories:
 coverImage: "Sin-tulo-1.jpg"
 ---
 
-![](images/Sin-titulo-2-1024x855.jpg)
+![Caída de la superficie y distancia al horizonte por la curvatura de la Tierra](images/tablas-curvatura.jpg)
