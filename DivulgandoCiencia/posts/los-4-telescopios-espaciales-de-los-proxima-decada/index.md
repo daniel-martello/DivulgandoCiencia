@@ -7,6 +7,8 @@ categories:
   - "astronomia"
   - "astrobiologia"
 coverImage: "ssasa.jpg"
+aliases:
+  - /telescopio-espacial-habex/
 ---
 
 ## HabEx
