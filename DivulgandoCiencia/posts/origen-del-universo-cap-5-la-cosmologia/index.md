@@ -84,7 +84,7 @@ El siguiente link muestra una publicación conjunta entre Alan Guth y Paul Stein
 
 En 1983, Andrei Linde se da cuenta que no es necesario que el campo escalar comience en su punto más alto de energía sino que podría comenzar en punto medio de la curva. De hecho, el campo podría no tener un máximo.  
 
-![](images/3EA3273E-5924-4E7A-B9F8-F58F608BA192.jpeg)
+![Inflación caótica: el campo puede empezar en cualquier punto alto de la curva](images/curva-linde.png)
 
 Este tipo de campo tiene un vacío real al fondo de la curva pero no tiene una clara zona de falso vacío. El falso vacío ocurre en cualquier parte de la curva siempre que se encuentre en un valor lo suficientemente alto como para que el tiempo de caída permita una inflación de duración suficiente. A este proceso, Linde lo llamo Inflación caótica ya que el campo se encuentra en un estado de caos inicial provocado por las fluctuaciones cuánticas.
 
