@@ -3,6 +3,7 @@ aliases:
   - "/liquid-water-spied-deep-below-polar-ice-cap-on-mars-science-aaas/"
 title: "Se encontró agua en estado líquido debajo del hielo polar de Marte"
 date: 2018-07-26
+draft: true
 categories:
   - "astrobiologia"
   - "astronomia"

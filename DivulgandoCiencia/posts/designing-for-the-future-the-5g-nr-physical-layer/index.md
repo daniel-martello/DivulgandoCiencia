@@ -1,6 +1,7 @@
 ---
 title: "Capa física de 5G NR"
 date: 2018-07-21
+draft: true
 categories:
   - "telecomunicaciones"
   - "tecnologia"

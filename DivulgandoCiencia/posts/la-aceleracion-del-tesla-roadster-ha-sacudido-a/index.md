@@ -3,6 +3,7 @@ aliases:
   - "/la-aceleracion-del-tesla-roadster-ha-sacudido-a-koenigsegg-no-saben-como-acercarse-a-su-0-100-km-h-en-2-segundos/"
 title: "La aceleración del Tesla Roadster ha sacudido a Koenigsegg: no saben cómo acercarse a su 0-100 km/ h en 2 segundos"
 date: 2018-12-08
+draft: true
 categories:
   - "automoviles"
   - "noticias"
