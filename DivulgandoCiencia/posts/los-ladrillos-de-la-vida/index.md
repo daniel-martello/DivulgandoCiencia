@@ -9,7 +9,7 @@ coverImage: "CHONP-V2S-1.jpg"
 
 El 99% de todas las células vivas, animales, vegetales, bacterias y microbios está formado por 6 elementos principales a los que llamamos los “Ladrillos de la Vida”: CHONPS: carbono, hidrógeno, oxígeno, nitrógeno, fósforo y azufre. Incluso los tan temidos virus poseen una composición similar.
 
-![](images/Tabla-Periodica-CHONPS-2-scaled.jpg)
+![Los 6 ladrillos de la vida en la tabla periódica](images/tabla-chonps.png)
 
 Cerca del 99% de la composición elemental de las proteínas, los ácidos nucleicos y las membranas celulares están formados por estos 6 elementos:
 
@@ -64,4 +64,4 @@ Sin embargo, 26 elementos son necesarios para la vida humana. Los 4 elementales,
 
 ![](images/Human-Composition.jpg)
 
-![](images/Tabla-Periodica-Life-scaled.jpg)
+![Los 26 elementos necesarios para la vida humana](images/tabla-vida.png)
