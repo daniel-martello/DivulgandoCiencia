@@ -55,7 +55,7 @@ Aquí puede verse que desde el mas parecido en composición es 1e, con una densi
 
 Las atmosferas de los 4 mas prometedores 1d, 1e, 1f y 1g similares en su composición no mostraron trazas de hidrogeno. La atmosfera de
 
-![](images/STSCI-H-p1807c-d-1280x721.png)
+![Ilustración de los planetas de TRAPPIST-1. Crédito: NASA, ESA y STScI](images/trappist-hubble.jpg)
 
 Otra característica única se esté sistema es que 4 de sus 7 planetas se encuentran entra los 20 exoplanetas con mayor ESI (índice de similitud a la Tierra), y 2 de ellos entre los 6 más similares.
 
@@ -111,11 +111,11 @@ Otra característica única se esté sistema es que 4 de sus 7 planetas se encue
 
 <figure>
 
-![](images/PIA21423_-_Surface_of_TRAPPIST-1f.jpg)
+![](images/trappist-1f.jpg)
 
 <figcaption>
 
-Representación artística de la superficie de TRAPPIST-1f
+Representación artística de la superficie de TRAPPIST-1f. Crédito: NASA/JPL-Caltech
 
 </figcaption>
 

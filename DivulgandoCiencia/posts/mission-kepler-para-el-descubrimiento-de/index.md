@@ -33,11 +33,11 @@ Una vez detectado, el tamaño orbital del planeta se puede calcular a partir del
 
 <figure>
 
-![The Transit Method of Detecting Extrasolar Planets](284576main_kepler-transit-with-graph_946-710.jpg)
+![](images/kepler-transito.jpg)
 
 <figcaption>
 
-Cuando un planeta cruza frente a su estrella desde la visión del observador, oscurece levemente la luz de la estrella. A este evento se lo llama tránsito. Los tránsitos de planetas terrestres producen cambios en el brillo de una estrella de aproximadamente 1/10,000, que dura de 2 a 16 horas.
+Cuando un planeta cruza frente a su estrella desde la visión del observador, oscurece levemente la luz de la estrella. A este evento se lo llama tránsito. Los tránsitos de planetas terrestres producen cambios en el brillo de una estrella de aproximadamente 1/10,000, que dura de 2 a 16 horas. Crédito: NASA
 
 </figcaption>
 
@@ -47,7 +47,7 @@ Cuando un planeta cruza frente a su estrella desde la visión del observador, os
 
 Dado que los tránsitos sólo duran una fracción de día, todas las estrellas deben ser monitoreadas continuamente, es decir, sus brillos deben medirse al menos una vez cada pocas horas. La capacidad de ver continuamente las estrellas que se monitorean dictamina que el campo de visión (FOV) nunca debe ser bloqueado en ningún momento durante el año. Por lo tanto, para evitar el Sol, el FOV debe estar fuera del plano eclíptico. El requisito secundario es que el FOV tenga el mayor número posible de estrellas. Esto conduce a la selección de una región en las constelaciones de Cygnus y Lyra de nuestra galaxia como se muestra en la siguiente figura.
 
-![Kepler's Field Of View In Targeted Star Field](284778main_fov-kepler_946-710.jpg)
+![Zona del cielo que observó Kepler. Crédito: Software Bisque/NASA](images/kepler-campo.jpg)
 
 **Segunda misión de Kepler: K2**
 
