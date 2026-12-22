@@ -48,6 +48,8 @@ contentDir = "DivulgandoCiencia"   # carpeta con las entradas (también es la b�
     toc = true
     readingTime = true
     math = false        # las fórmulas se activan solas en las entradas que las tienen
+  [params.comments]
+    enabled = false      # sin comentarios (antes quedaba un recuadro vacío al final)
   [params.widgets]
     homepage = [
       { type = "search" },

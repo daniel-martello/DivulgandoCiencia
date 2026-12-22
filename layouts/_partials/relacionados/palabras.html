@@ -1,0 +1,7 @@
+{{- /* Divulgando Ciencia: palabras importantes de un título, en minúsculas y sin repetir. */ -}}
+{{- $comunes := slice "sobre" "desde" "hasta" "entre" "como" "cómo" "para" "porque" "cuando" "donde" "este" "esta" "estos" "estas" "todo" "todos" "todas" "tiene" "tienen" "podría" "podria" "puede" "pueden" "nuestro" "nuestra" "nueva" "nuevo" "nuevos" "nuevas" "primer" "primera" "grande" "grandes" "mejor" "mejores" "mayor" "ciencia" "investigación" "noticias" "technology" "review" "american" "scientific" "magazine" "quanta" "español" "mundo" "años" "ahora" "libro" "cada" "with" "from" "that" "this" "about" "could" "have" "been" "than" "into" "more" "most" "where" "they" "your" "what" "parte" "todavía" "también" "mismo" "misma" "dice" "tras" "bajo" "será" "sería" "news" "actual" "forma" "hacia" -}}
+{{- $palabras := slice -}}
+{{- range findRE `[\p{L}\d]{4,}` (.Title | lower) -}}
+    {{- if not (in $comunes .) -}}{{- $palabras = $palabras | append (strings.TrimSuffix "s" .) -}}{{- end -}}
+{{- end -}}
+{{- return (uniq $palabras) -}}

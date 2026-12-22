@@ -1,0 +1,9 @@
+{{- /* Divulgando Ciencia: para cada palabra de los títulos, qué entradas la usan. Se calcula una sola vez. */ -}}
+{{- $indice := newScratch -}}
+{{- range where .Site.RegularPages "Section" "posts" -}}
+    {{- $ruta := .Path -}}
+    {{- range partial "relacionados/palabras" . -}}
+        {{- $indice.Add . (slice $ruta) -}}
+    {{- end -}}
+{{- end -}}
+{{- return $indice.Values -}}
