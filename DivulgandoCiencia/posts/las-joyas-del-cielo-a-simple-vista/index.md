@@ -24,7 +24,7 @@ Cantidad de estrellas por magnitud
 
 </figure>
 
-Para este articulo consideraremos estrellas visibles a simple vista aquellas de magnitud 42 o inferior.
+Para este articulo consideraremos estrellas visibles a simple vista aquellas de magnitud 2 o inferior.
 
 El siguiente listado incluye las estrellas mas interesantes visibles a simple vista.
 
@@ -84,7 +84,7 @@ Con una luminosidad estimada en 550 mil Lo, es, después de Naos, la estrella m�
 
 <figure>
 
-![Esta imagen tiene un atributo alt vacío; el nombre del archivo es image.png](image.png)
+![](images/image.png)
 
 <figcaption>
 
@@ -183,7 +183,7 @@ Con una luminosidad de 120 mil Lo, está gigante azul de 20 Mo y 80 Ro, es la es
 
 <figure>
 
-![Esta imagen tiene un atributo alt vacío; el nombre del archivo es image.png](image.png)
+![](images/image.png)
 
 <figcaption>
 
