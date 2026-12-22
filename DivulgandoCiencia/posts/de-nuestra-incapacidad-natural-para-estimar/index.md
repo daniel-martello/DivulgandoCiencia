@@ -19,7 +19,7 @@ Veamos por que.
 
 Para empezar vamos asumir que es igualmente probable tener un hijo varón que una hija mujer (en realidad no es exactamente pero está muy próximo). Por lo tanto, la probabilidad de tener un varón (o una mujer) es 1/2 tanto en el primer embarazo como en el segundo (son sucesos independientes). Ahora bien esto nos da 4 combinaciones posibles y cada una de ellas tiene una probabilidad de 1/4.
 
-![](images/img_0948.jpg)
+![Las 4 combinaciones posibles de 2 hijos](images/dos-hijos-combinaciones.png)
 
 La pregunta puede reformularse de la siguiente manera: cual es la probabilidad de que una familia de 2 hijos tenga 2 hijos varones sabiendo que tiene un hijo varón?
 
@@ -55,9 +55,9 @@ Nuevamente esto se resuelve usando la fórmula de probabilidad. condicional.
 
 Que significa que la probabilidad de que ocurra A (tener 2 hijos varones en este caso) siendo que ocurrió B (que el hijo mayor es varón en este caso) es igual a la probabilidad conjunta (intersección) de A (tener 2 hijos varones) y B (hijo mayor varón) dividido la probabilidad de B (hijo mayor varón)
 
-La intersección entre hijo mayor varón y tener dos hijos varones es claramente igual a tener dos hijos varones, esto es 1/4 como se ve en el diagrama de la izquierda. Mientras que la probabilidad de que el hijo mayor sea varón es las union entre las probabilidades de que \[el mayor sea varón y al menor varón\], esto es 1/4 con la probabilidad de que \[el mayor sea varón y el menor mujer\], esto es 1/4, y esta suma es 1/2, como se ve en el diagrama de la derecha.
+La intersección entre hijo mayor varón y tener dos hijos varones es claramente igual a tener dos hijos varones, esto es 1/4 como se ve en el diagrama de la izquierda. Mientras que la probabilidad de que el hijo mayor sea varón es las union entre las probabilidades de que [el mayor sea varón y el menor varón], esto es 1/4 con la probabilidad de que [el mayor sea varón y el menor mujer], esto es 1/4, y esta suma es 1/2, como se ve en el diagrama de la derecha.
 
-![](images/img_0947.jpg)
+![Izquierda: los 2 hijos son varones. Derecha: el mayor es varón](images/dos-hijos-mayor.png)
 
 El cociente entre estas 2 probabilidades es 1/2.
 
