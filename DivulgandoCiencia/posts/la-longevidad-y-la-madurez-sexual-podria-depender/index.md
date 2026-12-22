@@ -3,6 +3,7 @@ aliases:
   - "/la-longevidad-y-la-madurez-sexual-podria-depender-mas-del-cerebro-que-del-cuerpo/"
 title: "La longevidad y la madurez sexual podría depender más de la cantidad de neuronas que del tamaño del cuerpo"
 date: 2018-10-31
+draft: true
 categories:
   - "biologia-y-salud"
   - "neurociencia"

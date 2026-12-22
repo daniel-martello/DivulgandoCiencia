@@ -3,6 +3,7 @@ aliases:
   - "/los-lenguajes-de-programacion-cuanticos-del-futuro-mit-technology-review-en-espanol/"
 title: "Futura área de empleo profesional: programador cuántico."
 date: 2018-06-11
+draft: true
 categories:
   - "computacion-cuantica"
   - "tecnologia"

@@ -3,6 +3,7 @@ aliases:
   - "/2566-2/"
 title: "Mapa global de Titán"
 date: 2020-05-12
+draft: true
 categories:
   - "astronomia"
   - "astrobiologia"

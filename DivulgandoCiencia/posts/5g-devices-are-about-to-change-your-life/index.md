@@ -3,6 +3,7 @@ aliases:
   - "/5g-devices-are-about-to-change-your-life-scientific-american/"
 title: "Los dispositivos de 5G están por cambiar nuestra vida"
 date: 2018-12-07
+draft: true
 categories:
   - "telecomunicaciones"
   - "tecnologia"

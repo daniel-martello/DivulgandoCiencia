@@ -3,6 +3,7 @@ aliases:
   - "/temperatura-record-en-la-antartida-casi-100-grados-03-07-2018-clarin-com/"
 title: "Récord de temperatura más baja: -98,6 ºC en la Antártida"
 date: 2018-07-11
+draft: true
 categories:
   - "energia-y-clima"
   - "noticias"

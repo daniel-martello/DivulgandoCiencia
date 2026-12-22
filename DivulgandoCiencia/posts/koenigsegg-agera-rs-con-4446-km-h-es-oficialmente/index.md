@@ -3,6 +3,7 @@ aliases:
   - "/koenigsegg-agera-rs-con-4446-km-h-es-oficialmente-el-coche-mas-rapido-del-mundo/"
 title: "Koenigsegg Agera RS: con 444,6 km/h es oficialmente el coche más rápido del mundo"
 date: 2018-12-08
+draft: true
 categories:
   - "automoviles"
   - "noticias"

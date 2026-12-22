@@ -3,6 +3,7 @@ aliases:
   - "/aviacion-llega-el-avion-de-propulsion-de-iones-es-el-mayor-avance-en-aviacion-en-m-as-de-un-siglo/"
 title: "Propulsión de iones: el mayor avance en aviónica en más de un siglo"
 date: 2018-11-23
+draft: true
 categories:
   - "tecnologia"
   - "fisica"

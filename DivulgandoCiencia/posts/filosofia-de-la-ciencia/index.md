@@ -1,6 +1,7 @@
 ---
 title: "Filosofía de la Ciencia"
 date: 2021-04-13
+draft: true
 categories:
   - "filosofia-de-la-ciencia"
   - "historia-de-la-ciencia"

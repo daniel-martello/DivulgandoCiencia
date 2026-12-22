@@ -3,6 +3,7 @@ aliases:
   - "/la-industria-de-telecomunicaciones-comienza-a-ponerse-seria-con-blockchain-telesemana-com/"
 title: "La industria de telecomunicaciones comienza a ponerse seria con blockchain"
 date: 2018-12-18
+draft: true
 categories:
   - "telecomunicaciones"
   - "criptografia-y-seguridad"

@@ -3,6 +3,7 @@ aliases:
   - "/tesla-roadster-2020-el-coche-mas-rapido-del-mundo-car-and-driver/"
 title: "Tesla Roadster 2020: ¿Jaque mate al motor a combustión?"
 date: 2017-11-20
+draft: true
 categories:
   - "automoviles"
   - "energia-y-clima"

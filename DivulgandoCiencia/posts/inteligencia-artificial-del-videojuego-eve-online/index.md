@@ -3,6 +3,7 @@ aliases:
   - "/inteligencia-artificial-del-videojuego-eve-online-tomo-el-control-de-si-misma/"
 title: "Inteligencia artificial del videojuego EVE Online tomó el control de sí misma"
 date: 2018-12-15
+draft: true
 categories:
   - "inteligencia-artificial"
   - "tecnologia"

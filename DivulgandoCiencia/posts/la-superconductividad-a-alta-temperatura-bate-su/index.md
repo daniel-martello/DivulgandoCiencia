@@ -3,6 +3,7 @@ aliases:
   - "/la-superconductividad-a-alta-temperatura-bate-su-record-a-23-c-mit-technology-review-en-es-panol/"
 title: "La superconductividad a alta temperatura bate su récord a -23 °C"
 date: 2018-12-22
+draft: true
 categories:
   - "fisica"
   - "tecnologia"
