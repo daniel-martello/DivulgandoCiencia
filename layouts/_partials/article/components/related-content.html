@@ -1,0 +1,37 @@
+{{- /* Divulgando Ciencia: 6 entradas parecidas al final de cada entrada (reemplaza a la lista del tema).
+       Suma puntos por cada categoría en común y por cada palabra del título en común.
+       Cuanto menos común es la categoría o la palabra, más puntos da. "Noticias" no cuenta,
+       porque no dice de qué tema es la entrada. */ -}}
+{{- if eq .Section "posts" -}}
+    {{- $ruta := .Path -}}
+    {{- $total := float (len (where .Site.RegularPages "Section" "posts")) -}}
+    {{- $puntos := newScratch -}}
+    {{- range .GetTerms "categories" -}}
+        {{- if ne .Data.Term "noticias" -}}
+            {{- $valor := math.Log (div $total (len .Pages)) -}}
+            {{- range .Pages }}{{ $puntos.Add .Path $valor }}{{ end -}}
+        {{- end -}}
+    {{- end -}}
+    {{- $indice := partialCached "relacionados/indice" . -}}
+    {{- range partial "relacionados/palabras" . -}}
+        {{- $rutas := index $indice . -}}
+        {{- if and (gt (len $rutas) 1) (le (len $rutas) 25) -}}
+            {{- $valor := mul 0.8 (math.Log (div $total (len $rutas))) -}}
+            {{- range $rutas }}{{ $puntos.Add . $valor }}{{ end -}}
+        {{- end -}}
+    {{- end -}}
+    {{- $lista := slice -}}
+    {{- range $r, $p := $puntos.Values -}}
+        {{- if ne $r $ruta -}}
+            {{- with site.GetPage $r }}{{ $lista = $lista | append (dict "pagina" . "orden" (printf "%09.4f %s" $p (.Date.Format "2006-01-02"))) }}{{ end -}}
+        {{- end -}}
+    {{- end -}}
+    {{- with first 6 (sort $lista "orden" "desc") }}
+<aside class="relacionados">
+    <h2 class="section-title">También te puede interesar</h2>
+    <div class="article-list--tile">
+        {{ range . }}{{ partial "article-list/tile" .pagina }}{{ end }}
+    </div>
+</aside>
+    {{- end -}}
+{{- end -}}

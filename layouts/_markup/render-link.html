@@ -1,6 +1,18 @@
-{{- /* Divulgando Ciencia: igual que el del tema Stack, pero los enlaces viejos a divulgando-ciencia.blog apuntan a este sitio. */ -}}
+{{- /* Divulgando Ciencia: igual que el del tema Stack, con dos cambios:
+       1. Los enlaces viejos a divulgando-ciencia.blog apuntan a este sitio.
+       2. Una dirección de YouTube pegada sola (sin texto de enlace) se muestra como video. */ -}}
 {{- $u := .Destination -}}
 {{- $m := findRESubmatch `^https?://(?:www\.)?divulgando-ciencia\.blog/(.*)$` $u 1 -}}
 {{- with $m }}{{ $u = (index (index . 0) 1) | relURL }}{{ end -}}
+{{- $yt := false -}}
+{{- if eq (.PlainText | htmlUnescape) .Destination -}}
+    {{- $yt = findRESubmatch `^https?://(?:(?:www\.|m\.)?youtube\.com/(?:watch\?(?:.*&)?v=|(shorts)/|embed/)|youtu\.be/)([\w-]{11})(?:[?&#/].*)?$` .Destination 1 -}}
+{{- end -}}
+{{- if $yt -}}
+{{- $short := index (index $yt 0) 1 -}}
+{{- $id := index (index $yt 0) 2 -}}
+<span class="video-youtube{{ if $short }} video-vertical{{ end }}"><iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}" title="Video de YouTube" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></span><a class="link video-enlace" href="{{ $u | safeURL }}" target="_blank" rel="noopener">Ver en YouTube</a>
+{{- else -}}
 <a class="link" href="{{ $u | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if strings.HasPrefix $u "http" }} target="_blank" rel="noopener"{{ end }}>{{ .Text | safeHTML }}</a>
+{{- end -}}
 {{- /**/ -}}
