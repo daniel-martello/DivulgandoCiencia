@@ -116,4 +116,4 @@ El panorama que hemos expuesto no está firmemente asentado. Desconocemos todav�
 
 Es todavía pronto para dar por terminada la búsqueda de otras explicaciones de la existencia de la energía del vacío y su diminuto valor. Pero no sería menos desatinado descartar la posibilidad de que nos encontremos en un rincón apacible de un universo más variado que todos los paisajes de la Tierra.
 
-[https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/lo-que-debemos-a-einstein-387/el-paisaje-de-la-teora-de-cuerdas-173d0](https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/lo-que-debemos-a-einstein-387/el-paisaje-de-la-teora-de-cuerdas-1730)
+*Fuente: «El paisaje de la teoría de cuerdas», revista Investigación y Ciencia (cerró en 2023).*

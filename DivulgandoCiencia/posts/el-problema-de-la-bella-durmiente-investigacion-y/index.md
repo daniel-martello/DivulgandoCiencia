@@ -112,7 +112,7 @@ Como dijeron en la revista Quanta Magazine, la paradoja tiene una analogía cuá
 
 Porque algunos se inclinan por una opción y otros por otras cuando el problema se postula en su configuración inicial, es objeto de debate sicologico y filosófico. ¿Son los ”medios” mejores visualizando puntos de vista de otros? ¿Los “tercios” tienden a ser temperamentalmente pragmáticos? Podría ser un interesante proyecto de investigación psicológica.
 
-[https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/la-especie-que-conquist-el-planeta-650/el-problema-de-la-bella-durmiente-13565](https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/la-especie-que-conquist-el-planeta-650/el-problema-de-la-bella-durmiente-13565)
+*Fuente: «El problema de la bella durmiente», revista Investigación y Ciencia (cerró en 2023).*
 
 [https://www.quantamagazine.org/sleeping-beautys-necker-cube-dilemma-20160114/](https://www.quantamagazine.org/sleeping-beautys-necker-cube-dilemma-20160114/)
 

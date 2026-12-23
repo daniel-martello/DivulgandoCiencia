@@ -19,4 +19,4 @@ Al parecer, los efectos de superposición cuántica son indetectables en objetos
 
 Las respuestas que nos depare este campo de investigación afectarán de manera fundamental a nuestra concepción de la realidad física.
 
-[https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/horizontes-cunticos-570/efectos-cunticos-macroscpicos-10877?utm\_source=Facebook&utm\_medium=Social&utm\_campaign=fb+web](https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/horizontes-cunticos-570/efectos-cunticos-macroscpicos-10877?utm_source=Facebook&utm_medium=Social&utm_campaign=fb+web)
+*Fuente: «Efectos cuánticos macroscópicos», revista Investigación y Ciencia (cerró en 2023).*

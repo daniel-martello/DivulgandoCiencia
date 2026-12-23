@@ -74,7 +74,7 @@ Por su parte Paul Steinhardt fue el primero en darse cuenta (también en 1983) q
 
 En 1986, Andrei Linde se dio cuenta que su modelo de inflación caótica también podía ser eterno. Su publicación se llamó “el universo inflacionario autorregenerante y eterno”
 
-[https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/nuevos-mundos-198/el-universo-inflacionario-autorregenerante-5635](https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/nuevos-mundos-198/el-universo-inflacionario-autorregenerante-5635)
+*«El universo inflacionario autorregenerante y eterno», revista Investigación y Ciencia (cerró en 2023).*
 
 En este modelo burbujas de vacío real son creadas continuamente en ciertas regiones del universo mientras en otras el universo sigue expandiéndose exponencialmente. Puede inferirse que aunque las regiones de falso vacío fueran muy pequeñas e improbables inicialmente, se vuelven rápidamente mayoritarias. La inflación en ciertas áreas puede acabar muy deprisa, pero el volumen de falso vacío crece­rá sin fin. Se mantiene como una reacción en cadena y produce una estructura de tipo fractal.
 

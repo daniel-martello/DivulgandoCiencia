@@ -17,4 +17,4 @@ La materia oscura es una sustancia invisible que no absorbe ni emite luz, pero c
 
 La energía oscura es una insólita forma de energía que, hace unos 5000 millones de años, comenzó a acelerar la expansión del universo.
 
-[https://www.investigacionyciencia.es/revistas/temas/universo-oscuro-673/los-dos-ingredientes-principales-del-cosmos-14285](https://www.investigacionyciencia.es/revistas/temas/universo-oscuro-673/los-dos-ingredientes-principales-del-cosmos-14285)
+*Fuente: «Los dos ingredientes principales del cosmos», revista Investigación y Ciencia (cerró en 2023).*

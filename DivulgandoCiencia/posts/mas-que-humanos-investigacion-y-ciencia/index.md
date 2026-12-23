@@ -16,4 +16,4 @@ Con independencia de su viabilidad, varios filósofos reconocidos han comenzado 
 
 El debate reviste importancia ya que, aunque la singularidad nunca suceda, los aumentos de mente y cuerpo que previsiblemente sí nos depara la tecnología plantean cuestiones similares.
 
-[https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/el-futuro-688/ms-que-humanos-14662](https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/el-futuro-688/ms-que-humanos-14662)
+*Fuente: «Más que humanos», revista Investigación y Ciencia (cerró en 2023).*

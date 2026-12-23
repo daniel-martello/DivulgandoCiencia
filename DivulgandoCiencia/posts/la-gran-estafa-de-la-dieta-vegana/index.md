@@ -173,4 +173,4 @@ La comparación entre la cantidad de CO2 ahorrada al renunciar a todos los alime
 
 Incluso si tomamos la estimación más alta, el costo de CO2 de una porción de carne de res es completamente eclipsado por el costo de CO2 por persona del vuelo (1,6 toneladas, o 1.600 kg, para un vuelo de ida). **Igualmente engañoso es el concepto de que la élite de Hollywood demuestre su compromiso con la lucha contra el cambio climático eliminando la carne del menú en los Globos de Oro mientras viaja a la ceremonia de premiación en un jet privado.**
 
-[Daily Telegraph article on eating meat | The Farming Forum](https://thefarmingforum.co.uk/index.php?threads%2Fdaily-telegraph-article-on-eating-meat.382876%2F&fbclid=IwAR0fU83KdT5FmcvsN8nUB7mvhMSWXg7Ttdgo3GARA8pethI8Nc3FPJ2pRM4)
+Daily Telegraph article on eating meat | The Farming Forum

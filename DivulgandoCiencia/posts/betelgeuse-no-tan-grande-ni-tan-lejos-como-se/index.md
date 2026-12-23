@@ -18,6 +18,6 @@ Respecto de su masa, las nuevas estimaciones establecen 18 Mo.
 
 Estás últimas estimaciones la colocan prácticamente a la misma distancia y mismo tamaño que Antares, quien también había sufrido una actualización de tamaño hace pocos años.
 
-[https://www.investigacionyciencia.es/noticias/est-betelgeuse-realmente-a-punto-de-estallar-como-supernova-19122](https://www.investigacionyciencia.es/noticias/est-betelgeuse-realmente-a-punto-de-estallar-como-supernova-19122)
+*Fuente: «¿Está Betelgeuse realmente a punto de estallar como supernova?», revista Investigación y Ciencia (cerró en 2023).*
 
 [https://doi.org/10.3847/1538-4357/abb8db](https://doi.org/10.3847/1538-4357/abb8db)

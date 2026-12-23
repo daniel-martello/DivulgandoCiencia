@@ -12,4 +12,4 @@ coverImage: "1DEC0A26-CD48-4B1E-994B-B72B2ABF33B4.jpeg"
 
 Por primera vez, tres trabajos consiguen llevar a cabo un test de Bell libre de las imperfecciones hasta ahora inevitables en este tipo de experimentos. Los resultados confirman las premisas de la teoría cuántica y permiten descartar sin ambigüedades los postulados del realismo local.
 
-[https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/secretos-cunticos-659/un-test-de-bell-sin-escapatorias-13817](https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/secretos-cunticos-659/un-test-de-bell-sin-escapatorias-13817)
+*Fuente: «Un test de Bell sin escapatorias», revista Investigación y Ciencia (cerró en 2023).*

@@ -19,7 +19,7 @@ Dicho de otra forma, según Penrose, nuestro cerebro se asemejaria bastante a un
 
 Sin embargo esta propuesta a recibido poco o nada de apoyo en la comunidad científica, que se mantiene escéptica. De hecho ha sido refutada por varios científicos famosos como Lee Smolin, Máx Tegmark y el propio Stephen Hawking.
 
-[http://nautil.us/issue/47/consciousness/roger-penrose-on-why-consciousness-does-not-compute](http://nautil.us/issue/47/consciousness/roger-penrose-on-why-consciousness-does-not-compute)
+[https://nautil.us/roger-penrose-on-why-consciousness-does-not-compute-236591](https://nautil.us/roger-penrose-on-why-consciousness-does-not-compute-236591)
 
 Para saber mas:
 

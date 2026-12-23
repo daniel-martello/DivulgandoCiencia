@@ -22,7 +22,7 @@ La teoría general de la relatividad postula que la fuerza de gravedad es una co
 
 Y su acción no es instantánea, como se creía. Si el sol desapareciera en este momento, su atracción gravitatoria, al igual que su luz, nos seguiría llegando durante los próximos 8 minutos.
 
-Recientes experimentos realizados por las NASA han confirmado la curvatura del espacio-tiempo en las proximidades de la Tierra. [http://ciencia.nasa.gov/ciencias-especiales/04may\_epic/](http://ciencia.nasa.gov/ciencias-especiales/04may_epic/)  
+Recientes experimentos realizados por las NASA han confirmado la curvatura del espacio-tiempo en las proximidades de la Tierra. [Resultados del experimento Gravity Probe B (NASA, en inglés)](https://swap.stanford.edu/was/20160311035137mp_/http://einstein.stanford.edu/content/press-media/results_news_2011/NASA_ScienceNews.pdf)  
 
 Einstein, indirectamente, fue el padre de la cosmología moderna. Inmediatamente, aplicó sus ecuaciones a un modelo cosmológico. Pero los resultados que obtuvo indicaban que el universo no era estático como él y la mayoría de la comunidad científica creían en aquel momento.  
 
