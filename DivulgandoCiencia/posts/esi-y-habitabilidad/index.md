@@ -60,36 +60,52 @@ Nada de esto vuelve inútil al ESI. Sirve como primer filtro, para elegir qué m
 
 ## Los 10 con mejores condiciones
 
-No existe un ranking oficial de habitabilidad. Hay varios índices, cada uno con su receta, y ninguno puede decir si un planeta es habitable, porque todavía no conocemos sus atmósferas. Así que esta lista es **una selección propia**, con reglas simples y a la vista.
+No existe un ranking oficial de habitabilidad, y algunos científicos dudan de que hoy se pueda hacer uno: nos falta saber cómo es la superficie de esos planetas. Los propios creadores del ESI propusieron en 2011 un segundo índice, el PHI, que tiene en cuenta el suelo, la energía, la química y la presencia de un líquido. El problema es que casi nada de eso se conoce para los exoplanetas.
 
-Partí de los 20 planetas con mayor ESI y sumé a LHS 1140 b, uno de los más estudiados por el telescopio James Webb. A cada uno le di hasta 3 puntos:
+Lo que sí se puede hacer es usar lo que dicen los estudios y ver qué planetas quedan bien parados una y otra vez. Partí del catálogo que un equipo de la Universidad de Cornell publicó en marzo de 2026, con 45 planetas rocosos, o que podrían serlo, en la zona habitable. Dejé afuera 4 cuya existencia se discute. A los otros 41 los comparé en tres cosas:
 
-- **Suelo:** 1 punto si se midieron su tamaño y su masa, y no es un planeta gaseoso. Medio punto si solo es probable.
-- **Luz:** 1 punto si recibe una cantidad que permitiría agua líquida. Medio punto si está cerca del límite del exceso de calor.
-- **Estrella:** 1 punto si es tranquila. Medio punto si es algo activa o hay dudas. Cero si tiene llamaradas frecuentes.
+- **Suelo.** ¿Qué tan probable es que sea rocoso? Cuanto más grande es un planeta, más probable es que esté envuelto en gas.
+- **Luz.** Según un estudio de 2015, los planetas con más chances de tener agua líquida reciben entre el 60 y el 90% de la luz que recibe la Tierra.
+- **Estrella.** Las llamaradas juegan en contra. También la infancia de las enanas rojas: al principio brillan mucho más, y eso puede secar a sus planetas durante cientos de millones de años. Las estrellas naranjas son más amables.
 
-Cuando hay empate, va primero el más cercano.
+¿Cuál de las tres pesa más? Nadie lo sabe. Por eso no elegí una sola receta: hice 30.000 pruebas, cambiando al azar la importancia de cada cosa y los datos inciertos, y conté cuántas veces cada planeta quedaba entre los 10 primeros.
 
-1. **LHS 1140 b: 3 puntos.** Tiene la masa y el tamaño medidos, podría tener mucha agua y su estrella es muy tranquila. Está a 49 años luz. No figura entre los 20 primeros por ESI.
-2. **TOI-700 d: 3 puntos.** Es apenas más grande que la Tierra, rocoso, recibe un 86% de nuestra luz y a su estrella casi no se le ven llamaradas. Está a 101 años luz. Puesto 2 por ESI.
-3. **GJ 1002 b: 2,5 puntos.** Su masa mínima es casi igual a la de la Tierra y su estrella es tranquila, pero nadie midió su tamaño. Está a 16 años luz. Puesto 9 por ESI.
-4. **Wolf 1069 b: 2,5 puntos.** Se parece mucho al anterior: masa mínima de 1,26 Tierras, dos tercios de nuestra luz y una estrella muy poco activa. Está a 31 años luz. Puesto 15 por ESI.
-5. **TOI-715 b: 2,5 puntos.** Recibe dos tercios de nuestra luz y su estrella es vieja y calma. Es un 55% más grande que la Tierra, y todavía falta medir su masa para saber si es rocoso. Está a 138 años luz. Puesto 20 por ESI.
-6. **Kepler-1649 c: 2,5 puntos.** Casi del tamaño de la Tierra, recibe el 75% de nuestra luz y no se le vieron llamaradas a su estrella. Está a 300 años luz. Puesto 3 por ESI.
-7. **Kepler-442 b: 2,5 puntos.** Es el único de la lista que gira alrededor de una estrella naranja, más parecida al Sol. Es probable que sea rocoso, pero no es seguro. Está a unos 1200 años luz. Puesto 17 por ESI.
-8. **GJ 1061 d: 2 puntos.** Recibe un 69% de nuestra luz. Solo se conoce su masa mínima, y su estrella parece menos activa que Próxima, aunque no del todo tranquila. Está a 12 años luz. Puesto 10 por ESI.
-9. **Teegarden b: 2 puntos.** Su estrella es tranquila, pero el planeta está al borde de recibir demasiado calor y nadie midió su tamaño. Está a 12,5 años luz. Puesto 1 por ESI.
-10. **TRAPPIST-1 e: 2 puntos.** Es rocoso, está muy bien medido y recibe una buena cantidad de luz. Pierde un punto entero por las llamaradas de su estrella. Está a 40 años luz. Puesto 16 por ESI.
+![Cuántas veces de cada 100 quedó cada planeta entre los 10 primeros. No es la probabilidad de que haya vida](images/lista-firmeza.png)
 
-El número uno por ESI cae al puesto 9, y el primero de esta lista ni siquiera aparece entre los 20 del otro ranking. Próxima b, el exoplaneta más cercano, quedó afuera por las llamaradas de su estrella.
+### Los más firmes
 
-Hay que leer la lista con cuidado. Medio punto de diferencia no demuestra nada, y una sola observación puede cambiar el orden. No dice dónde hay vida: dice dónde, con lo poco que sabemos, las condiciones pintan mejor.
+Quedaron entre los 10 en más de tres de cada cuatro pruebas.
+
+1. **TOI-700 d** (101 años luz). Apenas más grande que la Tierra, rocoso, con un 86% de nuestra luz y una estrella muy tranquila.
+2. **GJ 1002 b** (16 años luz). Su masa mínima es casi la de la Tierra, recibe dos tercios de nuestra luz y su estrella es calma. Falta medir su tamaño.
+3. **Wolf 1069 b** (31 años luz). Muy parecido al anterior, con una masa mínima de 1,26 Tierras.
+4. **Kepler-1649 c** (300 años luz). Casi del tamaño de la Tierra, con el 75% de nuestra luz. No se le vieron llamaradas a su estrella.
+5. **Kepler-442 b** (1200 años luz). Gira alrededor de una estrella naranja. Es un 34% más grande que la Tierra, así que es probable que sea rocoso, pero no seguro.
+
+### Muy buenos, con una duda grande
+
+6. **LHS 1140 b** (49 años luz). Bien medido y con una estrella tranquila. La duda es que recibe solo el 43% de nuestra luz: necesitaría una atmósfera que lo abrigue.
+7. **Teegarden c** (12,5 años luz). Tiene casi la masa de la Tierra, pero recibe apenas un 35% de nuestra luz.
+8. **L 98-59 f** (35 años luz). Tiene unas 3 veces la masa de la Tierra y una estrella bastante tranquila. La duda es el calor: recibe un 10% más de luz que nosotros, y según sus descubridores necesitaría ayuda, como nubes que la reflejen.
+9. **GJ 1061 d** (12 años luz). La luz es buena. La duda es su estrella, que no es del todo tranquila.
+
+### Entra por poco
+
+10. **Kepler-62 f** (980 años luz). Tiene una estrella naranja, pero recibe el 41% de nuestra luz. Los modelos le dan agua líquida si tuviera mucho dióxido de carbono en el aire.
+
+Los grupos importan más que el número exacto. Dentro de cada grupo el orden cambia con facilidad, y el último lugar es el más discutible: TOI-700 e, el primero que quedó afuera, entró en 30 de cada 100 pruebas.
+
+### Dos ausencias que llaman la atención
+
+**Teegarden b**, el número uno por ESI, no figura entre los 45 del catálogo: recibe demasiada luz, y solo entraría en la zona habitable si se estiran los márgenes de error. En la lista quedó su hermano, Teegarden c.
+
+**TRAPPIST-1 e** es uno de los planetas rocosos mejor medidos, pero solo entró en 17 de cada 100 pruebas. Todo depende de su estrella. Si las llamaradas y su infancia violenta pesan poco, entra casi la mitad de las veces. Si pesan mucho, casi nunca. Por eso hay que mirarlo de cerca: es el caso ideal para averiguar si un planeta así puede conservar su aire.
 
 ## Entonces, ¿dónde conviene buscar?
 
 Para buscar vida no alcanza con que un planeta sea prometedor. También tenemos que poder estudiarlo. El telescopio James Webb analiza la atmósfera de un planeta rocoso sobre todo cuando pasa por delante de su estrella: una parte de la luz atraviesa el aire del planeta y nos llega con la huella de sus gases. Para eso hace falta que el planeta transite, que esté cerca y que su estrella sea chica.
 
-Con ese criterio, el orden vuelve a cambiar, y dos planetas de la lista se destacan.
+Esa es otra pregunta, y tiene otra respuesta. Hoy se destacan dos: uno que no entró en la lista y uno que sí.
 
 ### TRAPPIST-1 e: el más buscado
 
@@ -112,9 +128,9 @@ Y sin embargo es uno de los candidatos más interesantes. Su densidad es menor q
 ### Los que todavía no podemos estudiar bien
 
 - **Proxima b**, a 4,2 años luz, es el más cercano de todos. Pero no pasa por delante de su estrella, que además es muy activa: en 50 horas de observación se le contaron 463 llamaradas.
-- **Teegarden b, GJ 1002 b, Wolf 1069 b y GJ 1061 d** están cerca, pero tampoco se los vio transitar.
+- **GJ 1002 b, Wolf 1069 b, Teegarden c, GJ 1061 d y L 98-59 f** están cerca, pero tampoco se los vio transitar.
 - **TOI-700 d** transita, pero la señal de su atmósfera sería demasiado débil para el Webb.
-- **Kepler-442 b** está demasiado lejos. Es una pena, porque un estudio de 2021 encontró que era el único de los planetas analizados que se acercaba a recibir la luz necesaria para sostener una gran biosfera con fotosíntesis.
+- **Kepler-1649 c, Kepler-62 f y Kepler-442 b** están demasiado lejos. Con el último es una pena: un estudio de 2021 encontró que era el único de los planetas analizados que se acercaba a recibir la luz necesaria para sostener una gran biosfera con fotosíntesis.
 
 Para algunos de ellos habrá que esperar a la próxima generación. El Telescopio Extremadamente Grande (ELT), en Chile, planea sus primeras observaciones científicas para fines de 2030. Y el [Observatorio de Mundos Habitables]({{< relref "posts/los-4-telescopios-espaciales-de-los-proxima-decada" >}}) de la NASA buscaría, desde la década de 2040, planetas como el nuestro alrededor de estrellas como el Sol.
 
@@ -122,7 +138,7 @@ Para algunos de ellos habrá que esperar a la próxima generación. El Telescopi
 
 Aunque un día encontremos una atmósfera, faltará interpretarla. En 2023 se habló de un posible gas asociado a la vida en [K2-18 b]({{< relref "posts/jwst-descubre-un-gran-candidato-para-la" >}}), y en 2025 el mismo grupo dijo tener indicios más fuertes. Después, otros investigadores probaron más de 90 modelos y vieron que muchos explicaban los datos igual o mejor, sin necesidad de ese gas.
 
-En marzo de 2026, un equipo de la Universidad de Cornell publicó un catálogo con 45 planetas rocosos, o que podrían serlo, en la zona habitable. Es una lista de lugares donde mirar, no de lugares habitados. Hasta hoy no confirmamos en ninguno de ellos una atmósfera como la nuestra ni agua en la superficie.
+Con los 10 de este artículo pasa lo mismo. Son lugares donde mirar, no lugares habitados. Hasta hoy no confirmamos en ninguno de ellos una atmósfera como la nuestra ni agua en la superficie.
 
 El ESI responde una pregunta sencilla: ¿cuánto se parecen el tamaño y la luz de ese planeta a los de la Tierra? La pregunta que de verdad nos importa es otra. Para contestarla no alcanza con dos números: hay que ver el aire.
 
@@ -135,7 +151,8 @@ El ESI responde una pregunta sencilla: ¿cuánto se parecen el tamaño y la luz 
 - Teegarden b: [mediciones de 2024](https://arxiv.org/abs/2402.00923) y [modelos de clima, 2025](https://arxiv.org/abs/2510.11940)
 - TRAPPIST-1: [planeta e](https://arxiv.org/abs/2509.05407), [programa de 15 tránsitos](https://arxiv.org/abs/2512.07695), [dudas sobre el metano](https://earthsky.org/space/methane-atmosphere-on-trappist-1e-exoplanets-webb-telescope-astrobiology/), [planeta d](https://esawebb.org/news/weic2516/), [planetas b y c](https://arxiv.org/abs/2509.02128) y [llamaradas](https://www.colorado.edu/today/2025/12/04/new-research-flares-hot-tempered-star-could-inform-search-habitable-planets)
 - LHS 1140 b: [posible mundo de agua](https://arxiv.org/abs/2406.15136), [anuncio del helio](https://arxiv.org/abs/2607.14326) y [búsqueda con el Webb](https://arxiv.org/abs/2608.19120)
-- Lista de los 10: datos del PHL, [TOI-700 d](https://www.researchgate.net/publication/385389197_Precise_Masses_Reveal_that_TOI-700_c_is_Low_Density_and_TOI-700_d_is_Rocky), [GJ 1002 b](https://arxiv.org/abs/2212.07332), [Wolf 1069 b](https://arxiv.org/abs/2301.02477), [TOI-715 b](https://ui.adsabs.harvard.edu/abs/2024MNRAS.527...35D), [Kepler-1649 c](https://www.jpl.nasa.gov/news/earth-size-habitable-zone-planet-found-hidden-in-early-nasa-kepler-data) y [GJ 1061 d](https://arxiv.org/abs/1908.04717). Los puntos son una valoración propia.
-- Otros candidatos: [llamaradas de Próxima](https://www.centauri-dreams.org/2025/04/01/a-multiwavelength-look-at-proxima-centauris-flares/), [TOI-700 d](https://arxiv.org/abs/2001.00955), [Kepler-442 b](https://www.ras.ac.uk/news-and-press/research-highlights/earth-biospheres-other-planets-may-be-rare) y [catálogo de 45 planetas](https://www.eurekalert.org/news-releases/1120582)
+- Lista de los 10, criterios: [catálogo de Bohl y otros, 2026](https://academic.oup.com/mnras/article/547/3/stag028/8526432), [índice HITE de Barnes y otros, 2015](https://arxiv.org/abs/1509.08922), [tamaño y composición, Rogers, 2015](https://arxiv.org/abs/1407.4457), [pérdida de agua en enanas rojas, Luger y Barnes, 2015](https://arxiv.org/abs/1411.7412), [ventajas de las estrellas naranjas, Schulze-Makuch y otros, 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7757576). Las pruebas son un cálculo propio con fines de divulgación, no un resultado revisado por especialistas. Cuando faltaba un dato, usé un rango amplio.
+- Lista de los 10, planetas: [Archivo de Exoplanetas de la NASA](https://exoplanetarchive.ipac.caltech.edu/), [TOI-700 d](https://www.researchgate.net/publication/385389197_Precise_Masses_Reveal_that_TOI-700_c_is_Low_Density_and_TOI-700_d_is_Rocky), [GJ 1002 b](https://arxiv.org/abs/2212.07332), [Wolf 1069 b](https://arxiv.org/abs/2301.02477), [Kepler-1649 c](https://www.jpl.nasa.gov/news/earth-size-habitable-zone-planet-found-hidden-in-early-nasa-kepler-data), [Teegarden c](https://arxiv.org/abs/2402.00923), [GJ 1061 d](https://arxiv.org/abs/1908.04717), [Kepler-62 f](https://pmc.ncbi.nlm.nih.gov/articles/PMC4900229) y [L 98-59 f](https://arxiv.org/abs/2507.09343)
+- Otros candidatos: [llamaradas de Próxima](https://www.centauri-dreams.org/2025/04/01/a-multiwavelength-look-at-proxima-centauris-flares/), [TOI-700 d](https://arxiv.org/abs/2001.00955) y [Kepler-442 b](https://www.ras.ac.uk/news-and-press/research-highlights/earth-biospheres-other-planets-may-be-rare)
 - K2-18 b: [Universe Today](https://www.universetoday.com/articles/how-the-evidence-for-alien-life-on-k2-18-b-evaporated)
 - Imagen de portada: ilustración de TRAPPIST-1 y sus planetas. NASA, ESA, CSA, STScI, Joseph Olmsted (STScI)
