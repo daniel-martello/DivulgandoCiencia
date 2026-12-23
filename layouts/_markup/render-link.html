@@ -1,6 +1,8 @@
 {{- /* Divulgando Ciencia: igual que el del tema Stack, con dos cambios:
        1. Los enlaces viejos a divulgando-ciencia.blog apuntan a este sitio.
-       2. Una dirección de YouTube pegada sola (sin texto de enlace) se muestra como video. */ -}}
+       2. Una dirección de YouTube pegada sola (sin texto de enlace) se muestra como la
+          miniatura del video con un botón de play, que lo abre en YouTube. No se usa el
+          reproductor incrustado porque no le funcionaba a Dani (dic 2026). */ -}}
 {{- $u := .Destination -}}
 {{- $m := findRESubmatch `^https?://(?:www\.)?divulgando-ciencia\.blog/(.*)$` $u 1 -}}
 {{- with $m }}{{ $u = (index (index . 0) 1) | relURL }}{{ end -}}
@@ -11,7 +13,7 @@
 {{- if $yt -}}
 {{- $short := index (index $yt 0) 1 -}}
 {{- $id := index (index $yt 0) 2 -}}
-<span class="video-youtube{{ if $short }} video-vertical{{ end }}"><iframe src="https://www.youtube-nocookie.com/embed/{{ $id }}" title="Video de YouTube" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></span><a class="link video-enlace" href="{{ $u | safeURL }}" target="_blank" rel="noopener">Ver en YouTube</a>
+<a class="video-youtube{{ if $short }} video-vertical{{ end }}" href="{{ $u | safeURL }}" target="_blank" rel="noopener" aria-label="Ver el video en YouTube"><img src="https://i.ytimg.com/vi/{{ $id }}/hqdefault.jpg" alt="" loading="lazy"><span class="video-play" aria-hidden="true"></span><span class="video-texto">Ver en YouTube</span></a>
 {{- else -}}
 <a class="link" href="{{ $u | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if strings.HasPrefix $u "http" }} target="_blank" rel="noopener"{{ end }}>{{ .Text | safeHTML }}</a>
 {{- end -}}

@@ -12,3 +12,5 @@ coverImage: "5E3278E4-EC00-426B-B4BA-4C30626011B4.jpeg"
 0-300 km/h: 9,5 s
 
 https://youtube.com/shorts/VkV2xx-cSyM?si=hAxt3slj9JI2PGXM
+
+https://youtu.be/ufi2WzWcNkI
