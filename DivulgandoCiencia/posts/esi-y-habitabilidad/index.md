@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/los-mundos-alienigenas-con-mas-potencial-para-la/"
+  - "/los-mundos-alienigenas-con-mas-potencial-para-la-vida/"
 title: "¿Parecido a la Tierra significa habitable?"
 date: 2026-12-23
 categories:
