@@ -1,6 +1,6 @@
 ---
 title: "Vecindario Galáctico"
-date: 2019-12-01
+date: 2019-11-30
 categories:
   - "astronomia"
   - "observacion-del-cielo"

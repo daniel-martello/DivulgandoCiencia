@@ -1,6 +1,6 @@
 ---
 title: "Hugh Everett, 1957"
-date: 2019-11-14
+date: 2019-11-13
 categories:
   - "mecanica-cuantica"
   - "historia-de-la-ciencia"

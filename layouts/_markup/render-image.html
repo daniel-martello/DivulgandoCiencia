@@ -3,6 +3,14 @@
      para estirarse al ancho del texto,
      hasta 1,5 veces su tamaño (ver custom.scss, punto 7). Las chicas
      y las tiras finas (fórmulas, íconos) quedan en su tamaño. */}}
+{{/* Un video se pone igual que una imagen: ![](images/video.mp4) */}}
+{{- if strings.HasSuffix (lower .Destination) ".mp4" -}}
+{{- $video := .Page.Resources.GetMatch .Destination -}}
+{{- if not $video }}{{ errorf "No se encontró el video %q en %s" .Destination .Page.File.Path }}{{ end -}}
+{{- with $video -}}
+<video class="video-propio" controls playsinline preload="metadata" src="{{ .RelPermalink }}#t=0.1"{{ with $.PlainText }} aria-label="{{ . }}"{{ end }}></video>
+{{- end -}}
+{{- else -}}
 {{- $image := partial "helper/image" (dict "Resources" .Page.Resources "Image" .Destination "Context" .Page) -}}
 {{- $alt := .PlainText | safeHTML -}}
 {{- $title := .Title | markdownify -}}
@@ -38,3 +46,4 @@
         "sizes" "(max-width: 767px) calc(100vw - 30px), (max-width: 1023px) 700px, (max-width: 1279px) 950px, 1232px"
     ))
 ) }}
+{{- end -}}

@@ -21,17 +21,25 @@ Aún así, sin ninguna medida para frenarlo, el COVID-19 continuará extendiénd
 
 Llamaremos a nuestra enfermedad falsa simulitis. Se propaga aún más fácilmente que COVID-19: cada vez que una persona sana (círculo verde) entra en contacto con una persona enferma (círculo marrón), la persona sana también se enferma. La enfermedad no es letal. Nadie muere en esta simulación.
 
+![](images/simulacion-1.mp4)
+
 En una población de solo 5 personas, no pasó mucho tiempo para que todos contrajeran simulitis.
 
 En la vida real, por supuesto, muchas personas eventualmente se recuperan (círculo rosa). Una persona recuperada no puede transmitir simulitis a una persona sana ni enfermarse nuevamente después de entrar en contacto con una persona enferma.
+
+![](images/simulacion-2.mp4)
 
 Veamos qué sucede cuando la simulitis se propaga en una ciudad de 200 personas. Comenzaremos a todos en la ciudad en una posición aleatoria, moviéndonos en un ángulo aleatorio, y enfermaremos a una persona.
 
 Observe cómo la pendiente de la curva roja, que representa el número de personas enfermas, aumenta rápidamente a medida que la enfermedad se propaga y luego disminuye a medida que las personas se recuperan.
 
+![](images/simulacion-3.mp4)
+
 Nuestra ciudad de simulación es pequeña, aproximadamente del tamaño de Whittier, Alaska, por lo que la simulitis pudo propagarse rápidamente por toda la población. En un país con millones de habitantes, la curva podría aumentar mucho antes de que comenzara a disminuir.
 
 Cuando se trata del verdadero COVID-19, preferiríamos retrasar la propagación del virus antes de que infecte a una gran parte de la población. Para frenar la simulitis, intentemos crear una cuarentena forzada, como la que impuso el gobierno chino en la provincia de Hubei, la zona cero de COVID-19.
+
+![](images/simulacion-4.mp4)
 
 Como los expertos en salud esperarían, resultó imposible aislar por completo a la población enferma de la salud.
 
@@ -45,11 +53,15 @@ Algunas personas aún saldrán. Tal vez no pueden quedarse en casa debido a su t
 
 Veamos qué sucede cuando una 1 de cada 4 personas de nuestra población continúa moviéndose mientras que las otras 3 adoptan una estrategia de lo que los expertos en salud llaman "distanciamiento social".
 
+![](images/simulacion-5.mp4)
+
 Un mayor distanciamiento social mantiene aún más a las personas sanas, y se puede alejar a las personas de los lugares públicos eliminando su encanto.
 
 “Controlamos el deseo de estar en espacios públicos cerrando espacios públicos. Italia está cerrando todos sus restaurantes. China está cerrando todo, y nosotros también estamos cerrando cosas ahora”, dijo Drew Harris, investigador de salud de la población y profesor asistente de la Facultad de Salud Pública de la Universidad Thomas Jefferson. "Reducir las oportunidades de reunión ayuda a la gente a distancia social".
 
 Para simular un mayor distanciamiento social, en lugar de permitir que una cuarta parte de la población se mueva, veremos qué sucede cuando dejamos que solo 1 de cada 8 personas se mueva.
+
+![](images/simulacion-6.mp4)
 
 Las 4 simulaciones que acabas de ver (un juego gratuito, un intento de cuarentena, distanciamiento social moderado y distanciamiento social extenso) fueron aleatorias. Eso significa que los resultados de cada uno fueron únicos para su lectura de este artículo; si se desplaza hacia arriba y vuelve a ejecutar las simulaciones, o si vuelve a visitar esta página más tarde, sus resultados cambiarán. Todo esto en el link de referencia que adjunto.
 

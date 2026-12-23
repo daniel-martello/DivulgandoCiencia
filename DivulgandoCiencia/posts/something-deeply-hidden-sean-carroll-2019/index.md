@@ -1,6 +1,6 @@
 ---
 title: "Something Deeply Hidden, Sean Carroll, 2019"
-date: 2019-10-03
+date: 2019-10-02
 categories:
   - "analisis-de-libros"
   - "mecanica-cuantica"

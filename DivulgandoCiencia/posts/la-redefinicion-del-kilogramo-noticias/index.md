@@ -2,7 +2,7 @@
 aliases:
   - "/la-redefinicion-del-kilogramo-noticias-investigacion-y-ciencia/"
 title: "La redefinición del kilogramo patrón"
-date: 2018-11-20
+date: 2018-11-19
 categories:
   - "fisica"
   - "noticias"

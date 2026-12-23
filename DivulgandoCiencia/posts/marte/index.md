@@ -1,6 +1,6 @@
 ---
 title: "Marte muy cerca"
-date: 2020-09-14
+date: 2020-09-13
 categories:
   - "astronomia"
   - "observacion-del-cielo"

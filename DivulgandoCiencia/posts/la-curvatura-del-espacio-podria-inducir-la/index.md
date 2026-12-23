@@ -2,7 +2,7 @@
 aliases:
   - "/la-curvatura-del-espacio-podria-inducir-la-desintegracion-de-particulas-de-materia-oscura-n-oticias-investigacion-y-ciencia/"
 title: "La curvatura del espacio podría inducir la desintegración de partículas de materia oscura"
-date: 2016-07-20
+date: 2016-07-19
 categories:
   - "cosmologia"
   - "fisica"

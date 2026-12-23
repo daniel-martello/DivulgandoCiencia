@@ -1,6 +1,6 @@
 ---
 title: "¿Por qué la gente cree en las teorías conspirativas?"
-date: 2022-06-08
+date: 2022-06-07
 categories:
   - "filosofia-de-la-ciencia"
   - "neurociencia"

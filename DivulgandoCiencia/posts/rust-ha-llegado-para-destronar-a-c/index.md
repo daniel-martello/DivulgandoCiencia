@@ -2,7 +2,7 @@
 aliases:
   - "/6804-2/"
 title: "Rust ha llegado para destronar a C"
-date: 2023-03-11
+date: 2023-03-10
 categories:
   - "tecnologia"
   - "criptografia-y-seguridad"

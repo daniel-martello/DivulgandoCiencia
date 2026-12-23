@@ -19,7 +19,7 @@ Existe, no obstante, un método que explota una propiedad especifica de la facto
 Si tenemos un número **_N_** que es el producto de 2 primos **_p_** y **_q_**, siempre podemos encontrar un numero **_r_**, para cualquier **_g_** que elijamos (siempre que **_g_** sea menor que **_N_** y no comparta divisores con **_N_**) tal que:  
 **_g^r = k∙N + 1_** (y **_k_** es un número natural).
 
-Es decir, si multiplicamos **_g_** por sí mismo**,** **_r_** veces, en algún momento el resultado será múltiplo de **_N_** más 1. En otras palabras, el resto de **_(g^r)/N,_** será 1. Y, además, si seguimos multiplicando por **_g_**, la secuencia de restos de la división se repetirá eternamente con un periodo **_r_**.
+Es decir, si multiplicamos **_g_** por sí mismo, **_r_** veces, en algún momento el resultado será múltiplo de **_N_** más 1. En otras palabras, el resto de **_(g^r)/N,_** será 1. Y, además, si seguimos multiplicando por **_g_**, la secuencia de restos de la división se repetirá eternamente con un periodo **_r_**.
 
 Esta propiedad es clave porque puede demostrarse que, si podemos obtener **_r_**, podremos, por medio de aritmética sencilla, averiguar los números primos **_p_** y **_q_**, que es lo que necesitamos para romper la encriptación RSA.
 

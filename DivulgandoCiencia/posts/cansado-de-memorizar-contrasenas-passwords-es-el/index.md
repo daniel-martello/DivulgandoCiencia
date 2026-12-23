@@ -2,7 +2,7 @@
 aliases:
   - "/cansado-de-memorizar-contrasenas-passwords-es-el-momento-de-comenzar-a-usar-llaves-de-acceso-passkeys/"
 title: "¿Cansado de memorizar contraseñas? Es el momento de comenzar a usar Passkeys (Llaves de Acceso)"
-date: 2024-07-10
+date: 2024-07-09
 categories:
   - "criptografia-y-seguridad"
   - "tecnologia"

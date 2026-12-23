@@ -1,6 +1,6 @@
 ---
 title: "Encuentran Fosfano en la atmósfera de Venus"
-date: 2020-09-16
+date: 2020-09-15
 categories:
   - "astrobiologia"
   - "astronomia"

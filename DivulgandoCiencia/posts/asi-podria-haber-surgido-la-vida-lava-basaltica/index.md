@@ -2,7 +2,7 @@
 aliases:
   - "/asi-podria-haber-surgido-la-vida-lava-basaltica-podria-ser-el-catalizador-del-arn-probiotica/"
 title: "La vida podría haber surgido a través de, ARN en vidrio de lava basáltica."
-date: 2022-06-09
+date: 2022-06-08
 categories:
   - "astrobiologia"
   - "biologia-y-salud"

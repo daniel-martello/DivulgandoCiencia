@@ -74,7 +74,7 @@ En segundo lugar, incluso cuando existe solapamiento temporal, la comunicación 
 
 Finalmente, aun bajo condiciones temporales y causales favorables, la física de la propagación de señales impone una restricción adicional. Las emisiones omnidireccionales diluyen rápidamente su energía sobre una esfera en expansión, volviéndose indetectables a grandes distancias salvo a costos energéticos prohibitivos. Por el contrario, las emisiones altamente direccionales pueden viajar grandes distancias, pero solo cubren una fracción ínfima de la esfera celeste, lo que exige una alineación espacial extremadamente precisa entre emisor y receptor.
 
-Estas tres restricciones, duración finita, causalidad relativista y geometría de la señal no actúan de manera alternativa, sino acumulativa. Incluso si una civilización tecnológica existió y emitió señales, la probabilidad de que esas señales sean detectables desde otro sistema estelar resulta extremadamente baja. Desde este punto de vista, el silencio observacional no implica ausencia, sino que emerge como el resultado esperable de límites físicos fundamentales**.**
+Estas tres restricciones, duración finita, causalidad relativista y geometría de la señal no actúan de manera alternativa, sino acumulativa. Incluso si una civilización tecnológica existió y emitió señales, la probabilidad de que esas señales sean detectables desde otro sistema estelar resulta extremadamente baja. Desde este punto de vista, el silencio observacional no implica ausencia, sino que emerge como el resultado esperable de límites físicos fundamentales.
 
 **La colonización galáctica es una empresa difícil**
 

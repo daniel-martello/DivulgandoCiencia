@@ -1,6 +1,6 @@
 ---
 title: "Un cambio de paradigma en la conquista espacial"
-date: 2020-06-04
+date: 2020-06-03
 categories:
   - "exploracion-espacial"
   - "tecnologia"
@@ -14,6 +14,8 @@ Paso una década desde el ultimo lanzamiento norteamericano, con el Space Shuttl
 No solo esto, la empresa de Elon Musk, lo hizo con un costo de 50 millones de USD, 10 veces menos que los que costaba el Spàce Shuttle, mediante su innovador sistema de propulsores reutilizables.
 
 <figure>
+
+![](images/falcon-9.mp4)
 
 <figcaption>
 

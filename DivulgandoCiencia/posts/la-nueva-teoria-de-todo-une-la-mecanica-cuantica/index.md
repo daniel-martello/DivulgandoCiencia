@@ -2,7 +2,7 @@
 aliases:
   - "/la-nueva-teoria-de-todo-une-la-mecanica-cuantica-con-la-relatividad-y-mucho-mas/"
 title: "La nueva teoría de todo une la mecánica cuántica con la relatividad .. y mucho más."
-date: 2020-05-04
+date: 2020-05-03
 categories:
   - "teorias-del-todo"
   - "fisica"

@@ -1,6 +1,6 @@
 ---
 title: "Entendiendo la expansión del universo"
-date: 2022-05-09
+date: 2022-05-08
 categories:
   - "cosmologia"
   - "fisica"
@@ -88,6 +88,8 @@ El universo no es el globo, sino la superficie del globo. Es muy importante tene
 A medida que el globo se infla, los pegotes que representan las galaxias en el globo se alejan unos de otros. Pero no porque estos pegotes se estén moviendo con respecto al globo (de hecho, están pegados) sino porque el globo se está expandiendo a medida que se infla. De manera análoga, las galaxias en el universo no se alejan entre sí porque se estén moviendo en el espacio, se alejan porque el espacio entre ellas se expande.
 
 Nótese que en el globo que se expande todos los pegotes que representan a las galaxias se alejan de todos los otros. La expansión del espacio explica por qué todas las galaxias se alejan de todas y ninguna es el centro. Simplemente no existe un punto central para el universo.  Así pues, el Big Bang no ocurrió en algún lugar. Ocurrió en todos lados de nuestro universo visible simultáneamente.
+
+![](images/expansion.mp4)
 
 El tamaño del universo crece a medida que pasa el tiempo debido a la expansión del espacio, pero no es infinito, como no lo es la superficie del globo. No se expande desde ningún centro, ni hacia ningún lugar en particular. Tampoco posee un borde. No hay un límite donde termine el universo. No hay un “afuera”.
 

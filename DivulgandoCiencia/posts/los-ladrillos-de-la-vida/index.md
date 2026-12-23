@@ -1,6 +1,6 @@
 ---
 title: "Los Ladrillos de la Vida"
-date: 2020-06-09
+date: 2020-06-08
 categories:
   - "astrobiologia"
   - "biologia-y-salud"

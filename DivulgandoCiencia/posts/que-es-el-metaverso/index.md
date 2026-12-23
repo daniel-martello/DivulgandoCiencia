@@ -1,6 +1,6 @@
 ---
 title: "Que es el Metaverso?"
-date: 2023-02-21
+date: 2023-02-20
 categories:
   - "tecnologia"
   - "telecomunicaciones"

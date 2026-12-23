@@ -2,7 +2,7 @@
 aliases:
   - "/seguimos-encontrando-sistemas-planetarios-que-no-se-parecen-al-nuestro/"
 title: "Nuevos Sistemas Planetarios que no se parecen al nuestro"
-date: 2020-08-20
+date: 2020-08-19
 categories:
   - "astronomia"
   - "astrobiologia"

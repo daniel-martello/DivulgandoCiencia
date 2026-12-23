@@ -2,7 +2,7 @@
 aliases:
   - "/contribuyen-los-autos-electricos-a-un-futuro-sostenible/"
 title: "Contribuyen los Autos Eléctricos a un futuro sostenible?"
-date: 2024-11-12
+date: 2024-11-11
 categories:
   - "automoviles"
   - "energia-y-clima"

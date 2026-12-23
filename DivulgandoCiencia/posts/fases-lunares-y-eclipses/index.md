@@ -63,6 +63,8 @@ Es importante entender que la sombra que aparece en la Luna, ya sea parcial en l
 
 Contrariamente a la creencia popular, la Luna no “sale exclusivamente de noche”. En todo caso, se ve mejor de noche. Para cualquier observador ubicado en cualquier parte de la Tierra, a lo largo de todo el mes, la Luna es visible la mitad del tiempo de día y la mitad de noche. Cuanta más superficie iluminada tenga la Luna, más tiempo se la vera de noche y menos de día. Y a la inversa, cuanta menos superficie iluminada tenga, más tiempo se la verá de día y menos de noche. En los extremos, la Luna Nueva solo “se ve” (en realidad no se ve) de día y la Luna Llena solo se ve de noche. El siguiente vídeo muestra claramente este proceso visto desde el hemisferio norte.
 
+![](images/fases-lunares.mp4)
+
 **Eclipses**
 
 El eclipse lunar ocurre cuando la Luna entra en el cono de sombra generado por la Tierra. Visto desde la Luna, sería un eclipse solar, pues la Tierra ocultaria al Sol.

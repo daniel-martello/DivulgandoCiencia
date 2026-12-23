@@ -1,6 +1,6 @@
 ---
 title: "La teoría especial de la relatividad testeada y validada (una vez más) por relojes atómicos ultra precisos en escalas cada vez más próximas a las de Planck"
-date: 2019-03-16
+date: 2019-03-15
 categories:
   - "fisica"
   - "noticias"

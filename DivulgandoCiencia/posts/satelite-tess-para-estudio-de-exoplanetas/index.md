@@ -1,6 +1,6 @@
 ---
 title: "Satélite TESS para estudio de Exoplanetas"
-date: 2020-06-21
+date: 2020-06-20
 categories:
   - "exploracion-espacial"
   - "astrobiologia"
@@ -25,3 +25,5 @@ Al igual que Kepler, TESS utilizara el método de tránsito para detectar exopla
 TESS creará un catálogo de miles de candidatos a exoplanetas utilizando este método de fotometría de tránsito. Una vez que se haya compilado esta lista, la misión TESS llevará a cabo observaciones de seguimiento en tierra para confirmar que los candidatos a exoplanetas son exoplanetas verdaderos y no falsos positivos. Estos telescopios terrestres colaborarán con otros telescopios terrestres para medir las masas de los planetas. Usando el tamaño conocido del planeta, la órbita y la masa, TESS y el seguimiento en tierra podrán determinar las composiciones de los planetas. Esto revelará si los planetas son rocosos (como la Tierra), gigantes gaseosos (como Júpiter) o algo aún más inusual. El seguimiento adicional con misiones terrestres y espaciales, incluido el telescopio espacial James Webb de la NASA, también permitirá a los astrónomos estudiar las atmósferas de muchos de estos planetas.
 
 Para obtener imágenes sin interrupciones de los hemisferios norte y sur del cielo, TESS utilizará una órbita alrededor de la Tierra en resonancia 2:1 con la Luna, llamada P/2. Esta órbita nunca se ha usado antes (aunque el Interstellar Boundary Explorer (IBEX) utiliza una órbita P/3 similar). La órbita alta y elíptica tiene un apogeo de 375 mil km, programada para ubicarse aproximadamente a 90° de distancia de la posición de la Luna para minimizar su efecto desestabilizador. Esta órbita puede permanecer estable durante décadas y mantendrá las cámaras de TESS en un rango de temperatura estable. La órbita está situada completamente fuera de los cinturones de Van Allen para evitar daños por radiación al telescopio, y la mayor parte del tiempo orbita lejos de los cinturones. Cada 13,7 días su perigeo está a 108 mil km. Allí TESS transmitirá los datos que ha recolectado durante cada órbita con la Tierra durante un período de aproximadamente 3 horas.
+
+![](images/orbita-tess.mp4)

@@ -23,6 +23,8 @@ Cuando un planeta orbita una estrella, ambos cuerpos orbitan un centro común de
 
 Dado que la estrella está orbitando de forma circular, la velocidad radial se caracterizará por la función sinusoidal del tiempo. Por lo tanto, el período de la función sinusoidal es el período de órbita tanto del planeta como de la estrella.
 
+![](images/velocidad-radial.mp4)
+
 El siguiente es un ejemplo de una medición real de una estrella:
 
 ![](images/image-9.png)
@@ -46,6 +48,8 @@ mp = (me x ve) / vp = (4/39600) x ms --> mp = ms / 9875
 La masa del planeta será 9900 veces menor que la masa de estrella. Estimando la masa de la estrella según su luminosidad y color se obtiene la masa del planeta y con ella obtenemos la masa del planeta.
 
 **Tránsito**: en este método, medimos la reducción en la cantidad de luz que la estrella experimenta cuando el planeta transita frente a ella desde la perspectiva del observador. La reducción de la intensidad de la luz es proporcional a la relación entre el área circular del planeta y el área circular de la estrella, es decir, una función cuadrática de la relación entre sus tamaños.
+
+![](images/transito.mp4)
 
 El siguiente es un ejemplo de una medición real de una estrella:
 
@@ -73,8 +77,14 @@ Luego teniendo la masa y el radio del planeta se puede calcular su densidad medi
 
 **Micro lente gravitacional**: se observa como la luz de la estrella es curvada por la gravedad del planeta cuando este pasa por delante de ella
 
+![](images/microlente.mp4)
+
 Este método es sumamente interesante porque no es tan sensible al tamaño y a la masa del planeta como lo son los 2 métodos anteriores. Pero tiene la desventaja de que es sumamente difícil de ver una ocurrencia de lente gravitacional debido a la enorme cantidad de espacio vacío del universo.
 
 **Imagen directa**: a través de fotos. Es posible toma fotos del planeta removiendo la poderosa luz de la estrella
 
+![](images/imagen-directa.mp4)
+
 **Astrometría:** minúsculos movimientos de la estrella en relación con estrellas vecinas producidos por la orbita del planeta
+
+![](images/astrometria.mp4)

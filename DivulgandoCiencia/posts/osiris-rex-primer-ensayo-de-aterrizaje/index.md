@@ -17,4 +17,4 @@ Foto tomada desde la órbita B, en junio 2019
 
 ![](images/img_1504-1024x968.jpg)
 
-[https://www.planetary.org/multimedia/space-small-bodies/osiris-rex-first-touchdown.html](https://www.planetary.org/multimedia/space-small-bodies/osiris-rex-first-touchdown.html)
+[https://www.planetary.org/multimedia/space-images/small-bodies/osiris-rex-first-touchdown.html](https://www.planetary.org/multimedia/space-images/small-bodies/osiris-rex-first-touchdown.html)

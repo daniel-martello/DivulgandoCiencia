@@ -1,6 +1,6 @@
 ---
 title: "Los cuerpos mas brillantes del cielo nocturno"
-date: 2020-06-29
+date: 2020-06-28
 categories:
   - "astronomia"
   - "observacion-del-cielo"
@@ -26,7 +26,7 @@ Es el planeta mas cercano a la Tierra. Posee un tamaño apenas un 5% menor al de
 
 ![](images/image-30.png)
 
-## 2). **Júpit****e**r: (Promedio: -2.20) (Rango: -2.94 a -1.66 - 3,3 veces)
+## 2). **Júpiter**: (Promedio: -2.20) (Rango: -2.94 a -1.66 - 3,3 veces)
 
 Es el planeta es el mas grande del sistema solar. Posee un tamaño 10 veces mas grande que la Tierra y representa mas del 70% de toda del sistema solar excluyendo al Sol. Cuando se acerca a a la Tierra esta a 600 millones de km y cuando se aleja llega hasta los 960 millones de km. O sea que su distancia varia unas 1,6 veces. Su magnitud aparente varia entre -1.66 y -2.94, es decir, unas 3,3 veces.
 
