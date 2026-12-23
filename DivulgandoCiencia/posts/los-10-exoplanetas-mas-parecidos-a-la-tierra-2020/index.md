@@ -66,7 +66,7 @@ Representación artística de TOI-700 d (derecha) junto a la Tierra
 
 ## 3. [Kepler-1649 c](https://exoplanetarchive.ipac.caltech.edu/overview/Kepler-1649%20c): ESI 0,93
 
-Kepler-1649 c fue anunciado en 2020, cuando un equipo volvió a revisar datos viejos del telescopio espacial Kepler y encontró este planeta que los algoritmos automáticos habían pasado por alto. Está a unos 300 años luz y es casi idéntico a la Tierra en tamaño (solo un 6% más grande). Recibe un 23% más de luz que la Tierra y su año dura 19,5 días. Su estrella es una enana roja tipo M, de alrededor de un cuarto del tamaño del Sol.
+Kepler-1649 c fue anunciado en 2020, cuando un equipo volvió a revisar datos viejos del telescopio espacial Kepler y encontró este planeta que los algoritmos automáticos habían pasado por alto. Está a unos 300 años luz y es casi idéntico a la Tierra en tamaño (solo un 6% más grande). Según el estudio que lo descubrió, recibe alrededor del 75% de la luz que nos llega del Sol (la tabla del PHL le asigna un 23% más que la Tierra, y por eso su ESI podría ser algo menor). Su año dura 19,5 días. Su estrella es una enana roja tipo M, de alrededor de un cuarto del tamaño del Sol.
 
 ## 4. [TOI-700 e](https://exoplanetarchive.ipac.caltech.edu/overview/TOI-700%20e): ESI 0,91
 
