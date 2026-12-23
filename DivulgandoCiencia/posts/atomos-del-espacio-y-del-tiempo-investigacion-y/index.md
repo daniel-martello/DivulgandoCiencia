@@ -123,4 +123,4 @@ Esta teoría ocupa un lugar muy importante en el desarrollo de la física. Se pu
 
 Sin embargo, todo lo expuesto aquí es puramente teórico. Tal vez, el espacio termine siendo continuo, por mucho que empequeñezcamos la escala en que lo analicemos. Habría entonces que inclinarse por postulados más radicales, como los de la teoría de cuerdas, por ejemplo. Esto es ciencia: al final el experimento decidirá. La buena nueva es que la decisión puede estar al caer.
 
-[https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/atomos-del-espacio-y-del-tiempo-367/tomos-del-espacio-y-del-tiempo-3694](https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/atomos-del-espacio-y-del-tiempo-367/tomos-del-espacio-y-del-tiempo-3694)
+*Fuente: «Átomos del espacio y del tiempo», revista Investigación y Ciencia (cerró en 2023).*

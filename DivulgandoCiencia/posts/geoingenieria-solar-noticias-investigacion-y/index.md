@@ -11,4 +11,4 @@ coverImage: "7188531C-ADF9-4303-A1F9-CA3A55878342.jpeg"
 
 Geoingeniería Solar: partículas de carbonato de calcio dispersadas en la estratosfera permitirian bloquear parcialmente la radiacion solar y disminuir el calentamiento global rápidamente
 
-[https://www.investigacionyciencia.es/noticias/oscurecer-el-sol-para-enfriar-la-tierra-el-primer-experimento-17020?utm\_source=Facebook&utm\_medium=Social&utm\_campaign=fb](https://www.investigacionyciencia.es/noticias/oscurecer-el-sol-para-enfriar-la-tierra-el-primer-experimento-17020?utm_source=Facebook&utm_medium=Social&utm_campaign=fb)
+*Fuente: «Oscurecer el Sol para enfriar la Tierra: el primer experimento», revista Investigación y Ciencia (cerró en 2023).*

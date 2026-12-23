@@ -20,4 +20,4 @@ Resultado: Venus entró en un estado de efecto invernadero galopante del que no 
 
 Desde la Tierra, el Lucero del Alba, es el objeto más brillante del cielo nocturno después de la Luna.
 
-https://www.investigacionyciencia.es/noticias/encuentran-fosfano-no-vida-en-la-atmsfera-de-venus-19026?utm\_medium=Social&utm\_campaign=fb&utm\_source=Facebook&fbclid=IwAR1DQPedTWXTEHnd5bxWgZPtxTel13dJbDQW20Nr6\_3XFpTn0UIPUrAfoGo#Echobox=1600174656
+*Fuente: «Encuentran fosfano, no vida, en la atmósfera de Venus», revista Investigación y Ciencia (cerró en 2023).*

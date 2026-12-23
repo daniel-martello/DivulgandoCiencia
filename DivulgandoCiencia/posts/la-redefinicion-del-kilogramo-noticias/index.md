@@ -13,4 +13,4 @@ En la mayor revisión del Sistema Internacional de Unidades desde 1875, los Esta
 
 «Esto es grande», asegura Zeina Kubarych, metróloga del Instituto Nacional de Estándares y Tecnología (NIST) de Estados Unidos. «Es el viaje más emocionante que puede vivirse en la metrología.» Con el nuevo Sistema Internacional de Unidades (SI), todas las unidades de medida quedarán definidas a partir de constantes fundamentales de la naturaleza y podrán derivarse mediante experimentos. El cambio supone cortar los últimos vínculos entre el SI y los patrones físicos o las referencias arbitrarias. El nuevo sistema garantiza que las unidades podrán obtenerse en cualquier parte del mundo a partir de su definición y que estas permanecerán siempre estables.
 
-[https://www.investigacionyciencia.es/noticias/adis-por-fin-al-viejo-kilogramo-16946?utm\_source=Facebook&utm\_medium=Social&utm\_campaign=fb](https://www.investigacionyciencia.es/noticias/adis-por-fin-al-viejo-kilogramo-16946?utm_source=Facebook&utm_medium=Social&utm_campaign=fb)
+*Fuente: «Adiós, por fin, al viejo kilogramo», revista Investigación y Ciencia (cerró en 2023).*

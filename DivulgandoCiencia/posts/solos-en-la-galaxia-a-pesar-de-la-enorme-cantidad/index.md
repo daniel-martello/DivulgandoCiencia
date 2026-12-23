@@ -24,6 +24,6 @@ Y finalmente, tal vez lo más improbable de todo es la aparición de una especie
 
 Según esta interpretación, si existe vida extraterrestre avanzada, lo más probable es que sea muy escasa o probablemente sea en otra galaxia por lo que es prácticamente imposible que entremos en contacto
 
-[https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/humanos-751/solos-en-la-va-lctea-16866](https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/humanos-751/solos-en-la-va-lctea-16866)
+*Fuente: «Solos en la Vía Láctea», revista Investigación y Ciencia (cerró en 2023).*
 
 ![](images/9C1BF6AD-959C-49D0-B41F-377B3576E2E1.jpeg)

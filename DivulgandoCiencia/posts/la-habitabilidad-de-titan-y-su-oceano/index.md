@@ -126,4 +126,4 @@ También se plantea la cuestión de cómo las biofirmas podrían modificarse qu�
 
 Este es el gran objetivo, tratar de evaluar a Titán como un sistema potencialmente habitable, creando una lista de biomarcadores potenciales e intentar indicar dónde en la superficie podría ser un buen lugar para buscarlos.
 
-[https://nai.nasa.gov/articles/2019/5/9/the-habitability-of-titan-and-its-ocean/](https://nai.nasa.gov/articles/2019/5/9/the-habitability-of-titan-and-its-ocean/)
+[https://astrobiology.nasa.gov/news/the-habitability-of-titan-and-its-ocean/](https://astrobiology.nasa.gov/news/the-habitability-of-titan-and-its-ocean/)

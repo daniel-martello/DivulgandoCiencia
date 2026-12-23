@@ -31,4 +31,4 @@ Fotos tomada desde la nueva órbita
 
 ![](images/img_1504-1024x968.jpg)
 
-[https://www.asteroidmission.org/?latest-news=nasas-osiris-rex-mission-breaks-another-orbit-record](https://www.asteroidmission.org/?latest-news=nasas-osiris-rex-mission-breaks-another-orbit-record)
+[https://www.nasa.gov/missions/nasas-osiris-rex-mission-breaks-another-orbit-record/](https://www.nasa.gov/missions/nasas-osiris-rex-mission-breaks-another-orbit-record/)

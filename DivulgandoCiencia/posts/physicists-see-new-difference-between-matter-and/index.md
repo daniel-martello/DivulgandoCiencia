@@ -16,4 +16,4 @@ Hace tiempo que los científicos de partículas vienen buscando violaciones en l
 
 Recientemente se ha detectado un comportamiento en la partícula Meson D que indicaría una violación CP. Su efecto es muy pequeño para explicar por sí solo la asimetría. No es la única violación CP conocida pero esta es la primera reproducida en laboratorio donde vemos que la naturaleza tiene una preferencia por la materia por sobre la antimateria.
 
-[https://www.investigacionyciencia.es/noticias/por-qu-hay-materia-un-nuevo-caso-de-diferencia-entre-la-materia-y-la-antimateria-17326?utm\_source=Facebook&utm\_medium=Social&utm\_campaign=fb](https://www.investigacionyciencia.es/noticias/por-qu-hay-materia-un-nuevo-caso-de-diferencia-entre-la-materia-y-la-antimateria-17326?utm_source=Facebook&utm_medium=Social&utm_campaign=fb)
+*Fuente: «¿Por qué hay materia? Un nuevo caso de diferencia entre la materia y la antimateria», revista Investigación y Ciencia (cerró en 2023).*

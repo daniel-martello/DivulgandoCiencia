@@ -45,4 +45,4 @@ Por tanto, Dawid sostiene que tales argumentos pueden ser entendidos como criter
 
 Ademas ha puesto de manifiesto que la física actual quizás haya entrado en una fase que podría diferir de su historia pasada en, nada más y nada menos, que la manera de entender lo que en ocasiones se considera el elemento esencial de la ciencia: el método científico.
 
-[https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/en-busca-del-planeta-x-669/los-lmites-del-mtodo-cientfico-14078](https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/en-busca-del-planeta-x-669/los-lmites-del-mtodo-cientfico-14078)
+*Fuente: «Los límites del método científico», revista Investigación y Ciencia (cerró en 2023).*

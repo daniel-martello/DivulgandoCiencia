@@ -17,4 +17,4 @@ La estrella, denominada TYC 8998-760-1 y situada a unos 300 años luz de la Tier
 
 Lo realmente fascinante de este trabajo es que continúa mostrándonos el enorme abanico de sistemas planetarios que existen en el cosmos, en órbita alrededor de todo tipo de estrellas. Estos sistemas planetarios parecen ser todos distintos y nuestro propio sistema solar podría ser una rareza única el la galaxia.
 
-https://www.investigacionyciencia.es/noticias/fotografan-por-primera-vez-un-sistema-de-varios-planetas-en-torno-a-una-estrella-como-el-sol-18914?utm\_medium=Social&utm\_campaign=fb&utm\_source=Facebook&fbclid=IwAR1WKwoBeEMoFZbAvhbObBESUQ-yDTOU\_mLi0hkP6behaIKIo1w0paUQSKk#Echobox=1596803189
+*Fuente: «Fotografían por primera vez un sistema de varios planetas en torno a una estrella como el Sol», revista Investigación y Ciencia (cerró en 2023).*

@@ -24,4 +24,4 @@ El sulfuro de dimetilo es aún más llamativo porque no conocemos ninguna otra a
 
 Estas mediciones deben ser confirmadas antes de concluir la presencia de vida
 
-[Webb Discovers Methane, Carbon Dioxide in Atmosphere of K2-18 b - NASA](https://www.nasa.gov/universe/exoplanets/webb-discovers-methane-carbon-dioxide-in-atmosphere-of-k2-18-b/?fbclid=IwAR2DYcSK9-YuWE6CpEUIdxW2rhcYblfW24wASAgXT0uOtcySDz6sTO0gfQw)
+[Webb Discovers Methane, Carbon Dioxide in Atmosphere of K2-18 b - NASA](https://science.nasa.gov/missions/webb/webb-discovers-methane-carbon-dioxide-in-atmosphere-of-k2-18-b/)

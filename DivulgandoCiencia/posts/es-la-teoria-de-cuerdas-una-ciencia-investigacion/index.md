@@ -77,4 +77,4 @@ A la vista de que algunas afirmaciones de la teoría sí son contrastables, y da
 
 Sin embargo, quien acepte la teoría del multiverso no logrará apartar la idea de que la misma devuelve un papel protagonista al hombre después de que Copérnico y Darwin se lo arrebataran. Pues, según esta teoría, el hombre no es sólo el afortunado retoño de un universo por lo demás casi despoblado, sino que representa, tal vez, un caso excepcional y extremadamente improbable de un observador inteligente en medio de un paisaje de universos. Ello hace del fenómeno de la vida algo aún más preciado de lo que ya es de por sí.
 
-[https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/pierde-energa-el-universo-511/es-la-teora-de-cuerdas-una-ciencia-8332](https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/pierde-energa-el-universo-511/es-la-teora-de-cuerdas-una-ciencia-8332)
+*Fuente: «¿Es la teoría de cuerdas una ciencia?», revista Investigación y Ciencia (cerró en 2023).*

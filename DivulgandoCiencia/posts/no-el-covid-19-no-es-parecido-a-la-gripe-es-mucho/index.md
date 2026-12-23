@@ -27,4 +27,4 @@ El 20% de los casos son severos, pudiendo necesitar hospitalización.
 
 Se estima que los síntomas más evidentes como problemas respiratorios y fiebre se desarrollarían en el 2,5% de las personas infectadas en 2.2 días y en el 97.5% de las personas infectadas en 11.5 días.
 
-[https://www.investigacionyciencia.es/blogs/psicologia-y-neurociencia/95/posts/es-el-coronavirus-peor-que-la-gripe-algunos-datos-18432?utm\_source=Facebook&utm\_medium=Social&utm\_campaign=fb+web](https://www.investigacionyciencia.es/blogs/psicologia-y-neurociencia/95/posts/es-el-coronavirus-peor-que-la-gripe-algunos-datos-18432?utm_source=Facebook&utm_medium=Social&utm_campaign=fb+web)
+*Fuente: «¿Es el coronavirus peor que la gripe? Algunos datos», revista Investigación y Ciencia (cerró en 2023).*

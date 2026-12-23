@@ -42,4 +42,4 @@ TESS creará un catálogo de miles de candidatos a exoplanetas utilizando este m
 
 Los socios del equipo de TESS incluyen el Instituto Tecnológico de Massachusetts, el Instituto Kavli de Astrofísica e Investigación Espacial, el Centro de Vuelo Espacial Goddard de la NASA, el Laboratorio Lincoln del MIT, Orbital ATK, el Centro de Investigación Ames de la NASA, el Centro Harvard-Smithsonian de Astrofísica y el Instituto de Ciencias del Telescopio Espacial
 
-[https://www.nasa.gov/content/about-tess](https://www.nasa.gov/content/about-tess)
+[https://science.nasa.gov/mission/tess/](https://science.nasa.gov/mission/tess/)

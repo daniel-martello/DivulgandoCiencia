@@ -78,9 +78,9 @@ Nota: Andrei Linde ya había desarrollado de manera independiente un modelo infl
 
 En el nuevo modelo inflacionario la disminución de la energía del campo escalar es menos abrupta y no ocurre por túnel cuántico. Como una canica deslizándose por una superficie curva, el estado final de energía, a diferencia del modelo original, se llega más lento y se obtiene luego de varias oscilaciones alrededor del mínimo. Durante estas oscilaciones se generan un infinidad de partículas que son las que finalmente conforman la materia del universo, explicando también la cantidad de materia presente problema en el universo.
 
-El siguiente link muestra una publicación conjunta entre Alan Guth y Paul Steinhardt.
+Alan Guth y Paul Steinhardt publicaron un artículo conjunto:
 
-[https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/miniceras-158/el-universo-inflacionario-2265](https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/miniceras-158/el-universo-inflacionario-2265)
+*«El universo inflacionario», revista Investigación y Ciencia (cerró en 2023).*
 
 En 1983, Andrei Linde se da cuenta que no es necesario que el campo escalar comience en su punto más alto de energía sino que podría comenzar en punto medio de la curva. De hecho, el campo podría no tener un máximo.  
 
@@ -94,7 +94,7 @@ Meses más tarde Alex Vilenkin demostró que cuando los efectos cuánticos son c
 
 En 1986, Andrei Linde se dio cuenta que su modelo de inflación caótica también podía ser eterno. Su publicación se llamó “el universo inflacionario autorregenerante y eterno”
 
-[https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/nuevos-mundos-198/el-universo-inflacionario-autorregenerante-5635](https://www.investigacionyciencia.es/revistas/investigacion-y-ciencia/nuevos-mundos-198/el-universo-inflacionario-autorregenerante-5635)
+*«El universo inflacionario autorregenerante y eterno», revista Investigación y Ciencia (cerró en 2023).*
 
 En esta nueva perspectiva de inflación eterna las burbujas de vacío real son creadas continuamente en ciertas regiones del universo mientras en otras el universo sigue expandiéndose exponencialmente. Puede inferirse que aunque las regiones de falso vacío fueran muy pequeñas e improbables inicialmente, se vuelven rápidamente mayoritarias. La inflación en ciertas áreas puede acabar muy deprisa, pero el volumen de falso vacío crece­rá sin fin. Se mantiene como una reacción en cadena y produce una estructura de tipo fractal  
 

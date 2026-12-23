@@ -13,4 +13,4 @@ La envoltura del coronavirus está dotada de una proteína S específica que le 
 
 Se están estudiando estrategias para inactivarla y evitar así la propagación de la enfermedad.
 
-[https://www.investigacionyciencia.es/noticias/por-qu-el-coronavirus-se-propaga-tan-fcilmente-entre-las-personas-18427?utm\_source=Facebook&utm\_medium=Social&utm\_campaign=fb](https://www.investigacionyciencia.es/noticias/por-qu-el-coronavirus-se-propaga-tan-fcilmente-entre-las-personas-18427?utm_source=Facebook&utm_medium=Social&utm_campaign=fbhttps://www.washingtonpost.com/graphics/2020/world/corona-simulator/)
+*Fuente: «Por qué el coronavirus se propaga tan fácilmente entre las personas», revista Investigación y Ciencia (cerró en 2023).*
