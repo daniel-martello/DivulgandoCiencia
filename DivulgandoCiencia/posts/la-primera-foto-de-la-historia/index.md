@@ -1,6 +1,6 @@
 ---
 title: "La primera foto de la historia"
-date: 2018-07-29
+date: 2018-07-28
 categories:
   - "fotografia"
   - "historia-de-la-ciencia"

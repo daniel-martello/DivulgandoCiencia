@@ -114,6 +114,17 @@
     }
 }
 
+/* 8 bis. Videos propios (.mp4 guardados en images/), del ancho del texto.
+      Los verticales no pasan del 80 % del alto de la pantalla. */
+.article-content .video-propio {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 80vh;
+    margin: 0 auto;
+    border-radius: 8px;
+}
+
 /* 9. "También te puede interesar", al final de cada entrada: 3 por fila
       en computadora y 2 en celular, sin tener que desplazarse al costado. */
 .relacionados .article-list--tile {

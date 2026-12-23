@@ -2,7 +2,7 @@
 aliases:
   - "/jwst-confirma-las-mediciones-de-ho-del-hubble-y-pone-al-modelo-cosmologico-estandares-lamda-cdm-contra-las-cuerdas/"
 title: "JWST confirma las mediciones de Ho del Hubble y pone al modelo cosmológico estándar Lamda CDM contra las cuerdas"
-date: 2025-01-08
+date: 2025-01-07
 categories:
   - "cosmologia"
   - "exploracion-espacial"

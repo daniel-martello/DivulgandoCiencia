@@ -1,6 +1,6 @@
 ---
 title: "Un orgullo argentino en casa"
-date: 2019-10-22
+date: 2019-10-21
 categories:
   - "teorias-del-todo"
   - "fisica"

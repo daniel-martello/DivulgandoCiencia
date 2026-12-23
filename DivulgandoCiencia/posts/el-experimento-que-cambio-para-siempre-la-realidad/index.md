@@ -1,6 +1,6 @@
 ---
 title: "El experimento que cambió para siempre nuestra percepción de la realidad física"
-date: 2019-02-23
+date: 2019-02-22
 categories:
   - "mecanica-cuantica"
   - "fisica"

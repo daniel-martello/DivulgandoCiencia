@@ -26,6 +26,16 @@ Afortunadamente (o desafortunadamente, nuevamente, dependiendo de cómo se lo mi
 La propiedad que explotaremos es la posibilidad de reducir el problema de la factorización a otro problema distinto, mas simple, llamado búsqueda de períodos.
  
 
+Veamos la secuencia de potencias de 2 (2, 4, 8, 16, 32, 64, 128, 256, 512, 1024) mod 15 (resto cuando se divide cada potencia de 2 por 15), de 2 mod 17 y de 2 mod 21. Como puede verse las potencias de 2 mod 15 nos da una secuencia periódica, con período 4, mientras que las potencias de 2 mod 17 nos da una secuencia periódica, con período 8 y las potencias de 2 mod 21 nos da una secuencia periódica, con período 6.
+
+![](images/image-37.png)
+
+Ahora bien, ¿existe alguna regla general a partir de la cual podamos predecir el período? Hay un patrón descubierto por Euler en la década de 1760.
+
+Sea N el producto de dos números primos, p y q, y considere la secuencia:
+
+![](images/image-1.png)
+
 Si **_g_** no es divisible por **_p_** o **_q_**, entonces siempre ocurrirá que existirá un **_r_** tal que:
 
 ![](images/image-2.png)

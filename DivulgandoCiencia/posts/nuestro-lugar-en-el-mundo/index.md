@@ -2,7 +2,7 @@
 aliases:
   - "/631-2/"
 title: "Nuestro lugar en el mundo"
-date: 2019-02-08
+date: 2019-02-07
 categories:
   - "astronomia"
   - "filosofia-de-la-ciencia"

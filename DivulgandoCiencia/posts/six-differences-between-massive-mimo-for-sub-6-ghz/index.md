@@ -2,7 +2,7 @@
 aliases:
   - "/six-differences-between-massive-mimo-for-sub-6-ghz-and-mmwave-massive-mimo/"
 title: "Diferencias entre Massive MIMO en espectro sub 6 GHz y mmWave"
-date: 2018-02-09
+date: 2018-02-08
 categories:
   - "telecomunicaciones"
   - "tecnologia"

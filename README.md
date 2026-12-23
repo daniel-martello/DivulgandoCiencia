@@ -27,6 +27,7 @@ GitHub arma y publica el sitio solo cada vez que se agrega o cambia algo en `mai
    - `categories`: una o más de las categorías de `DivulgandoCiencia/categories/` (ejemplo: `"cosmologia"`). Lo ideal son 2 a 4 categorías por entrada.
    - `coverImage`: el nombre de la imagen de portada, guardada en `images/`. Si no hay portada, borrá la línea.
 3. Escribí el texto debajo, en Markdown. Las imágenes van en la carpeta `images` de la entrada.
+   Los videos `.mp4` se ponen igual que una imagen: `![](images/mi-video.mp4)`.
 4. Guardá los cambios en GitHub (commit y push, o "Add file > Upload files" desde la web).
    En uno o dos minutos la entrada aparece en el blog, en la portada, en su categoría y en el buscador.
 

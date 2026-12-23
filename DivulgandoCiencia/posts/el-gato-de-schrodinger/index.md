@@ -1,6 +1,6 @@
 ---
 title: "El gato de Schrödinger"
-date: 2019-03-03
+date: 2019-03-02
 categories:
   - "mecanica-cuantica"
   - "fisica"

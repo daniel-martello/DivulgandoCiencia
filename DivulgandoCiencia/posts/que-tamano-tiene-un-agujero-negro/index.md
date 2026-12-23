@@ -1,6 +1,6 @@
 ---
 title: "¿Que tamaño tiene un agujero negro?"
-date: 2019-02-05
+date: 2019-02-04
 categories:
   - "astronomia"
   - "cosmologia"

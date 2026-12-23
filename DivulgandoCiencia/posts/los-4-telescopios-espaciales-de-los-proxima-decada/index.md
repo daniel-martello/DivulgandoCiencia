@@ -1,6 +1,6 @@
 ---
 title: Los 4 telescopios espaciales de la próxima década que NO SE CONCRETARON
-date: 2020-06-15
+date: 2020-06-14
 lastmod: 2026-12-22
 categories:
   - exploracion-espacial

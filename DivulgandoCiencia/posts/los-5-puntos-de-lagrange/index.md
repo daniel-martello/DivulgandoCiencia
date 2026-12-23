@@ -16,6 +16,8 @@ En todo sistema de 2 cuerpos, existen 5 puntos donde las gravedades combinadas s
 
 Veamos como ejemplo, los 5 puntos de Lagrange para la configuración Sol-Tierra.
 
+![](images/puntos-lagrange.mp4)
+
 Los puntos L1, L2 y L3 están alineados entre sí, y L4 y L5 están en los puntos de los triángulos equiláteros.
 
 ### El punto L1

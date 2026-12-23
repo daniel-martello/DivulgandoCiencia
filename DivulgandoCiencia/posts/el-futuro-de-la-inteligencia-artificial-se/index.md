@@ -2,7 +2,7 @@
 aliases:
   - "/el-futuro-de-la-inteligencia-artificial-se-definira-en-40-anos/"
 title: "El futuro de la inteligencia artificial se definirá en 40 años"
-date: 2018-04-03
+date: 2018-04-02
 categories:
   - "inteligencia-artificial"
   - "tecnologia"

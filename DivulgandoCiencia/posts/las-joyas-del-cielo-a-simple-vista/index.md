@@ -1,6 +1,6 @@
 ---
 title: "Las joyas del cielo a simple vista (magnitud 2 o inferior)"
-date: 2020-10-21
+date: 2020-10-20
 categories:
   - "astronomia"
   - "observacion-del-cielo"

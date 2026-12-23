@@ -2,7 +2,7 @@
 aliases:
   - "/atomos-del-espacio-y-del-tiempo-investigacion-y-ciencia-investigacion-y-ciencia/"
 title: "Átomos de espacio y tiempo"
-date: 2010-08-23
+date: 2010-08-22
 categories:
   - "teorias-del-todo"
   - "fisica"

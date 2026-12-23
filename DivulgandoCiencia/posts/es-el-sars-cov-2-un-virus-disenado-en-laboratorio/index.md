@@ -2,12 +2,14 @@
 aliases:
   - "/2452-2/"
 title: "Es el SARS-CoV-2 un virus diseñado en laboratorio?"
-date: 2020-04-01
+date: 2020-03-31
 categories:
   - "biologia-y-salud"
   - "noticias"
 coverImage: "img_5556.jpg"
 ---
+
+![](images/informe-rai.mp4)
 
 Como puede verse ya en 2015 demostraron que se podia adosar en laboratorio una proteina al SARS-CoV (virus del SARS) haciendolo muy facilmente transmisible entre humanos. La intención era (supuestamente) alertar y preparar. Pariticiparon cientificos de USA y China, especificamente en Wuhan, donde tienen el centro de virología más importante de China. Esto no es una conjetura, ni una teoría conspirativa. El paper asociado a este trabajo esta publicado en el prestigioso sitio Nature y reverenciado en varios otros como US National library of Medicine
 

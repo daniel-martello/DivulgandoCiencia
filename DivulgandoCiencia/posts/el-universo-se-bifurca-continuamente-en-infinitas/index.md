@@ -3,7 +3,7 @@ aliases:
   - "/el-universo-se-bifurca-continuamente-en-infinitas-copias/"
   - "/eee/"
 title: "El universo se bifurca continuamente en infinitas copias"
-date: 2019-11-05
+date: 2019-11-04
 categories:
   - "mecanica-cuantica"
   - "fisica"

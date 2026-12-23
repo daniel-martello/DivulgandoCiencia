@@ -1,6 +1,6 @@
 ---
 title: "¿Estamos solos en el Universo?"
-date: 2024-12-30
+date: 2024-12-29
 categories:
   - "astrobiologia"
   - "astronomia"

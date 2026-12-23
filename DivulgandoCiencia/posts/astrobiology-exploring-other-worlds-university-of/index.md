@@ -2,7 +2,7 @@
 aliases:
   - "/astrobiology-exploring-other-worlds-university-of-arizona/"
 title: "Astrobiology - Exploring Other Worlds"
-date: 2020-06-24
+date: 2020-06-23
 categories:
   - "cursos"
   - "astrobiologia"

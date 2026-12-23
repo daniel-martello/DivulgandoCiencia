@@ -2,7 +2,7 @@
 aliases:
   - "/betelgeuse-no-tan-grande-ni-tan-lejos-como-se-pensaba/"
 title: "Betelgeuse: no tan grande ni tan lejos como se pensaba"
-date: 2020-10-20
+date: 2020-10-19
 categories:
   - "astronomia"
   - "observacion-del-cielo"
