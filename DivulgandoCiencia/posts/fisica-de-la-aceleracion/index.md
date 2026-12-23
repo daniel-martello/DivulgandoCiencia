@@ -231,7 +231,7 @@ $$T_{1/4\ \text{milla}} = 7{,}58 \cdot \sqrt[3]{\frac{m}{P}}$$
 
 m: masa (peso) del vehículo con conductor expresada en kg
 
-P: potencia máxima a la rueda expresada en CV
+P: potencia promedio a la rueda durante el recorrido, expresada en CV (como aproximación, usaremos la potencia máxima a la rueda)
 
 Como puede verse, el tiempo necesario para cubrir un cierto espacio es función directa de la raíz cúbica de la relación peso/potencia y para alcanzar una cierta velocidad es función directa de la relación peso/potencia.
 
@@ -239,7 +239,7 @@ Ej: Para un Bora 1.8T de 180 CV (155 CV a la rueda) y peso de 1320 kg + 75 kg de
 
 $$T_{1/4\ \text{milla}} = 7{,}58 \cdot \sqrt[3]{\frac{1415}{155}} = 15{,}8\ \text{s}$$
 
-Esta fórmula es una aproximación y en general sobreestima el tiempo porque asume algo que no es cierto: que la aceleración posee un valor constante.
+Esta fórmula es solo una aproximación, porque asume 2 cosas que no son ciertas: que la aceleración posee un valor constante y que la potencia promedio es igual a la máxima. Ambos errores se compensan en parte y por eso el resultado es razonable.
 
 Es por esto que se han desarrollado ecuaciones empíricas tomadas de muestras lo suficientemente grandes de ejemplos reales. Una de las últimas y más precisas es la propuesta por la revista Road & Track, que ha llegado a estas ecuaciones usando curvas de aproximación de cuadrados mínimos usando cientos de tests:
 
@@ -259,11 +259,11 @@ $$T_{100\ \text{km/h}} = 0{,}76 \cdot \left( \frac{1415}{180} \right) + 1{,}77 =
 
 Ahora bien, relacionando ambas llegamos a:
 
-$$T_{1/4\ \text{milla}} = 9{,}75 \cdot \left( T_{100\ \text{km/h}} - 1{,}77 \right)^{0{,}2574}$$
+$$T_{1/4\ \text{milla}} = 9{,}71 \cdot \left( T_{100\ \text{km/h}} - 1{,}77 \right)^{0{,}2574}$$
 
 Su recíproca es:
 
-$$T_{100\ \text{km/h}} = \frac{{T_{1/4\ \text{milla}}\ }^{3{,}885}}{6896{,}56} + 1{,}77$$
+$$T_{100\ \text{km/h}} = \frac{{T_{1/4\ \text{milla}}\ }^{3{,}885}}{6851} + 1{,}77$$
 
 Otra ecuación empírica que relaciona ambos tiempos es:
 
@@ -311,7 +311,7 @@ Como puede verse, el torque de un motor decrece en ambos extremos de la gráfica
 
 Cuando la velocidad de giro es lo suficientemente alta, la eficiencia volumétrica disminuye, es decir, aparecen complicaciones para llenar los cilindros con mezcla y para liberar los gases de escape con suficiente rapidez. Esa es la razón por la cual el torque comienza a disminuir por encima de cierto régimen.
 
-En bajas vueltas, el torque del motor es bajo por varias razones. La primera y fundamental es porque el bajo régimen se logra con bajo llenado del cilindro (ralentí o poco acelerador). Además, en un motor de 4 tiempos, el motor entrega torque en uno de cada 4 ciclos. Es decir, que solo ¼ del tiempo entrega torque. Por lo tanto, el torque que uno mide es el valor promedio en el tiempo. Cuando el régimen comienza a disminuir por debajo de ciertos valores, el torque promedio comienza a disminuir considerablemente.
+En bajas vueltas, el torque del motor (medido siempre con el acelerador a fondo) también es menor, por varias razones. La primera es que los cilindros se llenan peor: el aire entra con poca velocidad y los tiempos de apertura de las válvulas suelen estar pensados para regímenes más altos. Además, cada ciclo dura más, y por lo tanto se pierde más calor a través de las paredes del cilindro y más presión por las fugas entre el pistón y el cilindro. Y en los motores con turbocompresor, a bajas vueltas los gases de escape todavía no alcanzan para que el turbo entregue toda su presión.
 
 La curva de potencia de ese mismo motor genérico es la siguiente:
 
@@ -345,7 +345,7 @@ Aquí pueden verse las curvas de potencia de ambos vehículos:
 
 La curva azul es la del Bora 1.8T y la roja es la del C4 VTS. Puede verse claramente que, si bien ambos motores entregan la misma potencia máxima, el motor turbocargado del VW entrega casi 25 CV más que el aspirado del Citroën en prácticamente todo el rango de regímenes entre 2000 y 5000 rpm.
 
-Esto se debe a que el motor turbocargado del VW eroga un torque mayor que el del Citroën: 26 kgm casi constantes entre 2000 y 5500 rpm, lo cual se traduce en una potencia mayor en todo el régimen, mientras que el motor aspirado del Citroën posee una curva de torque no tan plana que varía entre 17 y 20 kgm.
+Esto se debe a que el motor turbocargado del VW eroga un torque mayor que el del Citroën: unos 24 kgm casi constantes entre 2000 y 5500 rpm, lo cual se traduce en una potencia mayor en todo el régimen, mientras que el motor aspirado del Citroën posee una curva de torque no tan plana que varía entre 17 y 20 kgm.
 
 Simulación hecha con CARTEST 2000.
 
@@ -372,7 +372,7 @@ Simulación hecha con CARTEST 2000.
 
 | Recuperación | Cambio | VW Bora 1.8T | Citroën C4 VTS |
 |---|---|---|---|
-| 10-100 km/h | 1.º | 7,3 s | 7,9 s |
+| 10-100 km/h | saliendo en 1.º | 7,3 s | 7,9 s |
 | 40-80 km/h | 2.º | 3,6 s | 4,0 s |
 | 40-80 km/h | 3.º | 5,5 s | 6,1 s |
 | 40-80 km/h | 4.º | 7,6 s | 9,2 s |
@@ -389,11 +389,11 @@ Aceleración 0-100 km/h: 8 s (Bora 1.8T) vs 8,3 s (C4 VTS)
 
 Aceleración ¼ milla: 16 s (Bora 1.8T) vs 16,2 s (C4 VTS)
 
-No obstante, esta diferencia en términos de aceleración no es tan grande como podría sugerir la diferencia de las curvas de potencia entre ambos motores, pero las figuras de recuperación sí favorecen ampliamente al Bora 1.8T.
+No obstante, esta diferencia en términos de aceleración no es tan grande como podría sugerir la diferencia de las curvas de potencia entre ambos motores, pero las figuras de recuperación sí favorecen al Bora 1.8T en 8 de las 10 pruebas, sobre todo en 4.º y 5.º a baja velocidad. El C4 VTS solo gana en 80-120 km/h en 3.º y en 120-160 km/h en 4.º, donde su motor trabaja a régimen alto.
 
 Esto se debe a que, en los procesos bruscos de aceleración, la mayor parte del tiempo el motor trabaja en una zona angosta de la curva en torno a la potencia máxima.
 
-Pero, cuando el motor se ve forzado a trabajar en un rango más amplio de la curva, como en los procesos de recuperaciones, allí se ven figuras claramente favorables al Bora 1.8T.
+Pero, cuando el motor se ve forzado a trabajar en un rango más amplio de la curva, como en los procesos de recuperaciones, allí se ven figuras mayormente favorables al Bora 1.8T.
 
 De todo esto, puede concluirse que, si la caja de cambios de un vehículo está correctamente dimensionada, o si tiene muchos cambios, la aceleración no dependerá mucho de la curva de potencia sino del valor máximo de la misma.
 
@@ -433,7 +433,7 @@ Nuevamente, el mismo efecto que antes. Puede verse que hasta los 6250 rpm, la po
 
 El Civic Si recién saca ventaja en el rango 6500 a 8000 rpm.
 
-Esto se debe a que el motor turbo del VW eroga un torque mayor que el del Civic, 26 kgm casi constantes entre 2000 y 5500 rpm, lo cual se traduce en una potencia alta en todo el régimen, mientras que el motor aspirado del Honda posee una curva de torque no tan plana que varía entre 15 y 20 kgm.
+Esto se debe a que el motor turbo del VW eroga un torque mayor que el del Civic, unos 24 kgm casi constantes entre 2000 y 5500 rpm, lo cual se traduce en una potencia alta en todo el régimen, mientras que el motor aspirado del Honda posee una curva de torque no tan plana que varía entre 15 y 20 kgm.
 
 Simulación hecha con CARTEST 2000.
 
@@ -460,7 +460,7 @@ Simulación hecha con CARTEST 2000.
 
 | Recuperación | Cambio | Honda Civic Si | VW Bora 1.8T |
 |---|---|---|---|
-| 10-100 km/h | 1.º | 7,5 s | 7,3 s |
+| 10-100 km/h | saliendo en 1.º | 7,5 s | 7,3 s |
 | 40-80 km/h | 2.º | 3,9 s | 3,6 s |
 | 40-80 km/h | 3.º | 5,7 s | 5,5 s |
 | 40-80 km/h | 4.º | 8,6 s | 7,6 s |
@@ -477,7 +477,7 @@ Aceleración ¼ milla: 16 s (Bora 1.8T) vs 16 s (Civic Si)
 
 La performance de estos 2 vehículos es virtualmente idéntica en términos de aceleración, aun cuando el Civic posee 20 CV más de potencia máxima.
 
-Nuevamente, las figuras de recuperación favorecen al motor turbocargado por las razones mencionadas anteriormente.
+Nuevamente, las figuras de recuperación favorecen al motor turbocargado por las razones mencionadas anteriormente, salvo en 80-120 km/h en 3.º, donde gana el Civic Si.
 
 Como conclusión es cierto que un vehículo de más "torque" (más potencia a regímenes medios) puede compensar una potencia máxima menor, pero esto, como vimos, es porque por alguna razón la caja de cambios del Civic Si no ha logrado sacar ventaja de esos 20 CV extras. Por otro lado, volvemos a enfatizar que el "torque" del Bora 1.8T se traduce en una curva de potencia más ancha que le saca en promedio 30 CV en casi todo el rango de régimen.
 
@@ -487,13 +487,18 @@ Hemos visto que la caja de cambios tiene un desempeño fundamental en los proces
 
 Como vimos, para un determinado cambio, la aceleración será función del torque del motor. Imaginemos que estamos en un proceso de aceleración de ¼ milla. Arrancamos y vamos acelerando en primera. Podemos sentir la fuerza que nos pega al respaldo del asiento como va creciendo a medida que el torque del motor va creciendo. Cuando pasamos el punto de máximo torque, sentimos la fuerza máxima y por ende la máxima aceleración. Entonces comenzamos a sentir como el torque del motor disminuye, aun cuando aún no hemos alcanzado la potencia máxima ni el régimen máximo del motor. Entonces, nos sentimos tentados de pasar el cambio. Sin embargo, si lo hacemos, el torque en las ruedas caerá más que si no lo hacemos pues el segundo cambio posee una relación de caja menor.
 
-**Por lo tanto, el procedimiento óptimo es estirar el cambio actual lo más posible, es decir, hasta la línea roja, aun cuando el torque del motor vaya disminuyendo, el torque en las ruedas será mayor que si pasamos a un cambio más alto.**
+**Por lo tanto, el procedimiento óptimo es estirar el cambio actual mientras el torque en las ruedas siga siendo mayor que el que tendríamos en el cambio siguiente, aun cuando el torque del motor vaya disminuyendo.**
+
+¿Hasta dónde hay que estirarlo? Como a una misma velocidad el torque en las ruedas es proporcional a la potencia, conviene pasar el cambio cuando la potencia que entrega el motor en el cambio actual cae por debajo de la que entregaría en el cambio siguiente. Eso siempre ocurre después del régimen de potencia máxima.
+
+- En los cambios bajos, donde las vueltas caen mucho al pasar de uno a otro, lo óptimo suele ser llegar hasta la línea roja.
+- En los cambios altos, que están más juntos, puede convenir pasar un poco antes. Por ejemplo, la potencia del Bora 1.8T cae de 180 CV a 5500 rpm a unos 157 CV a 6500 rpm. Si al pasar el cambio a 6500 rpm el motor baja a unas 5000 rpm, allí entrega unos 166 CV, es decir, más que antes de pasarlo. En ese caso conviene hacerlo un poco antes, cerca de las 6300 rpm.
 
 ## 6. Velocidad máxima alcanzable
 
 Cuando un vehículo se mueve por una superficie no inclinada, el motor debe contrarrestar 2 fuerzas: la fuerza de resistencia del aire y la fuerza de resistencia al rodamiento. Por esta razón, la velocidad máxima que podrá desarrollar dependerá de la potencia disponible en la rueda y del valor de estas 2 fuerzas de resistencia.
 
-El aire es un fluido que ofrece una resistencia a los cuerpos que se mueven a través de él. En el espacio exterior, donde no hay aire, cualquier vehículo puede acelerar indefinidamente (velocidad infinita, luego de un tiempo infinito). En presencia de aire, contrarrestar esta fuerza de rozamiento con el aire (Fd) consume potencia.
+El aire es un fluido que ofrece una resistencia a los cuerpos que se mueven a través de él. En el espacio exterior, donde no hay aire, una nave puede seguir acelerando mientras tenga combustible, aunque nunca podrá alcanzar la velocidad de la luz (un auto no podría hacerlo, porque sus ruedas no tendrían contra qué empujar). En presencia de aire, contrarrestar esta fuerza de rozamiento con el aire (Fd) consume potencia.
 
 Esta fuerza es función del área frontal (Af) del vehículo, del coeficiente de drag (Cd), de la densidad del aire (d) y del cuadrado de la velocidad (V²).
 
@@ -543,11 +548,11 @@ Reemplazando todos los valores:
 
 Para 100 km/h (27,78 m/s):
 
-$$\begin{aligned} P_{\text{rueda}} &= \frac{1}{2} \cdot 1{,}293 \cdot 2 \cdot 0{,}33 \cdot 27{,}78^{3} + 0{,}013 \cdot 12749 \cdot 27{,}78 \\ &= 13749\ \text{W} = 18\ \text{CV}\ (12 + 6) \end{aligned}$$
+$$\begin{aligned} P_{\text{rueda}} &= \frac{1}{2} \cdot 1{,}293 \cdot 2 \cdot 0{,}33 \cdot 27{,}78^{3} + 0{,}013 \cdot 12749 \cdot 27{,}78 \\ &= 13749\ \text{W} = 19\ \text{CV}\ (12{,}4 + 6{,}3) \end{aligned}$$
 
 Para 150 km/h (41,67 m/s):
 
-$$\begin{aligned} P_{\text{rueda}} &= \frac{1}{2} \cdot 1{,}293 \cdot 2 \cdot 0{,}33 \cdot 41{,}67^{3} + 0{,}013 \cdot 12749 \cdot 41{,}67 \\ &= 37772\ \text{W} = 51\ \text{CV}\ (41{,}5 + 9{,}5) \end{aligned}$$
+$$\begin{aligned} P_{\text{rueda}} &= \frac{1}{2} \cdot 1{,}293 \cdot 2 \cdot 0{,}33 \cdot 41{,}67^{3} + 0{,}013 \cdot 12749 \cdot 41{,}67 \\ &= 37772\ \text{W} = 51\ \text{CV}\ (42{,}0 + 9{,}4) \end{aligned}$$
 
 Para 200 km/h (55,55 m/s):
 
@@ -555,7 +560,7 @@ $$\begin{aligned} P_{\text{rueda}} &= \frac{1}{2} \cdot 1{,}293 \cdot 2 \cdot 0{
 
 Para 250 km/h (69,44 m/s):
 
-$$\begin{aligned} P_{\text{rueda}} &= \frac{1}{2} \cdot 1{,}293 \cdot 2 \cdot 0{,}33 \cdot 69{,}44^{3} + 0{,}013 \cdot 12749 \cdot 69{,}44 \\ &= 154407\ \text{W} = 210\ \text{CV}\ (195{,}5 + 15{,}5) \end{aligned}$$
+$$\begin{aligned} P_{\text{rueda}} &= \frac{1}{2} \cdot 1{,}293 \cdot 2 \cdot 0{,}33 \cdot 69{,}44^{3} + 0{,}013 \cdot 12749 \cdot 69{,}44 \\ &= 154407\ \text{W} = 210\ \text{CV}\ (194{,}3 + 15{,}7) \end{aligned}$$
 
 Esta es la potencia necesaria en la rueda para poder vencer la resistencia del aire y la resistencia al rodamiento.
 
@@ -584,14 +589,14 @@ Despejando V de esta ecuación:
 
 $$V = 66{,}47\ \text{m/s} = 239\ \text{km/h}$$
 
-Ahora bien, despejar V de la ecuación de arriba no es tarea sencilla, si no se dispone de herramientas apropiadas de cálculo. Por otro lado, para los rangos de velocidades usuales, el término de resistencia al rodamiento puede despreciarse (ya que es lineal con la velocidad) en comparación con el término de resistencia de rozamiento del aire (que es cúbico con la velocidad) cometiendo un error inferior al 5%.
+Ahora bien, despejar V de la ecuación de arriba no es tarea sencilla, si no se dispone de herramientas apropiadas de cálculo. Por otro lado, para velocidades máximas superiores a unos 180 km/h, el término de resistencia al rodamiento puede despreciarse (ya que es lineal con la velocidad) en comparación con el término de resistencia de rozamiento del aire (que es cúbico con la velocidad) cometiendo un error inferior al 5% en la velocidad. A velocidades más bajas el error crece: a 150 km/h es de alrededor del 7%.
 
 | Velocidad (km/h) | Potencia por el aire (CV) | Potencia por rodamiento (CV) |
 |---|---|---|
 | 100 | 12 | 6 |
 | 150 | 42 | 9 |
-| 200 | 100 | 12 |
-| 250 | 200 | 15 |
+| 200 | 99 | 13 |
+| 250 | 194 | 16 |
 
 Simplificando el cálculo considerablemente a la siguiente ecuación:
 
