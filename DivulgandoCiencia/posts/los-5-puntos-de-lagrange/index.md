@@ -52,4 +52,4 @@ Los puntos L4 y L5 del sistema Sol-Tierra son idéales para establecer colonias 
 
 Los puntos L1, L2 y L3 son metaestables, por lo que los objetos alrededor de estos puntos se alejan lentamente hacia sus propias órbitas alrededor del Sol a menos que mantengan sus posiciones, por ejemplo, utilizando un pequeño empuje periódico de cohetes. Es por eso que L1, L2 y L3 no "recolectan" objetos como L4 y L5.
 
-https://youtu.be/wx16npnSPUo
+https://www.youtube.com/watch?v=G0HfD6uTUo8
