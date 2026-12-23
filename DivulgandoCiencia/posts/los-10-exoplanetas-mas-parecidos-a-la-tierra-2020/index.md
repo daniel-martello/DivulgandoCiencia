@@ -1,4 +1,6 @@
 ---
+aliases:
+  - "/los-5-exoplanetas-mas-parecidos-a-las-tierra-2015/"
 title: "Los 10 exoplanetas más parecidos a la Tierra (dic 2026)"
 date: 2020-05-25
 lastmod: 2026-12-21
