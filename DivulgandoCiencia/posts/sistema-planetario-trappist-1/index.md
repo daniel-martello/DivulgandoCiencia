@@ -1,128 +1,121 @@
 ---
 title: "Las 7 maravillas de TRAPPIST-1"
 date: 2017-04-09
+lastmod: 2026-12-23
 categories:
   - "astrobiologia"
   - "astronomia"
   - "noticias"
 ---
 
-<figure>
+![Ilustración de la estrella TRAPPIST-1 y sus 7 planetas. Crédito: NASA/JPL-Caltech](images/ssc2018-04b2.jpg)
 
-![](images/ssc2018-04b2.jpg)
+A 40 años luz, en la constelación de Acuario, hay una estrella diminuta con siete planetas rocosos de tamaño parecido al de la Tierra. No conocemos otro sistema igual.
 
-<figcaption>
+La estrella se llama TRAPPIST-1 y figuraba en los catálogos desde 1999 con un nombre menos amable: 2MASS J23062928-0502285. En 2016, un equipo de astrónomos de Bélgica anunció que tenía planetas. Los encontró con el telescopio TRAPPIST (Telescopio Pequeño para Planetas y Planetesimales en Tránsito), en el observatorio La Silla, en Chile. Primero parecían tres. En febrero de 2017 ya eran siete.
 
-Las 7 maravillas de TRAPPIST-1
+Desde entonces el telescopio James Webb empezó a responder la gran pregunta: ¿alguno de esos mundos tiene aire?
 
-</figcaption>
+## Una estrella mínima y longeva
 
-</figure>
+TRAPPIST-1 es una enana roja ultrafría. Es 8 veces más pequeña que el Sol y tiene 11 veces menos masa, muy cerca del mínimo necesario para ser una estrella. Su tamaño es apenas mayor que el de Júpiter, pero su masa es más de 90 veces mayor.
 
-TRAPPIST-1, también conocida como 2MASS J23062928-0502285, es una estrella enana roja ultra fría de tipo espectral M8 V, que se encuentra a 40 años luz en la acuario descubierta en 1999 y rebautizadla en el 2015 cuando un un equipo de astrónomos de Bélgica descubrió 3 planetas rocosos orbitando está estrella con el telescopio TRAPPIST (Telescopio Pequeño para Planetas y Planetesimales en Tránsito) situado en el observatorio La Silla, en Chile. En marzo de 2017 se encontraron 4 planetas rocosos adicionales.
+Brilla unas 1.800 veces menos que el Sol y tiene alrededor de 7.600 millones de años, bastante más que los 4.600 millones de nuestro sistema solar. Y recién empieza: se estima que su combustible nuclear le alcanzará para unos 12 billones de años, 1.200 veces más de lo que durará el Sol.
 
-TRAPPIST-1 es 8 veces más pequeña y tiene 11 veces menos masa que el Sol. Esta en el límite inferior de masa para una Estrella. Su tamaño es apenas más grande que Júpiter pero su masa es 90 veces mayor. Tiene una luminosidad 2000 veces menor que el Sol y una edad de casi 7500 millones de años. Esto significa que este sistema es casi el doble de antiguo que nuestro sistema solar. Sin embargo, aun no ha transcurrido ni una milésima del tiempo que existirá pues se estima que TRAPPIST-1 no agotara su combustible nuclear hasta dentro de 12 billones de años, eso es 1200 veces más tiempo de lo que durara nuestro Sol.
+Tiene un defecto: es una estrella inquieta. Lanza unas seis llamaradas por día, y esa radiación puede arrancarles la atmósfera a los planetas que tiene cerca.
 
-## Sistema Planetario Atípico
+## Siete planetas muy apretados
 
-El sistema planetario de esta estrella es sumamente atípico e a la vez interesante. Es el único conocido que posee 7 planetas rocosos templados de tamaños similares a la Tierra (entre 0,77 y 1,15 veces el tamaño de la Tierra). Sus masas varían entre 0,33 y 1,15 de la masa terrestre. Además 3 de ellos, 1e, 1f y 1g. orbitan dentro de la zona habitable y 1 de ellos, 1d, se encuentra en el límite interior de dicha zona.
+Los siete planetas miden entre 0,76 y 1,13 veces lo que mide la Tierra, y tienen entre 0,33 y 1,37 veces su masa. Giran muy cerca de la estrella: el más lejano está a 9,3 millones de km, unas 6 veces más cerca que Mercurio del Sol. Por eso sus años duran entre un día y medio y 19 días.
 
-Los 7 planetas orbitan extremadamente cerca de la estrella, en solo un rango de 9,3 millones de km, es decir en una órbita 6,5 veces más pequeña que la órbita de Mercurio. La distancia entre los 2 más cercanos (1b y 1c) es de apenas 600 mil km (1,6 veces la distancia entre la Tierra y la Luna). Los 4 planetas que que forman el tándem potencialmente habitable (1d, 1e, 1f, 1g) se encuentran en un rango de 3,7 millones de km, una distancia que con la tecnología actual podemos cubrir en 1 semana de viaje.
+También están muy cerca entre sí. Entre las órbitas de b y c hay apenas unos 640 mil km, 1,7 veces la distancia de la Tierra a la Luna. Entre las de d y g hay 3,7 millones de km, un trayecto que con la tecnología actual podríamos cubrir en una semana.
 
-Al encontrarse tan cerca de la estrella, sus periodos orbitales son muy pequeños, los años de estos planetas duran entre 1,5 y 19 días.
+En el siguiente esquema puede verse el tamaño de todo el sistema comparado con el nuestro y con las lunas de Júpiter.
 
-En el siguiente esquema puede verse el tamaño de todo el sistema planetario comparado con el nuestro.
+![Las órbitas de TRAPPIST-1 comparadas con las lunas de Júpiter y con el sistema solar interior](images/img_1680-732x1024.jpg)
 
-![](images/img_1680-732x1024.jpg)
+Y en este, las órbitas de los 7 planetas. La zona gris es la zona habitable, donde podría haber agua líquida si el planeta tiene la atmósfera adecuada. Los planetas e, f y g están adentro. El d está en el borde interior.
 
-En el siguiente esquema podemos ver las orbitas exactas de cada uno de los 7 planetas y su posición dentro de la zona potencialmente habitable.
+![Las órbitas de los 7 planetas y la zona habitable, en gris](images/img_1679-1024x1002.jpg)
 
-![](images/img_1679-1024x1002.jpg)
+## Cuánta luz recibe cada uno
 
-El siguiente gráfico muestra un detalle de los tamaños versus los niveles de energía recibidos de la estrella. Puede verse que el mas perecido a la Tierra es 1d pues recibe apenas un 4% mas energía que la que recibe la Tierra. 1e recibe un 60%, de la energía que recibe la Tierra ubicándolo en una situación intermedia entre Marte y la Tierra. 1f recibe 1/3 de la energía que recibe la Tierra, muy similar al nivel de Marte. Finalmente 1g, al limite de la zona de habitabilidad, recibe 1/4 de la energía que recibe la Tierra.
+| Planeta | Duración del año | Tamaño (Tierra = 1) | Masa (Tierra = 1) | Luz que recibe (Tierra = 1) |
+|---|---|---|---|---|
+| **b** | 1,5 días | 1,12 | 1,37 | 4,15 |
+| **c** | 2,4 días | 1,10 | 1,31 | 2,21 |
+| **d** | 4,0 días | 0,79 | 0,39 | 1,12 |
+| **e** | 6,1 días | 0,92 | 0,69 | 0,65 |
+| **f** | 9,2 días | 1,05 | 1,04 | 0,37 |
+| **g** | 12,4 días | 1,13 | 1,32 | 0,25 |
+| **h** | 18,8 días | 0,76 | 0,33 | 0,14 |
 
-![](images/image-6.png)
+El planeta d es el que recibe una cantidad de luz más parecida a la nuestra, un 12% más. El e recibe el 65%, un punto intermedio entre la Tierra y Marte. El f recibe poco más de un tercio, casi lo mismo que Marte. Y el g, una cuarta parte.
 
-El siguiente gráfico muestra un detalle de las temperaturas de equilibrio. La temperatura de equilibrio es la temperatura a la que el planeta estaría solo por incidencia de la energía de la estrella. No tiene en cuenta la atmósfera ni geotermia y es solo función del flujo incidente y del albedo (su capacidad de reflejar la energía) del planeta. Vemos aquí que nuevamente 1d es el que tiene una temperatura mas perecida a la la de la Tierra. Luego le sigue 1e y finalmente 1f tiene temperaturas similares a las de Marte.
+El siguiente gráfico los compara con los planetas del sistema solar. Cuanto más a la izquierda, más luz reciben. Cuanto más arriba, más densos son.
 
-![](images/Fig8_col.png)
+![Luz recibida y densidad (descontando la compresión por la gravedad) de los planetas de TRAPPIST-1 y del sistema solar. Crédito: NASA/JPL-Caltech](images/luz-y-densidad.jpg)
 
-El siguiente gráfico muestra el resumen de las principales características físicas de los 7 planetas en comparación con los 4 planetas rocosos de nuestro sistema solar.
+Con la luz se puede calcular la temperatura de equilibrio: la que tendría el planeta sin contar el efecto de una atmósfera ni su calor interno. En ese cálculo, el d es el más cercano a la Tierra, le sigue el e, y el f se parece a Marte. La temperatura real puede ser muy distinta, porque depende del aire que tenga cada uno.
 
-![](images/1920px-PIA22094-TRAPPIST-1-PlanetLineup-20180205-1024x598.jpg)
+![Temperaturas de equilibrio de los planetas de TRAPPIST-1, en azul, comparadas con las de otros planetas](images/Fig8_col.png)
 
-Aquí puede verse que desde el mas parecido en composición es 1e, con una densidad apenas superior a la de la Tierra (5,6 g/cm3). El resto de los planetas poseen densidades de entre 0,72 y 0,88 de la de la Tierra (entre 4 y 4,8 g/cm3) con excepción de 1d cuya densidad es de 3,4 g/cm3 t probablemente sea un mundo acuático, con unas 250 veces mas agua que la Tierra.
+## De qué están hechos
 
-Las atmosferas de los 4 mas prometedores 1d, 1e, 1f y 1g similares en su composición no mostraron trazas de hidrogeno. La atmosfera de
+En 2021, un estudio midió las masas y los tamaños con mucha más precisión. Las densidades de los siete resultaron sorprendentemente parecidas entre sí, y algo menores de lo que tendrían si estuvieran hechos exactamente como la Tierra.
+
+Eso cambió una idea anterior. Con los datos de 2018, el d parecía tan liviano que se lo imaginaba como un mundo de agua, con unas 250 veces más agua que la Tierra. Las medidas nuevas le dan más densidad. Y como recibe demasiado calor, lo más probable es que el agua de su superficie se haya evaporado.
+
+¿Por qué son un poco menos densos que la Tierra? Hay varias explicaciones posibles: menos hierro en el núcleo, hierro mezclado con la roca, o una capa de agua en los planetas más fríos (e, f, g y h).
+
+![Los datos de los 7 planetas, medidos en 2021, y los del sistema solar. Crédito: NASA/JPL-Caltech](images/datos-2021.jpg)
+
+## Lo que vio el telescopio James Webb
+
+- **Planetas b y c:** sin señales de una atmósfera gruesa. El b parece ser roca pelada. El c podría conservar, como mucho, una atmósfera muy fina.
+- **Planeta d:** en agosto de 2025 se publicó que el Webb no encontró agua, metano ni dióxido de carbono. No tiene una atmósfera como la nuestra. Puede ser una roca sin aire, tener una atmósfera finísima como la de Marte o esconderla detrás de nubes altas.
+- **Planeta e:** sigue la duda. Los primeros cuatro tránsitos, publicados en septiembre de 2025, descartan una atmósfera cargada de hidrógeno. Los datos son compatibles con una atmósfera rica en nitrógeno, como la de la Tierra, y también con una roca pelada.
+- **Planetas f, g y h:** todavía no sabemos si tienen atmósfera.
+
+Lo difícil es que la estrella ensucia la señal con sus manchas y llamaradas. Por eso hay un programa para observar otros 15 tránsitos del planeta e, usando al b, que parece no tener aire, como referencia para restar el efecto de la estrella.
 
 ![Ilustración de los planetas de TRAPPIST-1. Crédito: NASA, ESA y STScI](images/trappist-hubble.jpg)
 
-Otra característica única se esté sistema es que 4 de sus 7 planetas se encuentran entra los 20 exoplanetas con mayor ESI (índice de similitud a la Tierra), y 2 de ellos entre los 6 más similares.
+## Los 3 más interesantes
 
-![](images/img_1671-1024x634.jpg)
+![Ilustración de TRAPPIST-1 d, e y f, de izquierda a derecha. Nadie los vio así: su aspecto es imaginario. Crédito: NASA/JPL-Caltech](images/planetas-d-e-f.jpg)
 
-## **Los 3 mas prometedores**
+### TRAPPIST-1 e
 
-### **TRAPPIST-1d**
+Hoy es el mejor candidato del sistema. Está en plena zona habitable, es rocoso, mide el 92% de la Tierra y es uno de los planetas templados que mejor podemos estudiar.
 
-<figure>
+### TRAPPIST-1 f
 
-![](images/image-4.png)
+Es casi del tamaño de la Tierra y recibe tan poca luz como Marte. Para tener agua líquida en la superficie necesitaría una atmósfera que lo abrigue. Todavía no sabemos si la tiene.
 
-<figcaption>
+### TRAPPIST-1 d
 
-**Representación artística de TRAPPIST-1d**
+Es el más parecido a la Tierra según el índice ESI, que solo compara el tamaño y la luz: figura en el puesto 5 de [los 10 exoplanetas más parecidos]({{< relref "posts/los-10-exoplanetas-mas-parecidos-a-la-tierra-2020" >}}), mientras que el e está en el 16. Pero lo que vio el Webb lo volvió menos prometedor. Es un buen ejemplo de por qué [parecido a la Tierra no significa habitable]({{< relref "posts/esi-y-habitabilidad" >}}).
 
-</figcaption>
+## Arte conceptual
 
-</figure>
+Mientras esperamos los datos, siempre se puede imaginar. La NASA hizo este afiche de turismo para visitar TRAPPIST-1 e, con los planetas vecinos en el cielo:
 
-### **TRAPPIST-1e**
+![Afiche turístico de TRAPPIST-1 e. Crédito: NASA/JPL-Caltech](images/trappistTravelbureau_small.jpg)
 
-<figure>
+Así podría ser la superficie de TRAPPIST-1 f:
 
-![](images/image-3.png)
+![Representación artística de la superficie de TRAPPIST-1 f. Crédito: NASA/JPL-Caltech](images/trappist-1f.jpg)
 
-<figcaption>
+Y para moverse entre los siete mundos, nada mejor que un mapa de subte:
 
-**Representación artística de TRAPPIST-1e**
+![Mapa humorístico del transporte entre los planetas de TRAPPIST-1. Crédito: Pascal Lee](images/img_6810-1024x515.jpg)
 
-</figcaption>
+---
 
-</figure>
+**Fuentes**
 
-### TRAPPIST-1f
-
-<figure>
-
-![](images/image-5.png)
-
-<figcaption>
-
-**Representación artística de TRAPPIST-1f**
-
-</figcaption>
-
-</figure>
-
-## Arte concepetual
-
-![](images/trappistTravelbureau_small.jpg)
-
-<figure>
-
-![](images/trappist-1f.jpg)
-
-<figcaption>
-
-Representación artística de la superficie de TRAPPIST-1f. Crédito: NASA/JPL-Caltech
-
-</figcaption>
-
-</figure>
-
-![](images/img_6810-1024x515.jpg)
-
-https://www.space.com/35790-seven-earth-size-planets-trappist-1-discovery.html
-
-[http://www.trappist.one/#timeline](http://www.trappist.one/#timeline)
+- Descubrimiento: [NASA/JPL, febrero de 2017](https://www.jpl.nasa.gov/news/nasa-telescope-reveals-largest-batch-of-earth-size-habitable-zone-planets-around-single-star/), [Space.com](https://www.space.com/35790-seven-earth-size-planets-trappist-1-discovery.html) y [trappist.one](http://www.trappist.one/#timeline)
+- Masas, tamaños, luz y composición: [Agol y otros, 2021](https://arxiv.org/abs/2010.01074)
+- Webb: [planetas b y c](https://arxiv.org/abs/2509.02128), [planeta d](https://esawebb.org/news/weic2516/), [planeta e](https://arxiv.org/abs/2509.05407) y [programa de 15 tránsitos](https://arxiv.org/abs/2512.07695)
+- Llamaradas: [Universidad de Colorado](https://www.colorado.edu/today/2025/12/04/new-research-flares-hot-tempered-star-could-inform-search-habitable-planets)

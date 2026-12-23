@@ -1,52 +1,102 @@
 ---
 aliases:
   - "/mejores-candidatos-para-encontrar-vida-extraterrestre-en-nuestro-sistema-solar/"
-title: "Los 3 mejores candidatos para encontrar vida extraterrestre en nuestro sistema solar"
+title: "Los 4 mejores candidatos para encontrar vida extraterrestre en nuestro sistema solar"
 date: 2018-12-02
+lastmod: 2026-12-23
 categories:
   - "astrobiologia"
   - "astronomia"
 coverImage: "imagen-7-1-1.jpg"
 ---
 
-Aunque la búsqueda de vida extraterrestre generalmente se enfoca en la habitabilidad potencial de los exoplanetas recientemente descubiertos, el primer contacto de la humanidad con vida extraterrestre podría ocurrir mucho más cerca de casa.
+La búsqueda de vida extraterrestre suele mirar a los exoplanetas, a decenas o cientos de años luz. Pero el primer encuentro podría ocurrir mucho más cerca de casa.
 
-Aunque ninguno de los otros planetas del Sistema Solar parece tener las condiciones adecuadas para albergar vida, hay indicios que apuntan a las lunas de Júpiter y Saturno. Combinados, los gigantes gaseosos tienen más de 160 lunas confirmadas, que van desde objetos asteroidales y rocosos hasta mundos geológicamente complejos del tamaño de un planeta. Escondidos entre la inmensa variedad de formas lunares, características y entornos, estos son los mejores lugares para buscar vida extraterrestre en el Sistema Solar:
+Hay dos caminos. Uno es Marte, que hoy es un desierto helado pero que hace miles de millones de años tuvo ríos y lagos. El otro son las lunas de Júpiter y Saturno. Entre los dos planetas suman 386 lunas confirmadas, desde rocas de pocos kilómetros hasta mundos del tamaño de un planeta, y algunas esconden agua líquida bajo el hielo.
 
-Europa
+Estos son los cuatro lugares que hoy parecen más prometedores. El orden es una opinión, no un ranking oficial: en ninguno se encontró vida.
 
-La más pequeña de las lunas galileanas de Júpiter es un poco más pequeña que la luna de la Tierra. Posee una corteza lisa y helada debajo de la cual la mayoría de los científicos cree que hay vasto océano subterráneo de agua líquida con 2 veces más agua que los océanos terrestres.
+## 1. Encélado
 
-Debido a su cercanía a Júpiter (es la segunda más cercana después de Io) y a su órbita es ligeramente excéntrica, su distancia desde Júpiter cambia a lo largo de la órbita, y esta variación en la distancia significa que la fuerza gravitacional que Júpiter ejerce sobre Europa también cambia. Además, al igual que la luna de la Tierra, Europa está bloqueada gravitacionalmente (siempre muestra la misma cara a Júpiter). Todo esto hace que Europa se estire y se contraiga a medida que órbita a Júpiter. Este constante estiramiento y relajación calienta el interior de Europa.
+Encélado es una luna de Saturno de apenas 500 km de diámetro, cubierta de hielo. Debajo tiene un océano global de agua salada, que se mantiene líquido porque la gravedad de Saturno la estira y la comprime en cada vuelta.
 
-![](images/img_1610.jpg)
+![Encélado, la luna helada de Saturno](images/img_1613.jpg)
 
-Mientras continúa el debate sobre que tan gruesa es la corteza de hielo de Europa, un descubrimiento de mayo de 2018 reveló la existencia de penachos, que ofrecen a los científicos una oportunidad increíble para estudiar la composición del océano sin necesidad de penetrar en la corteza.
+Lo que la hace única es que ese océano sale al espacio. Por las grietas del polo sur brotan chorros de vapor y hielo, tan potentes que alimentan uno de los anillos de Saturno. La sonda Cassini los atravesó y pudo analizarlos sin aterrizar ni perforar nada.
 
-Europa no solo tiene un gran reservorio de agua líquida, sino que también tiene algunos de los bloques de construcción para la vida en su superficie y los mecanismos geológicos para transportar esos compuestos al océano debajo. Junto con una tenue atmósfera de oxígeno molecular, estas características indican que Europa es uno de los lugares más atractivos para estudiar en la búsqueda de vida extraterrestre.
+![Los chorros de Encélado vistos por la sonda Cassini. Crédito: NASA/JPL/Space Science Institute](images/chorros-encelado.jpg)
 
-Titán
+En esos chorros aparecieron varios de los ingredientes que necesita la vida:
 
-En contraste, la luna más grande de Saturno, Titán, se destaca inmediatamente de todas las otras lunas del Sistema Solar, ya que no solo es la única luna que tiene una atmósfera densa, sino que también es el único lugar en el Sistema Solar, además de la Tierra, donde se pueden encontrar cuerpos estables de líquido en la superficie. De numerosas maneras, Titán desafía la sabiduría convencional sobre las características y la composición de las lunas.
+- **Energía:** hidrógeno, que probablemente viene de fuentes de agua caliente en el fondo del océano. En la Tierra hay microbios que lo combinan con dióxido de carbono para vivir, y producen metano.
+- **Fósforo:** se anunció en 2023. Es esencial para el ADN y fue la primera vez que se lo detectó en un océano fuera de la Tierra.
+- **Compuestos orgánicos:** desde 2018 se sabe que los hay grandes y complejos. En 2025 un nuevo análisis de los datos de Cassini encontró más tipos, en granos de hielo recién expulsados.
 
-Más grande que el planeta Mercurio, Titán tiene más en común con la Tierra que otras lunas; tiene un clima estacional, características superficiales familiares como ríos, dunas y deltas. Sin embargo, la atmósfera de Titán es nitrógeno, no oxígeno, y los fascinantes mares y ríos en su superficie son metano y etano líquidos, no agua.
+Hay una advertencia. Un experimento de 2025 mostró que la radiación del espacio también puede fabricar algunas de esas moléculas en el hielo, así que no todas tienen por qué venir del océano. Y tener los ingredientes no es lo mismo que tener vida.
 
-![](images/img_1612.jpg)
+La Agencia Espacial Europea estudia una misión con un orbitador y un módulo que aterrizaría en Encélado. El lanzamiento sería en 2042.
 
-Titán es también el lugar más distante que una sonda robótica ha aterrizado, el único lugar en el Sistema Solar exterior que alberga un aterrizaje, y sigue siendo la única luna que no sea la de la Tierra que la humanidad ha visitado.
+## 2. Europa
 
-El 14 de enero de 2005, la sonda de entrada a la atmósfera, Huygens, aterrizó en la superficie de Titán en una helada nevada de metano de -180 ºC . Los breves datos que reunió revelaron patrones climáticos complejos, luz solar tenue y una superficie de granos y rocas heladas en el lugar de aterrizaje. Sorprendentemente, Titán sigue siendo un fuerte candidato para la habitabilidad a pesar de las duras condiciones en su superficie. Algunos estudios han propuesto la existencia de agua líquida subsuperficial y las simulaciones han demostrado que los aminoácidos y los nucleótidos, los componentes básicos del ARN y el ADN, pueden formarse sin agua líquida utilizando los productos químicos disponibles en la atmósfera de Titán. Sin embargos, la química y el medio ambiente de Titán aún carecen de muchos de los requisitos característicos para la vida terrestre, por lo que, si la vida existe en Titán, tendría que ser diferente a cualquier organismo que exista en la Tierra.
+Europa es la más pequeña de las cuatro lunas galileanas de Júpiter, un poco menor que nuestra Luna. Bajo su corteza lisa y helada, la mayoría de los científicos cree que hay un océano con el doble de agua que todos los océanos de la Tierra.
 
-Encelado
+![Europa, la luna de Júpiter](images/img_1610.jpg)
 
-Teniendo una atmósfera delgada y escasa y sin características de superficie similares a la Tierra que sugieran viabilidad, Encelado no podría ser más diferente de su compañero, Titán. Su superficie lisa es el resultado de interacciones gravitacionales similares a las de Europa, y, al igual que Europa, su corteza helada esconde un océano global de agua salada bajo la superficie. Sin embargo, en Encelado, esas interacciones también impulsan la actividad tectónica, causando un laberinto de grietas, surcos y crestas en la superficie.
+El calor viene de las mareas. La órbita de Europa es un poco ovalada, así que la gravedad de Júpiter cambia a lo largo del camino. Ese estirar y aflojar constante calienta el interior. En su superficie hay, además, algunos de los compuestos que necesita la vida.
 
-Notablemente, existen poderosos géiseres en la región polar sur de Encelado responsables de uno de los anillos de Saturno. Entonces, aunque Encelado es pequeño en comparación con las otras lunas en esta lista, tiene un impacto considerable en su entorno.
+En los últimos años aparecieron dos dudas:
 
-![](images/img_1613.jpg)
+- **Los chorros de vapor quizás no existan.** Durante años se habló de géiseres como los de Encélado, vistos por el telescopio Hubble. En mayo de 2026, el mismo grupo de investigadores revisó 14 años de datos y concluyó que no hay pruebas suficientes. No los descarta, pero ya no se pueden dar por ciertos.
+- **El fondo del mar podría estar demasiado quieto.** Un estudio de enero de 2026 calculó que hoy casi no habría actividad geológica en el lecho del océano. Sin fuentes de agua caliente, a la vida le faltaría una fuente importante de energía. Es un cálculo, no una observación.
 
-En términos de habitabilidad, Encelado se destaca debido a un descubrimiento reciente en sus chorros: compuestos orgánicos macromoleculares complejos. Los científicos postulan que el material orgánico es expulsado del fondo del océano después de formarse en respiraderos hidrotermales profundos. En la Tierra, estos respiraderos y su compleja química son uno de los lugares más probables donde se cree que comenzó la vida. Del mismo modo, el océano de Encelado está repleto de hidrógeno, que podría ser utilizado como combustible por los organismos productores de metano en un proceso que, en la Tierra, es un soporte fundamental para la vida. Por lo tanto, Encelado no solo tiene agua líquida y una fuente de calor interna, sino que también alberga una variedad de compuestos orgánicos cuyos orígenes análogos en la Tierra son conocidos por albergar vida.
+La respuesta está en camino. La nave [Europa Clipper]({{< relref "posts/mision-espacial-europa-clipper" >}}) despegó en octubre de 2024, llegará a Júpiter en abril de 2030 y hará su primer sobrevuelo científico de Europa en 2031.
 
-Desde un mundo lleno de niebla de lagos químicos hasta exteriores lisos y helados que esconden vastos océanos subterráneos, las lunas del Sistema Solar ofrecen una inesperada diversidad de entornos en los que los astrobiólogos pueden buscar el descubrimiento de vida extraterrestre. Un logro sin precedentes no solo alterará la percepción de la humanidad sobre el significado de la vida sino que podría ofrecer respuestas sobre la vida aquí en la Tierra: dónde se originó y cómo surgió por primera vez hace más de 3.800 millones de años.
+## 3. Marte
 
-[https://www.forbes.com/sites/jesseshanahan/2018/08/07/these-are-the-most-likely-places-to-harbor-alien-life-in-our-solar-system/#31df97a17004](https://www.forbes.com/sites/jesseshanahan/2018/08/07/these-are-the-most-likely-places-to-harbor-alien-life-in-our-solar-system/#31df97a17004)
+La superficie actual de Marte es fría, seca y está castigada por la radiación. Lo interesante es su pasado: tuvo agua líquida, y las rocas de esa época pueden guardar rastros de microbios que hayan vivido entonces.
+
+En julio de 2024, el robot Perseverance encontró una roca con manchas parecidas a las de un leopardo en un antiguo valle por donde corrió un río. La llamaron Cheyava Falls. Las manchas contienen dos minerales, vivianita y greigita, que en la Tierra pueden formarse por la actividad de microbios.
+
+![La roca Cheyava Falls, con sus "manchas de leopardo", en Marte. Crédito: NASA/JPL-Caltech/MSSS](images/cheyava-falls.jpg)
+
+En septiembre de 2025, el estudio publicado en *Nature* la calificó como una "posible biofirma": algo que podría tener origen biológico, pero que necesita más pruebas. Esos minerales también se pueden formar sin vida.
+
+Para saberlo habría que traer la muestra a la Tierra, y ahí está el problema. El programa que iba a hacerlo quedó sin apoyo del Congreso de Estados Unidos en enero de 2026, por su costo. En noviembre, la NASA anunció que estudiará alternativas, con un informe previsto para fines de 2027 o comienzos de 2028. Mientras tanto, China planea lanzar en 2028 su propia misión, Tianwen-3, para traer rocas marcianas en 2031, aunque de otro lugar.
+
+## 4. Titán
+
+Titán, la luna más grande de Saturno, es más grande que el planeta Mercurio. Es la única luna con una atmósfera densa, y el único lugar fuera de la Tierra con líquidos estables en la superficie. Tiene estaciones, dunas, ríos, deltas y mares. Pero su aire es sobre todo nitrógeno, y sus ríos no son de agua: son de metano y etano, a unos 180 °C bajo cero.
+
+![Titán, la luna más grande de Saturno](images/img_1612.jpg)
+
+Es también el lugar más lejano donde aterrizó una nave. El 14 de enero de 2005, la sonda Huygens se posó en un suelo de granos y rocas de hielo, bajo una luz tenue.
+
+Titán es una gran fábrica de química orgánica. Algunas simulaciones mostraron que en su atmósfera se pueden formar piezas básicas de las proteínas y del ADN sin necesidad de agua líquida.
+
+Lo que está en discusión es su interior. Se pensaba que tenía un océano global de agua bajo el hielo. En diciembre de 2025, un nuevo análisis de los datos de Cassini propuso otra cosa: hielo blando, casi como un granizado, con bolsones de agua que podrían llegar a los 20 °C. Otros investigadores respondieron que el océano no está descartado. Según los autores del primer estudio, que no haya océano no impide que exista vida simple en esos bolsones.
+
+Si hay algo vivo en la superficie, entre el metano, tendría que ser muy distinto a cualquier organismo de la Tierra.
+
+La NASA prepara una misión para explorarla: Dragonfly, una nave con hélices que volará de un sitio a otro. Se lanzará a partir de 2028 y el viaje durará unos seis años.
+
+## ¿Por dónde empezar?
+
+| Lugar | A favor | En contra | Próxima misión |
+|---|---|---|---|
+| **Encélado** | Océano, energía, fósforo y compuestos orgánicos | Parte de los compuestos podría no venir del océano | Europea, en estudio, para 2042 |
+| **Europa** | Océano enorme | Chorros sin confirmar y fondo quizás inactivo | Europa Clipper, llega en 2030 |
+| **Marte** | Una roca con una posible señal de vida antigua | La superficie actual es muy hostil | Tianwen-3, prevista para 2028 |
+| **Titán** | Mucha química orgánica y líquidos en la superficie | Muy fría, y no se sabe si tiene océano | Dragonfly, desde 2028 |
+
+Encontrar vida en cualquiera de ellos, aunque fuera un microbio, cambiaría lo que sabemos sobre nosotros. Si apareció dos veces por separado en un mismo sistema solar, entonces la vida probablemente sea común en el universo. Y podría ayudarnos a entender cómo empezó acá, hace más de 3.500 millones de años.
+
+---
+
+**Fuentes**
+
+- El artículo original se basó en [Forbes, 2018](https://www.forbes.com/sites/jesseshanahan/2018/08/07/these-are-the-most-likely-places-to-harbor-alien-life-in-our-solar-system/)
+- Cantidad de lunas: [EarthSky, marzo de 2026](https://earthsky.org/space/more-moons-for-jupiter-and-saturn-total-satellite-discoveries/)
+- Encélado: [hidrógeno](https://www.jpl.nasa.gov/news/nasa-missions-provide-new-insights-into-ocean-worlds-in-our-solar-system/), [fósforo](https://www.jpl.nasa.gov/news/nasa-cassini-data-reveals-building-block-for-life-in-enceladus-ocean/), [compuestos orgánicos](https://www.washington.edu/news/2025/10/03/enceladus-saturn-nasa-cassini-life-habitability-organic-compounds), [efecto de la radiación](https://eos.org/articles/space-radiation-can-produce-some-organic-molecules-detected-on-icy-moons) y [misión europea](https://www.science.esa.int/web/cm25/l4-to-enceladus)
+- Europa: [chorros de vapor](https://earthsky.org/space/europas-water-vapor-plumes-hubble-space-telescope-swri/) y [fondo del océano](https://source.washu.edu/2026/01/jupiters-moon-europa-has-seafloor-that-may-be-quiet-lifeless/)
+- Marte: [posible biofirma](https://www.jpl.nasa.gov/news/nasa-says-mars-rover-discovered-potential-biosignature-last-year/), [cancelación del programa](https://www.livescience.com/space/mars/nasas-mars-sample-return-is-dead-leaving-china-to-retrieve-signs-of-life-from-the-red-planet) y [nuevo estudio de la NASA](https://earthsky.org/space/mars-sample-return-nasa-perseverance-rover-psra/)
+- Titán: [estudio de 2025](https://www.jpl.nasa.gov/news/nasa-study-suggests-saturns-moon-titan-may-not-have-global-ocean/), [respuesta sobre el océano](https://meetingorganizer.copernicus.org/EPSC2026/EPSC2026-920.html) y [Dragonfly](https://science.nasa.gov/blogs/dragonfly/2026/04/23/nasas-dragonfly-rotorcraft-gets-decked-out-tested/)
