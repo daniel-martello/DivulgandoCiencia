@@ -33,7 +33,7 @@ La datación radiométrica basada en uranio-plomo es un método preciso para tie
 
 El carbono está presente en todo organismo vivo. El carbono 14 es un isótopo radiactivo que posee una vida media de 5730 años. Este isótopo se produce en la atmósfera cuando los rayos cósmicos chocan con el aire y liberan neutrones, y uno de ellos impacta un átomo de nitrógeno, el principal elemento de la atmósfera. De la atmósfera es absorbido por las plantas en la fotosíntesis y llega a los animales a través de la alimentación de plantas u otros animales. Así que mientras los organismos vivientes se encuentran con vida, el carbono 14 es repuesto continuamente. Por lo tanto, la concentración de carbono 14 en los organismos vivos se mantiene prácticamente igual a la de la atmósfera.
 
-![](images/Karbon-14-le-Yas-Testi.jpg)
+![El ciclo del carbono 14: formación en la atmósfera, incorporación a los seres vivos y desintegración](images/ciclo-carbono-14.jpg)
 
 Pero cuando el organismo muere, ya no existe reposición y la concentración de carbono 14 del organismo muerto va disminuyendo a razón de la mitad cada 5730 años, porque cada átomo de carbono 14 que decae emite un electrón y vuelve a convertirse en nitrógeno. Midiendo la concentración de carbono 14 de una muestra, podemos establecer el tiempo que pasó desde que este organismo murió.
 
