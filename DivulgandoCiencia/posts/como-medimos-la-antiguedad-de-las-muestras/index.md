@@ -27,7 +27,7 @@ En 1956, el geoquímico Clair Patterson comparó las proporciones de plomo de va
 
 El uranio-plomo funciona especialmente bien en los circones, unos cristales diminutos y muy resistentes que al formarse atrapan uranio pero rechazan el plomo. Por eso, casi todo el plomo que contienen hoy proviene del decaimiento. Los más antiguos que conocemos, hallados en Australia dentro de rocas más jóvenes, tienen unos 4400 millones de años.
 
-![](images/imagen-1.png)
+![Datación uranio-plomo: con el tiempo, parte del uranio de una roca se transforma en plomo](images/datacion-uranio-plomo.jpg)
 
 ## Que son las pruebas de Carbono 14?
 
