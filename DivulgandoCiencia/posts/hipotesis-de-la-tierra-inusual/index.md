@@ -200,11 +200,11 @@ Durante cerca de 1000 millones de años, los organismos eucariotas fueron en su 
 
 <figure>
 
-![](images/img_1972-1024x297.jpg)
+![Línea de tiempo con ocho hitos, desde la formación de la Tierra hace 4540 millones de años hasta el Homo sapiens hace 300 mil años](images/historia-de-la-vida.jpg)
 
 <figcaption>
 
-Línea de tiempo de la evolución de la vida. El Cámbrico comenzó en realidad hace unos 539 millones de años
+Línea de tiempo de la evolución de la vida
 
 </figcaption>
 
