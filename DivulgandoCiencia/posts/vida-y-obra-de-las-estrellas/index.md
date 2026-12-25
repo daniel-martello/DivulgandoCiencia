@@ -61,19 +61,25 @@ Un dato importante es que muchas estrellas nacen en configuraciones dobles (estr
 
 La mayoría de las estrellas pasan el 90% de sus vidas fusionando hidrógeno en helio. A este proceso se lo llama “secuencia principal”. Cuanta más masa posee la estrella, más rápido fusionará el hidrógeno en helio y menor será su vida, siguiendo una función cuadrática inversa. Estrellas con la masa del Sol, duran unos 10 mil millones de años. Las estrellas más pequeñas, con masas 10 veces menores a la del Sol, pueden durar más de 100 veces más, esto es 1 billón de años (70 veces la edad actual del universo). Es decir, a todo efecto práctico esas estrellas pequeñas existirán por siempre. Por el contrario, estrellas más grandes, con masas 100 veces mayores a la del Sol, duran apenas 2 o 3 millones de años. Por lo tanto, existen estrellas que son casi tan viejas como el universo y aún no han vivido ni el 2% de su vida y hay otras estrellas, algunas que podemos ver hoy a simple vista, que no habían nacido aún cuando los dinosaurios dominaban la Tierra. Un ejemplo de ello son las "3 Marías". Los dinosaurios no tuvieron la suerte de presenciar la constelación más linda del firmamento: Orión.
 
-La fusión de hidrógeno en helio es la reacción nuclear que mantiene viva a la estrella durante el 90% de su vida, compensando la fuerza gravitatoria. El helio producido se va acumulando en el centro de la estrella, que es donde ocurre la fusión. Cuando el hidrógeno del centro se agota, la fusión continúa en una capa que rodea al núcleo de helio ("shell").
+<figure>
 
-![](images/img_1953.gif)
+![Recorrido de vida de una estrella según su masa, desde la nebulosa hasta la enana blanca, la estrella de neutrones o el agujero negro](images/vida-segun-masa.jpg)
+
+<figcaption>
+
+El final de una estrella depende de su masa
+
+</figcaption>
+
+</figure>
+
+La fusión de hidrógeno en helio es la reacción nuclear que mantiene viva a la estrella durante el 90% de su vida, compensando la fuerza gravitatoria. El helio producido se va acumulando en el centro de la estrella, que es donde ocurre la fusión. Cuando el hidrógeno del centro se agota, la fusión continúa en una capa que rodea al núcleo de helio ("shell").
 
 El núcleo de helio, que todavía no puede fusionarse, se contrae por efecto de la gravedad y se calienta. Ese calor acelera la fusión del hidrógeno en la capa que lo rodea, y la estrella comienza a expandirse. Al expandirse, su superficie se enfría y su coloración se vuelve más rojiza: por eso se llama gigante roja. Es decir que, en estrellas como el Sol, la expansión comienza antes de que se inicie la fusión del helio.
 
 Aunque su superficie es más fría, su brillo total es muy superior al brillo original que tenía cuando estaba en la secuencia principal. Una gigante roja típica tiene un tamaño de 10 a 50 veces el del Sol, y puede superar las 200 veces al final de su vida. Arturo, Aldebarán y nuestro Sol en el futuro son ejemplos de gigantes rojas. Cuando vemos gigantes rojas estamos viendo estrellas que están en el ocaso de su vida.
 
-![](images/img_1954.gif)
-
 Cuando la temperatura del núcleo supera los 100 millones de grados, el helio comienza a fusionarse formando carbono y oxígeno. En estrellas como el Sol, la estrella entonces se achica y se estabiliza por un tiempo. Cuando el helio del centro también se agota, queda un núcleo de carbono y oxígeno rodeado por una capa de helio que se fusiona en carbono y, más afuera, otra de hidrógeno que se fusiona en helio. La estrella vuelve a expandirse, esta vez más violentamente.
-
-![](images/img_1955.gif)
 
 Algunas estrellas, después de salir de la secuencia principal, pasan por un periodo de inestabilidad. Durante este periodo, la estrella varía de tamaño y brillo en ciclos regulares que van de unos pocos días a algunas semanas. A estas estrellas se las llama Variables Cefeidas. Las cefeidas clásicas tienen típicamente entre 3 y 13 masas solares, aunque existen otras poblaciones de menor masa. Lo interesante en estas estrellas es que el periodo de variación de luminosidad es función de su luminosidad absoluta (luminosidad real). La luminosidad que detectamos depende de la luminosidad real y de la distancia. Las Cefeidas con periodos más largos poseen más luminosidad absoluta. Entonces, midiendo el periodo de variabilidad, sabemos con precisión su luminosidad absoluta y con esto podemos medir con precisión su distancia, convirtiendo a este tipo de estrellas en un importante instrumento de medición astronómica. Recordemos que el método tradicional de medición de distancia se basa en la paralaje, es decir, cómo cambia la posición relativa de la estrella cuando la vemos desde extremos opuestos de la órbita terrestre alrededor del Sol, usando simplemente cálculos de trigonometría. Pero este método deja de ser preciso a grandes distancias: desde la Tierra alcanzaba para unos cientos de años luz, y hoy, con telescopios espaciales como Gaia, para miles. Utilizando las Cefeidas fue posible medir la distancia a nuestra galaxia vecina Andrómeda.
 
@@ -93,7 +99,17 @@ Ahora bien, si la estrella es lo suficientemente masiva, esto es, más de 8 masa
 
 Una estrella de este tipo, llegado este punto, se convierte en una súper gigante roja. Su tamaño puede crecer entre 100 y 1000 veces el tamaño del Sol. Antares y Betelgeuse son ejemplos de este tipo de estrellas, con tamaños de unas 700 veces el del Sol.
 
-![](images/img_1959-1.gif)
+<figure>
+
+![Tres estrellas cortadas para mostrar sus capas: secuencia principal, gigante roja avanzada y supergigante](images/interior-estrella.jpg)
+
+<figcaption>
+
+El interior de una estrella en las tres etapas que vimos
+
+</figcaption>
+
+</figure>
 
 Para estas estrellas, el límite de síntesis es el hierro. El hierro no puede fusionarse para liberar energía porque tiene la mayor energía de enlace por nucleón de todos los elementos. Esto significa que la energía necesaria para fusionar núcleos de hierro es mayor que la energía que se liberaría en el proceso. Por tanto, la estrella no sólo no puede compensar el progresivo aumento de la gravedad, sino que la presión interna disminuye contribuyendo a que el colapso gravitatorio sea imparable. Durante el colapso, los núcleos de hierro que se encuentran en la parte central son destrozados en protones y neutrones, que son comprimidos aún más. Finalmente, los protones capturan electrones y se convierten en neutrones. El núcleo de estas estrellas se convierte en nuevo material, materia neutrónica, la materia más densa y dura que pueda existir en el universo, si nuestras leyes de la física son correctas. Las fuerzas nucleares vienen al rescate de la estrella, impidiendo que la gravedad siga comprimiendo el núcleo.
 
