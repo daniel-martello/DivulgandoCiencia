@@ -61,3 +61,5 @@ Cadena de coincidencias
 ¿Qué podemos concluir? ¿Es probable que exista vida en algún otro lugar de la galaxia? Es muy probable que sí, dada la increíble vastedad de la galaxia y la velocidad con la que apareció en la Tierra. ¿Es probable que exista otra civilización tecnificada? Muy probablemente no, dada la cadena de circunstancias que condujo a nuestra existencia. 
 
 Estas consideraciones parecen indicar que podríamos ser únicos en toda la galaxia. Y si nuestro planeta es tan especial, resulta aún más importante conservarlo para nosotros, nuestros descendientes y todas las criaturas que moran en él.
+
+El desarrollo completo de estas ideas está en [Hipótesis de la Tierra Inusual]({{< relref "posts/hipotesis-de-la-tierra-inusual" >}}).
