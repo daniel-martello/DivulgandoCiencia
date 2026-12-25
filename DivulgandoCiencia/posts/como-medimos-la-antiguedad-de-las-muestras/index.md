@@ -23,7 +23,9 @@ Por lo tanto, con la excepción del plomo 204, las cantidades de todos los otros
 
 Así pues, usando la cantidad de plomo 204, que solo es nativo y se mantuvo inalterado a través del tiempo, y conociendo la proporción original entre los distintos plomos (que se puede obtener, por ejemplo, de un meteorito que casi no contiene uranio), podemos estimar las proporciones nativas de plomo 206 y plomo 207, que restaremos de las proporciones medidas en la actualidad. Estas restas nos proporcionan las cantidades de plomo 206 y plomo 207 que solo son consecuencia del decaimiento radiactivo de uranio 238 y uranio 235, respectivamente. Comparándolas con las cantidades de uranio 238 y uranio 235 que todavía quedan en la muestra, y conociendo sus vidas medias, podemos estimar por 2 caminos diferentes cuánto tiempo ha transcurrido desde que se formó la roca.
 
-En 1956, el geoquímico Clair Patterson comparó las proporciones de plomo de varios meteoritos y de sedimentos terrestres, y obtuvo una edad de unos 4550 millones de años para los meteoritos y para la Tierra. Ese valor sigue siendo aceptado en la actualidad.
+En 1956, el geoquímico Clair Patterson comparó las proporciones de plomo de varios meteoritos y de sedimentos terrestres, y obtuvo una edad de unos 4550 millones de años para los meteoritos y para la Tierra. Ese valor sigue siendo aceptado en la actualidad. Para lograrlo tuvo que construir un laboratorio ultralimpio, porque el plomo del ambiente contaminaba todas sus muestras. Ese hallazgo lo llevó a impulsar durante años la lucha contra la nafta con plomo.
+
+El uranio-plomo funciona especialmente bien en los circones, unos cristales diminutos y muy resistentes que al formarse atrapan uranio pero rechazan el plomo. Por eso, casi todo el plomo que contienen hoy proviene del decaimiento. Los más antiguos que conocemos, hallados en Australia dentro de rocas más jóvenes, tienen unos 4400 millones de años.
 
 ![](images/imagen-1.png)
 
@@ -35,6 +37,6 @@ El carbono está presente en todo organismo vivo. El carbono 14 es un isótopo r
 
 ![El ciclo del carbono 14: formación en la atmósfera, incorporación a los seres vivos y desintegración](images/ciclo-carbono-14.jpg)
 
-Pero cuando el organismo muere, ya no existe reposición y la concentración de carbono 14 del organismo muerto va disminuyendo a razón de la mitad cada 5730 años, porque cada átomo de carbono 14 que decae emite un electrón y vuelve a convertirse en nitrógeno. Midiendo la concentración de carbono 14 de una muestra, podemos establecer el tiempo que pasó desde que este organismo murió.
+Pero cuando el organismo muere, ya no existe reposición y la concentración de carbono 14 del organismo muerto va disminuyendo a razón de la mitad cada 5730 años, porque cada átomo de carbono 14 que decae emite un electrón y vuelve a convertirse en nitrógeno. Midiendo la concentración de carbono 14 de una muestra, podemos establecer el tiempo que pasó desde que este organismo murió. Por ejemplo, si a un hueso le queda el 25 % del carbono 14 original, pasaron 2 vidas medias (del 100 al 50 % y del 50 al 25 %), es decir, unos 11.460 años.
 
 Ese resultado necesita una corrección, porque la concentración de carbono 14 en la atmósfera no fue siempre la misma. Varió a lo largo de los siglos, y las pruebas nucleares casi la duplicaron en la década de 1960. Por eso las fechas se ajustan con curvas de calibración, construidas con muestras de edad conocida, como los anillos de los árboles. Los organismos marinos requieren además otra corrección, ya que el océano contiene carbono más viejo y suelen parecer unos 400 años más antiguos de lo que son.
