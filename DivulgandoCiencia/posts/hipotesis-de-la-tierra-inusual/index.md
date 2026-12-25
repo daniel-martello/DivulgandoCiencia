@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/solos-en-la-galaxia-a-pesar-de-la-enorme-cantidad/"
+  - "/solos-en-la-galaxia-a-pesar-de-la-enorme-cantidad-de-estrellas-que-existen-en-nuestra-galaxia-la-probabilidad-de-que-exista-una-civilizacion-como-la-nuestra-parece-altamente-improbable/"
 title: "Hipótesis de la Tierra Inusual"
 date: 2020-10-25
 categories:
