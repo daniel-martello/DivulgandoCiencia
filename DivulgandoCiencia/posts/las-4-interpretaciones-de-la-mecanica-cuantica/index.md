@@ -7,7 +7,7 @@ categories:
   - "mecanica-cuantica"
   - "filosofia-de-la-ciencia"
   - "fisica"
-coverImage: "img_0959.jpg"
+coverImage: "portada-4-formas.jpg"
 ---
 
 *Buena parte de este artículo sigue a ["Interpretations of Quantum Mechanics"](https://iep.utm.edu/int-qm/), de Peter J. Lewis, publicado en la Internet Encyclopedia of Philosophy.*
@@ -100,7 +100,7 @@ En esta teoría el proceso de colapso actúa instantáneamente en partes separad
 
 ### Eligiendo la mejor interpretación
 
-![](images/img_0959.jpg)
+![](images/portada-4-formas.jpg)
 
 Dejando a un lado interpretaciones como Copenhague que evitan describir el mundo cuántico, las interpretaciones discutidas anteriormente nos presentan una serie de imágenes ontológicas muy diferentes. 
 
