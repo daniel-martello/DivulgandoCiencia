@@ -15,9 +15,9 @@ Consideremos el átomo más simple que existe, el de hidrógeno. Posee un protó
 
 ![](images/image-1.jpeg)
 
-Esta es la forma en que se ensena por primera vez el modelo atómico, incluso en las universidades, es el Modelo de Rutherford del átomo. Sin embargo es incorrecto. Los electrones poseen carga eléctrica y al ser agitados emiten ondas electromagnéticas (fotones). Ese es el origen de la mayor parte de la luz que vemos en nuestra vida. La energía que posee un electrón es proporcional a la distancia en que se encuentra del núcleo. Por lo tanto, los electrones pierden energía, emiten fotones y se acercan al núcleo. Si aplicamos la mecánica de Newton a este proceso veríamos 2 fenómenos muy concretos:
+Esta es la forma en que se enseña por primera vez el modelo atómico, incluso en las universidades, es el Modelo de Rutherford del átomo. Sin embargo es incorrecto. Los electrones poseen carga eléctrica y al ser agitados emiten ondas electromagnéticas (fotones). Ese es el origen de la mayor parte de la luz que vemos en nuestra vida. La energía que posee un electrón es mayor cuanto más lejos se encuentra del núcleo. Por lo tanto, los electrones pierden energía, emiten fotones y se acercan al núcleo. Si aplicamos la mecánica de Newton a este proceso veríamos 2 fenómenos muy concretos:
 
-1. El proceso acabaría con el electrón colisionando con el protón en menos de uña mil millonésima de segundo (0,000000001 s). No existirían los átomos, las moléculas, ni nada físico, incluso nosotros.
+1. El proceso acabaría con el electrón colisionando con el protón en menos de una mil millonésima de segundo (0,000000001 s). No existirían los átomos, las moléculas, ni nada físico, incluso nosotros.
 
 3.  Durante el proceso el electrón emitiría todo tipo de fotones, de cualquier frecuencia, pues el proceso de acercamiento al núcleo sería continuo.
 
@@ -37,7 +37,7 @@ Consideremos una bola de billar sobre la mesa. En condiciones normales, podríam
 
 ![](images/ED783A44-C264-4FA2-8E4E-2A65476DC73E.jpeg)
 
-Esto es lo que en verdad lo que ocurre, solo que para objetos macroscópicos como una bola de billar, existe un único pico en una posición determinada (para un instante de tiempo) con una altura equivalente a 100% de probabilidad (en realidad será un probabilidad infinitamente próxima a 100%, pero nunca exactamente 100%)  
+Esto es lo que en verdad ocurre, solo que para objetos macroscópicos como una bola de billar, existe un único pico en una posición determinada (para un instante de tiempo) con una altura equivalente a 100% de probabilidad (en realidad será un probabilidad infinitamente próxima a 100%, pero nunca exactamente 100%)  
 
 ![](images/39ACA892-A430-4237-AC5F-F76A2ECE2D83.jpeg)
 
@@ -92,7 +92,7 @@ Por si esto no fuera suficiente hay un acto de magia final aún más asombroso q
 
 Es como si el átomo supiera que va a ser observado en el futuro y entonces se comporta como una partícula. Sea lo que sea que pase, es lisa y llanamente MÁGICO.
 
-Los científicos han pasado décadas intentando obtener una explicación lógica de lo que ocurre en este experimento. Una posible interpretación sería que el átomo en forma de onda trascienda el espacio que existe entre el canon, ranuras, detector y pantalla. El átomo es una onda que abarca todo, esta en todos lados al mismo tiempo y si lo medimos en cualquier punto, destruimos esa continuidad y el átomo se materializa en alguna posición. En otras palabras, los átomos (las partículas en general) no parecer tener una existencia real como las sillas, mesas, o animales, sino que adquiera existencia bajo ciertas circunstancias, cuando interactuamos con ellas (la observación es una interacción). Sin embargo, esta interpretación, que es la interpretación tradicional y se llama "interpretación de Copenhague" no resulta compatible con lo que otras leyes fundamentales de la físicas nos dicen.
+Los científicos han pasado décadas intentando obtener una explicación lógica de lo que ocurre en este experimento. Una posible interpretación sería que el átomo en forma de onda trascienda el espacio que existe entre el cañón, ranuras, detector y pantalla. El átomo es una onda que abarca todo, esta en todos lados al mismo tiempo y si lo medimos en cualquier punto, destruimos esa continuidad y el átomo se materializa en alguna posición. En otras palabras, los átomos (las partículas en general) no parecer tener una existencia real como las sillas, mesas, o animales, sino que adquiera existencia bajo ciertas circunstancias, cuando interactuamos con ellas (la observación es una interacción). Sin embargo, esta interpretación, que es la interpretación tradicional y se llama "interpretación de Copenhague" no resulta compatible con lo que otras leyes fundamentales de la físicas nos dicen.
 
 Todo lo descrito aquí es realmente lo que ocurre, así funciona la naturaleza a nivel microscópico.  
 
@@ -102,14 +102,20 @@ Dos caminos se bifurcaban en un bosque amarillo,
 Y apenado por no poder tomar los dos  
 Siendo un viajero solo, largo tiempo estuve de pie  
 Mirando uno de ellos tan lejos como pude,  
-Hasta donde se perdía en la espesura;Entonces tomé el otro, imparcialmente,  
+Hasta donde se perdía en la espesura;
+
+Entonces tomé el otro, imparcialmente,  
 Y habiendo tenido quizás la elección acertada,  
 Pues era tupido y requería uso;  
 Aunque en cuanto a lo que vi allí  
-Hubiera elegido cualquiera de los dos.Y ambos esa mañana yacían igualmente,  
+Hubiera elegido cualquiera de los dos.
+
+Y ambos esa mañana yacían igualmente,  
 ¡Oh, había guardado aquel primero para otro día!  
 Aun sabiendo el modo en que las cosas siguen adelante,  
-Dudé si debía haber regresado sobre mis pasos.Debo estar diciendo esto con un suspiro  
+Dudé si debía haber regresado sobre mis pasos.
+
+Debo estar diciendo esto con un suspiro  
 De aquí a la eternidad:  
 Dos caminos se bifurcaban en un bosque y yo,  
 Yo tomé el menos transitado,  
@@ -123,16 +129,20 @@ Lo que hemos visto aquí es una de las muchas manifestaciones de lo que en mecá
 
 La evolución del sistema según la ecuación de Schrödinger es muy similar a la evolución de un estado en la mecánica clásica. Es uniforme, reversible y completamente deterministica.
 
-El otro modo es completamente distinto y ocurre cuando observamos el sistema. Allí, la interpretación de Copenhague, nos dice que la función de onda "colapsa" y solo mediremos un resultado particular en la medición. El colapso es repentino y la evolución es no deterministica, es decir no es posible predecir con certeza el estado siguiente. Solo tendremos posibilidades. Suena adhoc? Lo es.
+El otro modo es completamente distinto y ocurre cuando observamos el sistema. Allí, la interpretación de Copenhague, nos dice que la función de onda "colapsa" y solo mediremos un resultado particular en la medición. El colapso es repentino y la evolución es no deterministica, es decir no es posible predecir con certeza el estado siguiente. Solo tendremos probabilidades. Suena adhoc? Lo es.
 
 Lo que de verdad molestó siempre a los físicos cuánticos es la introducción del "observador" en la teoría. Que es concretamente un "observador". Vale un microscopio, por ejemplo? O tiene que estar usándolo un observador humano consciente? Y que hay de una ardilla o una bacteria o un virus? O que tal una máquina, como una cámara de vídeo? Todas estas cuestiones se las conocen como "el problema de la medición". Luego de décadas la comunidad científica sigue sin ponerse de acuerdo en cómo enfocarlo.
 
-Una posible interpretación conocida como "Variables Ocultas", sostiene que la función de onda no representa la realidad física. Que existe una forma más profunda aún no descubierta de describir al mundo, en términos de la cual, la evolución sería completamente predecible. Esta interpretación fue propuesta por Max Born y apoyada por Instante.
+Una posible interpretación conocida como "Variables Ocultas", sostiene que la función de onda no representa por completo la realidad física. Que existe una forma más profunda aún no descubierta de describir al mundo, en términos de la cual, la evolución sería completamente predecible. Esta interpretación fue propuesta por Louis de Broglie en 1927 y desarrollada por David Bohm en 1952. Einstein también creía que a la teoría le faltaba algo, aunque la versión de Bohm no lo convenció.
 
 La segunda interpretación es aun más radical y supone simplemente negar todo la existencia de una realidad objetiva subyacente. Es la ya mencionada interpretación de Copenhague, llamada así por haber sido propuesta por Niels Bohr.
 
 Existe una tercera interpretación, mucho más simple y elegante. Está interpretación supone que la función de onda simplemente representa la realidad física. Así como Newton y Laplace habían concebido al mundo como un conjunto de partículas con posiciones y velocidades, un físico cuántico concibe al mundo como una función de onda y punto. No obstante, el problema de la medición sigue siendo un problema e incluso mayor en esta interpretación: si todo es únicamente una función de onda, que causa el colapso de dicha función y por qué resulta tan importante el acto de observación?
 
-Un joven físico llamado Hugh Everett III sugirió una solución en 1957. Postuló que solo existe la función de onda y que evoluciona en todo momento según la ecuación de Schrödinger. No hay colapsos, ni división fundamental entre el sistema observado y el observador, ni ningún papel fundamental en el proceso de observación. Según Everett la mecánica cuántica encajaba perfectamente en la visión determinística laplaciana del mundo. Pero si esto es cierto, por que nos parece que la función de onda colapsa cuando la observamos dando un único resultados de entre todos los posibles? La explicación se basa en una propiedad de la mecánica cuántica llamada "entrelazamiento".
+Un joven físico llamado Hugh Everett III sugirió una solución en 1957. Postuló que solo existe la función de onda y que evoluciona en todo momento según la ecuación de Schrödinger. No hay colapsos, ni división fundamental entre el sistema observado y el observador, ni ningún papel fundamental en el proceso de observación. Según Everett la mecánica cuántica encajaba perfectamente en la visión determinística laplaciana del mundo. Pero si esto es cierto, por qué nos parece que la función de onda colapsa cuando la observamos dando un único resultado de entre todos los posibles? La explicación se basa en una propiedad de la mecánica cuántica llamada "entrelazamiento".
 
 ![](images/39D84591-79B8-426A-9527-2A2B891D5FBD.jpeg)
+
+Dos sistemas están entrelazados cuando ya no se los puede describir por separado: comparten una única función de onda. Según Everett, al detectar por qué ranura pasa un átomo, el detector se entrelaza con él, y nosotros con el detector. La función de onda del conjunto queda con dos ramas: en una, el átomo pasó por la primera ranura y eso es lo que vimos; en la otra, pasó por la segunda. En cada rama vemos un único resultado, y por eso nos parece que la función de onda colapsó. Es la interpretación que hoy se conoce como "Muchos Mundos".
+
+Ninguna de estas interpretaciones ganó el debate todavía. Las comparo en [Las 4 interpretaciones más importantes de la Mecánica Cuántica]({{< relref "posts/las-4-interpretaciones-de-la-mecanica-cuantica" >}}).
