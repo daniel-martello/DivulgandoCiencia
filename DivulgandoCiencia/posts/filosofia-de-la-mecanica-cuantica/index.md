@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Filosofía de la Mecánica Cuántica"
 date: 2019-12-01
 categories:
