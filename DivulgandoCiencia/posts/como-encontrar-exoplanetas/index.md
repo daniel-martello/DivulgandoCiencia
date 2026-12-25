@@ -4,7 +4,7 @@ date: 2020-05-17
 categories:
   - "astronomia"
   - "astrobiologia"
-coverImage: "image-5.png"
+coverImage: "portada-5-formas.jpg"
 ---
 
 Existen 5 métodos principales para encontrar exoplanetas:
