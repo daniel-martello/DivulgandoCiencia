@@ -1,7 +1,7 @@
 ---
 title: Marte, el planeta cuya habitabilidad se encendía y se apagaba
 date: 2026-12-26
-draft: false
+draft: true
 categories:
   - astrobiologia
   - exploracion-espacial
