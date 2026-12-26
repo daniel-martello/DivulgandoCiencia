@@ -1,13 +1,13 @@
 ---
 aliases:
-  - "/los-mundos-alienigenas-con-mas-potencial-para-la/"
-  - "/los-mundos-alienigenas-con-mas-potencial-para-la-vida/"
-title: "¿Parecido a la Tierra significa habitable?"
+  - /los-mundos-alienigenas-con-mas-potencial-para-la/
+  - /los-mundos-alienigenas-con-mas-potencial-para-la-vida/
+title: "Exoplanetas: Similitud con la Tierra (ESI) vs Habitabilidad (PHI)"
 date: 2026-12-23
 categories:
-  - "astrobiologia"
-  - "astronomia"
-coverImage: "portada.jpg"
+  - astrobiologia
+  - astronomia
+coverImage: portada.jpg
 ---
 
 Cada tanto aparece un titular que anuncia "el planeta más parecido a la Tierra". Casi siempre, detrás hay un número: el **Índice de Similitud con la Tierra**, o ESI por sus siglas en inglés. Va de 0 a 1, y la Tierra vale 1.
