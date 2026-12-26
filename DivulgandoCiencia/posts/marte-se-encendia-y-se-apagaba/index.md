@@ -8,7 +8,7 @@ categories:
   - exploracion-espacial
   - noticias
 ---
-Durante décadas imaginamos que Marte fue habitable una vez, al principio, y después dejo de serlo. Una revisión de 60 años de exploración, publicada en *Science*, propone otra historia: un planeta que tuvo agua líquida y condiciones aptas para la vida en ventanas breves que se abrían y se cerraban al ritmo de su eje inclinado. 
+Durante décadas imaginamos que Marte fue habitable una vez, al principio, y después dejó de serlo. Una revisión de 60 años de exploración, publicada en *Science*, propone otra historia: un planeta que tuvo agua líquida y condiciones aptas para la vida en ventanas breves que se abrían y se cerraban al ritmo de su eje inclinado. 
 
 ---
 
@@ -30,9 +30,9 @@ El quinto es el que define esta historia. En Marte se cumplieron los 4 primeros 
 
 ## El eje que no se queda quieto
 
-¿Por qué se encendía y se apagaba? El protagonista de la revisión no es el agua, sino algo menos obvio: **la oblicuidad**, 
+¿Por qué se encendía y se apagaba? El protagonista de la revisión no es el agua, sino algo menos obvio: **la oblicuidad**, el ángulo de inclinación del eje del planeta.
 
-La Tierra tiene una inclinación de 23,4°. Este ángulo es el que existe entre el eje de rotación y el plano de la órbita. y apenas oscila poco más de 1° a lo largo de ciclos de unos 41.000 años.  Esta estabilidad es gracias a la Luna, una compañera enorme para un planeta de nuestro tamaño. Marte no tiene esa suerte: sus dos lunas, Fobos y Deimos, son rocas diminutas, y las perturbaciones gravitatorias de Júpiter y del resto de los planetas hacen que su eje se balancee mucho más. Hoy está inclinado unos 25,2°, casi como la Tierra, pero a lo largo de su historia ese ángulo recorrió, valores entre **10° y 65°**. Los cálculos de Jacques Laskar y su equipo mostraron en 2004 que esa evolución es caótica: se puede describir en forma estadística, pero no reconstruir con precisión más allá de unos 20 millones de años hacia atrás.
+La Tierra tiene una inclinación de 23,4°. Este ángulo es el que existe entre el eje de rotación y la perpendicular al plano de la órbita, y apenas oscila poco más de 1° a lo largo de ciclos de unos 41.000 años.  Esta estabilidad es gracias a la Luna, una compañera enorme para un planeta de nuestro tamaño. Marte no tiene esa suerte: sus dos lunas, Fobos y Deimos, son rocas diminutas, y las perturbaciones gravitatorias de Júpiter y del resto de los planetas hacen que su eje se balancee mucho más. Hoy está inclinado unos 25,2°, casi como la Tierra, pero a lo largo de su historia ese ángulo recorrió valores entre **10° y 65°**. Los cálculos de Jacques Laskar y su equipo mostraron en 2004 que esa evolución es caótica: se puede describir en forma estadística, pero no reconstruir con precisión más allá de unos 20 millones de años hacia atrás.
 
 ![Inclinación del eje de Marte y de la Tierra en los últimos 20 millones de años. Datos: Laskar et al. (2004), IMCCE](images/inclinacion.png)
 
