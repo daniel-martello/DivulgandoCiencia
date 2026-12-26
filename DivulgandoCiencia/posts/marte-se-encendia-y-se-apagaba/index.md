@@ -33,7 +33,7 @@ El quinto es el que define esta historia. En Marte se cumplieron los 4 primeros 
 
 La Tierra tiene una inclinación de 23,4°. Este ángulo es el que existe entre el eje de rotación y el plano de la órbita. y apenas oscila poco más de 1° a lo largo de ciclos de unos 41.000 años.  Esta estabilidad es gracias a la Luna, una compañera enorme para un planeta de nuestro tamaño. Marte no tiene esa suerte: sus dos lunas, Fobos y Deimos, son rocas diminutas, y las perturbaciones gravitatorias de Júpiter y del resto de los planetas hacen que su eje se balancee mucho más. Hoy está inclinado unos 25,2°, casi como la Tierra, pero a lo largo de su historia ese ángulo recorrió, valores entre **10° y 65°**. Los cálculos de Jacques Laskar y su equipo mostraron en 2004 que esa evolución es caótica: se puede describir en forma estadística, pero no reconstruir con precisión más allá de unos 20 millones de años hacia atrás.
 
-*[Gráfico 2: oblicuidad de Marte en los últimos 20 millones de años, comparada con la de la Tierra.]*
+*[![Inclinación del eje de Marte y de la Tierra en los últimos 20 millones de años. Datos: Laskar et al. (2004), IMCCE](images/inclinacion.png)
 
 Cambiar la inclinación es cambiar el clima entero, en ciclos de entre 10.000 y un millón de años:
 
@@ -42,7 +42,7 @@ Cambiar la inclinación es cambiar el clima entero, en ciclos de entre 10.000 y 
 
 Los autores describen así dos estados extremos entre los que el planeta oscila. El más activo, dicen, podría haberse parecido a algo intermedio entre la Islandia y la Antártida actuales†.
 
-*[Gráfico 3: esquema de los “dos Martes”, baja y alta oblicuidad.]*
+*[![Los dos Martes: con poca y con mucha inclinación. Esquema ilustrativo](images/dos-martes.jpg)
 
 ## Ni “cálido y húmedo” ni “frío y seco”: las dos cosas, muchas veces
 
@@ -50,9 +50,9 @@ Durante años la comunidad discutió si el Marte primitivo fue cálido y húmedo
 
 La evidencia está en el suelo. Cerca del 80 % de la superficie marciana está hecha de rocas de sus primeros 2.000 millones de años†, un archivo que en la Tierra la tectónica de placas borró hace rato. Ahí hay cientos de redes de valles y cientos de antiguos lagos, minerales que registran al menos 5 químicas de lagos distintas y rastros de agua subterránea circulando en al menos 7 contextos, incluidas fuentes termales†. En total, los autores identifican **13 tipos de ambientes antiguos potencialmente habitables y 2 o 3 actuales**†, una diversidad que comparan con la de la Tierra de hoy.
 
-*[Gráfico 1: línea de tiempo de Marte con sus eras y las ventanas habitables.]*
+*[![Las ventanas habitables de Marte. Las barras son ilustrativas, no fechas medidas](images/linea-de-tiempo.png)
 
-*[Foto: el delta del cráter Jezero, donde trabaja el rover Perseverance.]*
+![El delta del cráter Jezero, en falso color. Crédito: NASA/JPL-Caltech/MSSS/JHU-APL](images/jezero.jpg)
 
 Pero la palabra clave es *episódico*. Los modelos de erosión sugieren que los grandes valles se tallaron con entre 1.000 y 10.000 años de agua corriendo, repartidos a lo largo de 100.000 a un millón de años†. Y las rocas de entre 3.000 y 4.000 millones de años de antigüedad pasaron alrededor del **99 % de su tiempo** demasiado frías o secas como para formar arcillas en superficie†. El Marte húmedo existió, pero fue la excepción dentro de su propia época.
 
@@ -79,7 +79,7 @@ La última vez que el eje se inclinó lo suficiente, hace alrededor de **medio m
 - **Suelo con hielo** a entre 5 y 40 centímetros de profundidad, donde algunos modelos sugieren que la temperatura puede superar los −40 °C, un umbral que se discute como posible mínimo para la vida.
 - **Nieve con polvo**, donde los granos oscuros absorben luz y pueden derretir el hielo que los rodea, en una especie de pequeño invernadero sólido.
 
-*[Foto: barrancos de hielo enterrado expuesto en latitudes medias.]*
+*[![Hielo enterrado a la vista en una ladera de Marte, en azul. El color está exagerado. Crédito: NASA/JPL-Caltech/UA/USGS](images/hielo.jpg)
 
 Otras posibilidades quedan en el terreno de lo desconocido: si existen acuíferos profundos, por ejemplo cerca de Cerberus Fossae, donde se concentraron los sismos que registró la misión InSight, o si hay salmueras bajo el casquete sur. Los rovers encontraron moléculas orgánicas en los cráteres Gale y Jezero, pero esas moléculas también se forman sin vida. En 2025, el equipo de Perseverance informó en una roca de Jezero, apodada Cheyava Falls, asociaciones de minerales y materia orgánica que podrían ser una biofirma, aunque también tienen explicaciones no biológicas. Y las detecciones de metano siguen en disputa.
 
