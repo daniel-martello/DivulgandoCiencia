@@ -8,27 +8,17 @@ categories:
   - "noticias"
 ---
 
-**Bajada:** Durante décadas imaginamos un Marte que fue habitable una vez, al principio, y después murió. Una revisión de 60 años de exploración, publicada en *Science*, propone otra historia: un planeta que tuvo agua líquida y condiciones aptas para la vida muchas veces, en ventanas breves que se abrían y se cerraban al ritmo de su eje inclinado. Y deja abierta una pregunta incómoda: si alguna de esas ventanas sigue entreabierta hoy.
+Durante décadas imaginamos que Marte fue habitable una vez, al principio, y después dejo de serlo. Una revisión de 60 años de exploración, publicada en *Science*, propone otra historia: un planeta que tuvo agua líquida y condiciones aptas para la vida en ventanas breves que se abrían y se cerraban al ritmo de su eje inclinado. 
 
 ---
 
-Hay una imagen de Marte que todos tenemos en la cabeza: un planeta joven, azul, con ríos y quizás un océano, que en algún momento perdió su atmósfera y se convirtió en el desierto rojo y helado que vemos hoy. Una sola película, con un principio feliz y un final triste.
-
-El 3 de diciembre de 2026, Bethany Ehlmann (Universidad de Colorado en Boulder) y Robin Wordsworth (Universidad de Harvard) publicaron en *Science* un artículo de revisión que cambia el guion. Según ellos, Marte no tuvo un clima estable que se fue degradando, sino muchos climas distintos que se sucedieron durante al menos 2.000 millones de años. Lo resumen en una frase de su resumen: *“Episodic clement temperatures and substantial surface water made early Mars’ surface intermittently habitable”*, es decir, temperaturas benignas episódicas y abundante agua superficial hicieron que la superficie del Marte primitivo fuera habitable de forma intermitente.
+El 3 de diciembre de 2026, Bethany Ehlmann (Universidad de Colorado en Boulder) y Robin Wordsworth (Universidad de Harvard) publicaron en *Science* un artículo de revisión sobre todo lo que hemos aprendido sobre la habitabilidad de Marte. Marte no tuvo un clima estable que se fue degradando, sino muchos climas distintos que se sucedieron durante al menos 2.000 millones de años. Es decir, etapas de temperaturas benignas y abundante agua superficial que hicieron que la superficie del Marte primitivo fuera habitable de forma intermitente.
 
 Días después, algunos medios lo tradujeron como “Marte todavía podría ser capaz de albergar vida”. Vale la pena separar lo que dice el paper de lo que dijeron los titulares.
 
-## Qué es (y qué no es) este trabajo
-
-No es un descubrimiento nuevo. Es una **revisión**: los autores juntan lo que aprendimos en seis décadas de orbitadores, rovers, experimentos de laboratorio y modelos de clima, y proponen un marco para ordenarlo. No hay mediciones nuevas, y tampoco hay ningún indicio de vida.
-
-Lo que sí hay es una conclusión fuerte sobre el pasado y una prudente sobre el presente. Sobre el pasado: Marte tuvo ríos, lagos, agua subterránea y actividad hidrotermal, de manera episódica, durante al menos sus primeros 2.000 millones de años. Sobre el presente: la habitabilidad de la superficie quedó reducida, como mucho, a **posibles nichos locales**, y el subsuelo pudo seguir siendo habitable durante más tiempo.
-
-Entre “podría haber nichos habitables” y “Marte todavía puede albergar vida” hay una distancia grande. Para entenderla hace falta precisar qué significa *habitable*.
-
 ## Habitable no es habitado
 
-Cuando un astrobiólogo dice que un lugar es habitable no está diciendo que haya vida ahí. Está diciendo que reúne las condiciones que, hasta donde sabemos, la vida necesita. Ehlmann y Wordsworth usan cinco criterios:
+Cuando un astrobiólogo dice que un lugar es habitable no está diciendo que haya vida ahí, ni que haya habido alguna vez. Está diciendo que reúne las condiciones que, hasta donde sabemos, la vida necesita. Ehlmann y Wordsworth usan 5 criterios:
 
 1. **Los ladrillos de la bioquímica:** carbono, nitrógeno, fósforo, azufre y compañía.
 2. **Una fuente de energía** que un organismo pueda aprovechar.
@@ -36,7 +26,7 @@ Cuando un astrobiólogo dice que un lugar es habitable no está diciendo que hay
 4. **Condiciones tolerables** de temperatura, acidez y salinidad.
 5. **Que esas condiciones duren** lo suficiente.
 
-El quinto es el que define esta historia. En Marte se cumplieron los cuatro primeros muchas veces. El problema fue la duración: según los autores, las ventanas habitables marcianas fueron mucho más cortas que en la Tierra.
+El quinto es el que define esta historia. En Marte se cumplieron los 4 primeros muchas veces. El problema fue la duración: según los autores, las ventanas habitables marcianas fueron mucho más cortas que en la Tierra.
 
 Es la misma distinción que discutimos con los exoplanetas en [el artículo sobre ESI y PHI](https://divulgando-ciencia.blog/esi-y-habitabilidad/): un índice alto nos dice dónde mirar, no dónde hay vida. Marte es el único lugar fuera de la Tierra donde podemos poner esa distinción a prueba con rocas en la mano.
 
