@@ -1,24 +1,23 @@
 ---
-title: "Marte, el planeta que se encendía y se apagaba"
+title: Marte, el planeta cuya habitabilidad se encendía y se apagaba
 date: 2026-12-26
-draft: true
+draft: false
 categories:
-  - "astrobiologia"
-  - "exploracion-espacial"
-  - "noticias"
+  - astrobiologia
+  - exploracion-espacial
+  - noticias
 ---
-
 Durante décadas imaginamos que Marte fue habitable una vez, al principio, y después dejo de serlo. Una revisión de 60 años de exploración, publicada en *Science*, propone otra historia: un planeta que tuvo agua líquida y condiciones aptas para la vida en ventanas breves que se abrían y se cerraban al ritmo de su eje inclinado. 
 
 ---
 
-El 3 de diciembre de 2026, Bethany Ehlmann (Universidad de Colorado en Boulder) y Robin Wordsworth (Universidad de Harvard) publicaron en *Science* un artículo de revisión sobre todo lo que hemos aprendido sobre la habitabilidad de Marte. Marte no tuvo un clima estable que se fue degradando, sino muchos climas distintos que se sucedieron durante al menos 2.000 millones de años. Es decir, etapas de temperaturas benignas y abundante agua superficial que hicieron que la superficie del Marte primitivo fuera habitable de forma intermitente.
-
-Días después, algunos medios lo tradujeron como “Marte todavía podría ser capaz de albergar vida”. Vale la pena separar lo que dice el paper de lo que dijeron los titulares.
+El 3 de diciembre de 2026, Bethany Ehlmann (Universidad de Colorado en Boulder) y Robin Wordsworth (Universidad de Harvard) publicaron en *Science* un artículo de revisión sobre todo lo que hemos aprendido sobre la habitabilidad de Marte. Marte no tuvo un clima estable que se fue degradando, sino muchos climas distintos que se sucedieron durante al menos 2.000 millones de años. Es decir, etapas de temperaturas benignas y abundante agua superficial que hicieron que la superficie del Marte primitivo fuera habitable de forma intermitente. Pero esas etapas fueron muy cortas, probablemente de miles de años. 
 
 ## Habitable no es habitado
 
-Cuando un astrobiólogo dice que un lugar es habitable no está diciendo que haya vida ahí, ni que haya habido alguna vez. Está diciendo que reúne las condiciones que, hasta donde sabemos, la vida necesita. Ehlmann y Wordsworth usan 5 criterios:
+Cuando un astrobiólogo dice que un lugar es habitable no está diciendo que haya vida ahí, ni que haya habido alguna vez. Está diciendo que reúne las condiciones que, hasta donde sabemos, la vida necesita. Es la distinción que discutimos con los exoplanetas en [el artículo sobre ESI y PHI](https://divulgando-ciencia.blog/esi-y-habitabilidad/): un índice alto nos dice dónde mirar, no dónde hay vida. Marte es el único lugar fuera de la Tierra donde podemos poner esa distinción a prueba con rocas en la mano.
+
+Ehlmann y Wordsworth usan 5 criterios:
 
 1. **Los ladrillos de la bioquímica:** carbono, nitrógeno, fósforo, azufre y compañía.
 2. **Una fuente de energía** que un organismo pueda aprovechar.
@@ -28,13 +27,11 @@ Cuando un astrobiólogo dice que un lugar es habitable no está diciendo que hay
 
 El quinto es el que define esta historia. En Marte se cumplieron los 4 primeros muchas veces. El problema fue la duración: según los autores, las ventanas habitables marcianas fueron mucho más cortas que en la Tierra.
 
-Es la misma distinción que discutimos con los exoplanetas en [el artículo sobre ESI y PHI](https://divulgando-ciencia.blog/esi-y-habitabilidad/): un índice alto nos dice dónde mirar, no dónde hay vida. Marte es el único lugar fuera de la Tierra donde podemos poner esa distinción a prueba con rocas en la mano.
-
 ## El eje que no se queda quieto
 
-¿Por qué se encendía y se apagaba? El protagonista de la revisión no es el agua, sino algo menos obvio: **la oblicuidad**, el ángulo entre el eje de rotación y el plano de la órbita.
+¿Por qué se encendía y se apagaba? El protagonista de la revisión no es el agua, sino algo menos obvio: **la oblicuidad**, 
 
-La Tierra está inclinada unos 23,4° y ese ángulo apenas oscila poco más de un grado a lo largo de ciclos de unos 41.000 años. Lo que la mantiene firme es la Luna, una compañera enorme para un planeta de nuestro tamaño. Marte no tiene esa suerte: sus dos lunas, Fobos y Deimos, son rocas diminutas, y las perturbaciones gravitatorias de Júpiter y del resto de los planetas hacen que su eje se balancee mucho más. Hoy está inclinado unos 25,2°, casi como la Tierra, pero a lo largo de su historia ese ángulo recorrió, según los autores, valores entre **10° y 65°**. Los cálculos de Jacques Laskar y su equipo mostraron en 2004 que esa evolución es caótica: se puede describir en forma estadística, pero no reconstruir con precisión más allá de unos 20 millones de años hacia atrás.
+La Tierra tiene una inclinación de 23,4°. Este ángulo es el que existe entre el eje de rotación y el plano de la órbita. y apenas oscila poco más de 1° a lo largo de ciclos de unos 41.000 años.  Esta estabilidad es gracias a la Luna, una compañera enorme para un planeta de nuestro tamaño. Marte no tiene esa suerte: sus dos lunas, Fobos y Deimos, son rocas diminutas, y las perturbaciones gravitatorias de Júpiter y del resto de los planetas hacen que su eje se balancee mucho más. Hoy está inclinado unos 25,2°, casi como la Tierra, pero a lo largo de su historia ese ángulo recorrió, valores entre **10° y 65°**. Los cálculos de Jacques Laskar y su equipo mostraron en 2004 que esa evolución es caótica: se puede describir en forma estadística, pero no reconstruir con precisión más allá de unos 20 millones de años hacia atrás.
 
 *[Gráfico 2: oblicuidad de Marte en los últimos 20 millones de años, comparada con la de la Tierra.]*
 
@@ -51,7 +48,7 @@ Los autores describen así dos estados extremos entre los que el planeta oscila.
 
 Durante años la comunidad discutió si el Marte primitivo fue cálido y húmedo, con lluvias y quizás un océano, o frío y seco, con agua que solo aparecía de vez en cuando al derretirse el hielo. Ehlmann lo resume en el comunicado de prensa: “La evidencia muestra que ambas descripciones fueron correctas varias veces distintas en la historia del planeta”.
 
-La evidencia está en el suelo. Cerca del 80 % de la superficie marciana está hecha de rocas de sus primeros 2.000 millones de años†, un archivo que en la Tierra la tectónica de placas borró hace rato. Ahí hay cientos de redes de valles y cientos de antiguos lagos, minerales que registran al menos cinco químicas de lagos distintas y rastros de agua subterránea circulando en al menos siete contextos, incluidas fuentes termales†. En total, los autores identifican **13 tipos de ambientes antiguos potencialmente habitables y 2 o 3 actuales**†, una diversidad que comparan con la de la Tierra de hoy.
+La evidencia está en el suelo. Cerca del 80 % de la superficie marciana está hecha de rocas de sus primeros 2.000 millones de años†, un archivo que en la Tierra la tectónica de placas borró hace rato. Ahí hay cientos de redes de valles y cientos de antiguos lagos, minerales que registran al menos 5 químicas de lagos distintas y rastros de agua subterránea circulando en al menos 7 contextos, incluidas fuentes termales†. En total, los autores identifican **13 tipos de ambientes antiguos potencialmente habitables y 2 o 3 actuales**†, una diversidad que comparan con la de la Tierra de hoy.
 
 *[Gráfico 1: línea de tiempo de Marte con sus eras y las ventanas habitables.]*
 
@@ -75,8 +72,6 @@ Hoy quedan unos 6 milibares de atmósfera, menos del 1 % de la presión al nivel
 
 ## ¿Y hoy?
 
-Acá es donde el titular “Marte todavía podría albergar vida” se pasa de rosca. Lo que dicen los autores es más fino.
-
 La superficie actual es hostil: decenas de grados bajo cero en promedio, una atmósfera finísima y radiación sin filtrar. Aun así, hay agua, casi toda congelada. Los casquetes polares guardan el equivalente a una capa global de unos 30 metros†, y hay hielo enterrado hasta latitudes medias. Las mediciones del módulo Phoenix sugieren películas delgadas de salmuera en el suelo, aunque no están confirmadas.
 
 La última vez que el eje se inclinó lo suficiente, hace alrededor de **medio millón de años**, algunos modelos indican que pudo haber pequeños deshielos de nieve. Y los autores señalan dos candidatos a nicho habitable actual, ambos ligados al hielo:
@@ -92,7 +87,7 @@ En resumen: *habitable*, quizás, en rincones muy acotados. *Habitado*, no hay n
 
 ## Lo que falta: ir, traer y buscar
 
-De esos 15 o 16 tipos de ambientes, solo 9 fueron visitados por un módulo o un rover†. Las capas más antiguas, del período Noeico, y el hielo enterrado de latitudes medias siguen sin explorar en el terreno. Por eso los autores piden tres cosas: más mediciones en Marte, búsquedas de vida dirigidas a los lugares correctos y, sobre todo, **traer muestras a la Tierra**. Muchas de las edades marcianas se estiman contando cráteres, un método aproximado, y solo un laboratorio terrestre puede fecharlas con precisión.
+De esos 15 o 16 tipos de ambientes, solo 9 fueron visitados por un módulo o un rover†. Las capas más antiguas, del período Noeico, y el hielo enterrado de latitudes medias siguen sin explorar en el terreno. Por eso los autores piden 3 cosas: más mediciones en Marte, búsquedas de vida dirigidas a los lugares correctos y, sobre todo, **traer muestras a la Tierra**. Muchas de las edades marcianas se estiman contando cráteres, un método aproximado, y solo un laboratorio terrestre puede fecharlas con precisión.
 
 Ese último punto tiene un problema que el paper no cuenta: en enero de 2026 el presupuesto de la NASA dio por cancelada la misión Mars Sample Return. Las muestras que Perseverance viene juntando desde 2021, incluida la de Cheyava Falls, esperan dentro del rover y en depósitos sobre la superficie, sin fecha de regreso.
 
@@ -102,7 +97,7 @@ En [el análisis de la paradoja de Fermi](https://divulgando-ciencia.blog/analis
 
 Por eso cualquier respuesta es valiosa. Si encontramos que hubo vida en Marte, aunque sea microbiana y extinguida, la aparición de la vida dejaría de parecer un accidente único y pasaría a parecer algo que ocurre cuando las condiciones se dan. Si exploramos a fondo y encontramos ambientes habitables vacíos, como advierten los propios autores, eso sugeriría que la vida es difícil de iniciar o de sostener, y el primer filtro se volvería más estrecho.
 
-Marte no murió de golpe. Se encendió y se apagó muchas veces, como una lámpara con un mal contacto. La pregunta que sigue abierta es si, en alguna de esas veces, alguien estuvo ahí para aprovechar la luz.
+La habitabilidad de Marte se encendió y se apagó muchas veces, como una lámpara con un falso contacto. La pregunta que sigue abierta es si, en alguna de esas veces, dio lugar a vida. 
 
 ---
 
