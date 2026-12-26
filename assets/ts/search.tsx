@@ -5,7 +5,8 @@
  *  - con varias palabras busca las entradas que las tienen todas, sin contar "de", "la", "en"...;
  *  - las palabras cortas tienen que estar enteras ("IA" no encuentra "ciencia");
  *  - acepta singular y plural;
- *  - muestra primero las entradas que tienen lo buscado en el título.
+ *  - muestra primero las entradas que tienen lo buscado en el título;
+ *  - después de publicar usa enseguida el índice nuevo, sin esperar a que venza la copia del navegador.
  */
 interface pageData {
     title: string,
@@ -293,7 +294,8 @@ class Search {
 
     private async loadData(): Promise<pageData[]> {
         const jsonURL = this.form.dataset.json as string;
-        const data: pageData[] = await fetch(jsonURL).then(res => res.json());
+        /// "no-cache": pregunta siempre si hay un índice nuevo, y si no cambió usa el que ya está guardado
+        const data: pageData[] = await fetch(jsonURL, { cache: 'no-cache' }).then(res => res.json());
         const parser = new DOMParser();
 
         for (const item of data) {
