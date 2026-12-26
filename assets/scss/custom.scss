@@ -55,13 +55,15 @@
 }
 
 /* 5. Menú de la izquierda centrado debajo del gato, para que todo
-      quede alineado sobre el mismo eje. */
+      quede alineado sobre el mismo eje, con más aire entre el subtítulo
+      y "Inicio". "Modo oscuro" sigue abajo de todo. */
 @include respond(md) {
     #main-menu {
         align-items: center;
+        margin-top: 70px;
 
         & > li {
-            width: 150px;
+            width: 170px;
             max-width: 100%;
         }
     }
