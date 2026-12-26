@@ -35,7 +35,9 @@ jobs:
       - name: Armar el sitio
         env:
           HUGO_ENVIRONMENT: production
-        run: hugo --gc --minify --baseURL "${{ steps.pages.outputs.base_url }}/"
+          DIRECCION: ${{ steps.pages.outputs.base_url }}
+        # GitHub informa el dominio propio con http:// hasta que se activa "Enforce HTTPS"; acá siempre se usa https://
+        run: hugo --gc --minify --baseURL "${DIRECCION/#http:/https:}/"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ./public
