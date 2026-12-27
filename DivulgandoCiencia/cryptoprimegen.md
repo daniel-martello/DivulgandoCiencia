@@ -84,7 +84,7 @@ Estos son los segundos por primo, en promedio, en una notebook con Ryzen 7 7745H
 
 Hay que leer la tabla con cuidado. Son muestras chicas y el tiempo depende del azar: a veces el primo aparece enseguida y a veces tarda. En 1024 bits, por ejemplo, un solo primo lento sube mucho el promedio de la v2.1.
 
-Los primos seguros cuestan más, porque hay que encontrar dos primos relacionados. En otra prueba, en Linux (WSL) con 4 hilos, cinco primos seguros de 2048 bits tardaron entre 1 y 5 segundos.
+Los primos seguros cuestan más, porque hay que encontrar dos primos relacionados. En otra prueba, en Linux (WSL) con 4 hilos, generé cinco primos seguros de 2048 bits: cada uno tardó entre 1 y 5 segundos, con una media de 2,93.
 
 ### Cómo lo probé
 
@@ -100,7 +100,9 @@ El programa pasó 303 tests en Linux y 39 en Windows. Además, verifiqué con Op
 
 ## Licencia y descarga
 
-CryptoPrimeGen es gratis para usar y para compartir, siempre con el ZIP completo y sin modificar. Se entrega sin garantía. Por ahora no distribuyo el código fuente. Incluye GMP (LGPL 3), libsodium (ISC) y otras bibliotecas; sus licencias están dentro del ZIP.
+CryptoPrimeGen es gratis para usar y para compartir, siempre con el ZIP completo y sin modificar. Se entrega sin garantía. Por ahora no distribuyo el código fuente.
+
+Incluye GMP (LGPL 3). Su código fuente y las instrucciones para reemplazarla vienen en el ZIP. También incluye libsodium (ISC) y otras bibliotecas, con sus licencias en el mismo ZIP.
 
 ### Pedir la descarga
 
