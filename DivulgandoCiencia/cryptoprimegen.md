@@ -1,5 +1,5 @@
 ---
-title: "CryptoPrimeGen: un generador de números primos criptográficos grandes"
+title: "CryptoPrimeGen: un generador de números primos criptográficos"
 date: 2026-12-27
 draft: false
 menus:
