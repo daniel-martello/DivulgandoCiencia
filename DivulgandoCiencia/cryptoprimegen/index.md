@@ -107,7 +107,7 @@ El programa pasó 303 tests en Linux y 39 en Windows. Además, verifiqué con Op
 
 ## Licencia y descarga
 
-CryptoPrimeGen es gratis para usar y para compartir, siempre con el ZIP completo y sin modificar. Se entrega sin garantía. Por ahora no distribuyo el código fuente.
+CryptoPrimeGen es gratis para usar y para compartir, siempre con el ZIP completo y sin modificar. Se entrega sin garantía.
 
 Incluye GMP (LGPL 3). Su código fuente y las instrucciones para reemplazarla vienen en el ZIP. También incluye libsodium (ISC) y otras bibliotecas, con sus licencias en el mismo ZIP.
 
