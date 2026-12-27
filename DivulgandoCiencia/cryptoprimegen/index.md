@@ -81,15 +81,15 @@ Ver todas las opciones:
 
 El cambio principal de la 2.2 está en cómo se reparten el trabajo los hilos, que son las tareas que el procesador hace en paralelo. Antes, mientras un hilo confirmaba un primo, los demás seguían confirmando otros que después se descartaban. Ahora, cuando aparece un buen candidato, todos los hilos colaboran para confirmarlo.
 
-Estos son los segundos por primo, en promedio, en una notebook con Ryzen 7 7745HX, Windows y 8 hilos:
+Estos son los segundos por primo, en promedio:
 
-| Bits | v2.1 (5 primos) | v2.2 (10 primos) |
-|---:|---:|---:|
-| 1024 | 0,660 | 0,046 |
-| 2048 | 0,856 | 0,108 |
-| 4096 | 5,579 | 0,755 |
+| Bits | v2.1 | v2.2 | Mejora aproximada |
+|---:|---:|---:|---:|
+| 1024 | 0,660 | 0,046 | 14 veces |
+| 2048 | 0,856 | 0,108 | 8 veces |
+| 4096 | 5,579 | 0,755 | 7 veces |
 
-Hay que leer la tabla con cuidado. Son muestras chicas y el tiempo depende del azar: a veces el primo aparece enseguida y a veces tarda. En 1024 bits, por ejemplo, un solo primo lento sube mucho el promedio de la v2.1.
+Medido en una notebook con Ryzen 7 7745HX, en Windows y con 8 hilos: 5 primos por tamaño con la v2.1 y 10 con la v2.2. Son pocas muestras y el tiempo depende del azar, así que los valores son orientativos. En 1024 bits, un solo primo lento de la v2.1 agranda la mejora.
 
 Los primos seguros cuestan más, porque hay que encontrar dos primos relacionados. En otra prueba, en Linux (WSL) con 4 hilos, generé cinco primos seguros de 2048 bits: cada uno tardó entre 1 y 5 segundos, con una media de 2,93.
 
