@@ -1,16 +1,16 @@
 ---
-title: "CryptoPrimeGen: un generador de números primos grandes para Windows"
+title: "CryptoPrimeGen: un generador de números primos criptográficos grandes"
 date: 2026-12-27
-draft: true
+draft: false
 menus:
   main:
-    name: "CryptoPrimeGen"
+    name: CryptoPrimeGen
     weight: 4
     params:
-      icon: "hash"
+      icon: hash
 ---
 
-CryptoPrimeGen es un programa gratuito que hice para generar números primos grandes y para verificar si un número es primo. En esta página te cuento para qué sirve, cómo se usa, qué límites tiene y cómo pedir la descarga.
+CryptoPrimeGen es un programa gratuito que hice para generar números primos criptográficos grandes y para verificar si un número es primo. En esta página te cuento para qué sirve, cómo se usa, qué límites tiene y cómo pedir la descarga.
 
 > [!IMPORTANT] Antes de empezar
 > Es un proyecto personal, sin auditoría ni certificación. Sirve para aprender y experimentar. Para generar claves de producción, usá herramientas establecidas como OpenSSL. Más abajo están [todos los límites](#límites).
