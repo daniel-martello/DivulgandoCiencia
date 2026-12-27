@@ -163,3 +163,32 @@
 .relacionados .article-list--tile article.has-image .article-details {
     background: linear-gradient(0deg, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.35) 100%) !important;
 }
+
+/* 11. Botón de descarga (página de CryptoPrimeGen). */
+.article-content a.boton-descarga {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 8px;
+    background: #1f5fa8;
+    color: #fff;
+    font-weight: 700;
+    text-decoration: none;
+
+    &:hover,
+    &:focus-visible {
+        background: #174a85;
+    }
+}
+
+/* 12. Bloques de código: fondo oscuro parejo también en modo claro (antes quedaba
+       una franja negra dentro de un recuadro gris), y las líneas largas bajan de
+       renglón en el celular en lugar de cortarse. */
+.article-content .highlight {
+    background-color: #272822;
+
+    pre,
+    code {
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+    }
+}
