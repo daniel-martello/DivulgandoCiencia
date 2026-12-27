@@ -2,6 +2,7 @@
 title: "CryptoPrimeGen: un generador de números primos criptográficos grandes"
 date: 2026-12-27
 draft: false
+coverImage: "portada.jpg"
 menus:
   main:
     name: CryptoPrimeGen
