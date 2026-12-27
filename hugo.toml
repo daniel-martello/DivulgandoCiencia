@@ -82,12 +82,6 @@ contentDir = "DivulgandoCiencia"   # carpeta con las entradas (también es la b�
   [menus.main.params]
     icon = "search"
 [[menus.main]]
-  name = "CryptoPrimeGen"
-  pageRef = "/cryptoprimegen"
-  weight = 4
-  [menus.main.params]
-    icon = "hash"
-[[menus.main]]
   name = "Contáctame"
   pageRef = "/contact-us"
   weight = 5
