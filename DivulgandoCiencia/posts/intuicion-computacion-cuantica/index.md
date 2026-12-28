@@ -14,7 +14,7 @@ Una computadora cuántica no funciona como un conjunto de múltiples computadora
 
 Un sistema cuántico opera sobre una superposición de muchas configuraciones al mismo tiempo. En ese sentido, sí hay una forma de paralelismo. Pero no es paralelismo clásico, como si tuviéramos millones de procesadores evaluando millones de casos por separado. Es una sola evolución física actuando sobre un estado cuántico que contiene muchos componentes simultáneamente.
 
-El problema fundamental es que una computadora cuántica no puede “leer” todos esos caminos. Si uno mide la superposición, el sistema colapsa y entrega un solo resultado al azar. Así que, a todo efecto práctico, el resultado obtenido no será el resultado correcto. La superposición por sí sola no resuelve nada.
+El problema fundamental es que una computadora cuántica no puede “leer” todos esos caminos. Si uno mide la superposición, el sistema colapsa y entrega un solo resultado al azar. Así que, a todo efecto práctico, el resultado obtenido casi seguro no será el correcto. La superposición por sí sola no resuelve nada.
 
 El verdadero poder aparece cuando el algoritmo cuántico logra modificar las amplitudes y las fases de esos caminos en paralelo antes de medir. La computación cuántica no consiste en mirar todas las respuestas. Consiste en transformar la estructura de la superposición para que, cuando finalmente midamos, la respuesta buscada tenga mucha más probabilidad de aparecer.
 
@@ -24,7 +24,7 @@ Dicho de otra manera: la computadora cuántica no encuentra la respuesta porque 
 
 En muchos algoritmos cuánticos aparece una pieza clave: el oráculo.
 
-El nombre puede confundir, porque suena a una entidad misteriosa que conoce la solución. Pero un oráculo cuántico no es un observador, ni una inteligencia, ni una caja mágica que tiene la respuesta. Es una implementación física de la lógica del problema.
+El nombre puede confundir, porque suena a una entidad misteriosa que conoce la solución. Pero un oráculo cuántico no es un observador, ni una inteligencia, ni una caja mágica que tiene la respuesta. Es una implementación física de la lógica del problema. Es como revisar un sudoku: comprobar si una solución está bien es fácil, aunque uno no sepa cuál es la solución.
 
 Su función es actuar sobre toda la superposición, operando de manera distinta sobre los estados que cumplen cierta condición y sobre los que no la cumplen.
 
@@ -40,7 +40,9 @@ Un amperímetro mide porque deja un registro físico macroscópico. La aguja ter
 
 Eso es medición.
 
-El oráculo, en cambio, no deja ese tipo de registro. No hay aguja, no hay bit clásico, no hay detector, no hay memoria externa que diga qué estado fue marcado. El cambio queda dentro del propio estado cuántico, como un cambio de fase.
+Y el registro no tiene por qué ser grande. Alcanza con que otro qubit guarde el dato para que la interferencia se arruine. Por eso, los oráculos que usan qubits auxiliares para hacer sus cuentas después las deshacen, paso por paso, hasta borrar ese rastro.
+
+El oráculo, en cambio, al terminar no deja ningún registro. No hay aguja, no hay bit clásico, no hay detector, no hay memoria externa que diga qué estado fue marcado. El cambio queda dentro del propio estado cuántico, como un cambio de fase.
 
 Entonces: cambiar un estado no es necesariamente medirlo. Medirlo implica dejar una huella física distinguible de lo que ocurrió.
 
@@ -68,7 +70,7 @@ Un sensor en la ranura, en cambio, está diseñado exactamente para eso: para ca
 
 Eso es lo que destruye la interferencia.
 
-No porque el universo “se entere” en un sentido místico, sino porque la fase que permitía la interferencia queda dispersa en demasiados grados de libertad. La información se fue al entorno. El sistema ya no puede recombinarse limpiamente como antes.
+No porque el universo “se entere” en un sentido místico, sino porque el camino quedó registrado fuera de la onda. Con un solo qubit que guarde el dato ya alcanza, pero ese rastro todavía se podría borrar. En un sensor, en cambio, la información se dispersa por el entorno y, en la práctica, ya no hay vuelta atrás. Es lo que se llama [decoherencia]({{< relref "posts/the-problem-with-quantum-computers-scientific" >}}). El sistema ya no puede recombinarse limpiamente como antes.
 
 La ranura modifica sin registrar. El sensor registra. El oráculo, idealmente, modifica sin registrar, al igual que la ranura. En ese sentido, el oráculo se parece más a una ranura lógica que a un amperímetro.
 
@@ -80,20 +82,20 @@ Esto es importante. Si el oráculo fuera una medición encubierta, entonces ya t
 
 Ahí entra la interferencia. Los algoritmos cuánticos están diseñados para usar esas fases de manera inteligente. Algunas amplitudes se cancelan entre sí mediante interferencia destructiva. Otras se refuerzan mediante interferencia constructiva.
 
-En algoritmos como Grover, se repite un proceso de marcado y amplificación hasta que la probabilidad de medir la solución correcta se vuelve lo suficientemente alta para ser considerada una certeza.
+En algoritmos como Grover, se repite un proceso de marcado y amplificación hasta que la probabilidad de medir la solución correcta se vuelve lo suficientemente alta como para confiar en el resultado. Hay que saber cuándo parar: si se repite de más, la probabilidad vuelve a bajar.
 
-Ese es el punto fino: la respuesta no aparece porque el algoritmo la haya “visto”. Aparece porque el algoritmo reorganizó las probabilidades al punto que la respuesta correcta es inevitable.
+¿Cuánto se gana? Para encontrar una opción entre un millón, probando de a una harían falta, en promedio, medio millón de intentos. A Grover le alcanzan unos 785 pasos. Es una ventaja enorme, pero no es magia: la cantidad de pasos crece como la raíz cuadrada de la cantidad de opciones.
 
-El ciclo completo: la superposición permite sostener muchos caminos abiertos en simultáneo. El oráculo introduce una marca en los estados que satisfacen la condición lógica, generalmente una diferencia de fase. El algoritmo usa la interferencia para que esa diferencia de fase se convierta en una diferencia de probabilidad. Y finalmente, la medición extrae un único resultado clásico: el correcto.
+Ese es el punto fino: la respuesta no aparece porque el algoritmo la haya “visto”. Aparece porque el algoritmo reorganizó las probabilidades al punto que la respuesta correcta es, por lejos, la más probable.
+
+El ciclo completo, en un algoritmo como Grover: la superposición permite sostener muchos caminos abiertos en simultáneo. El oráculo introduce una marca en los estados que satisfacen la condición lógica, una diferencia de fase. El algoritmo usa la interferencia para que esa diferencia de fase se convierta en una diferencia de probabilidad. Y finalmente, la medición extrae un único resultado clásico: casi siempre, el correcto. Comprobar el resultado es fácil: si falla, se repite todo.
+
+No todos los algoritmos cuánticos siguen esta receta. El [algoritmo de Shor]({{< relref "posts/algoritmo-de-shor-o-como-las-computadoras" >}}), por ejemplo, no marca una respuesta: usa la interferencia para revelar un patrón que se repite, y una computadora clásica termina la cuenta. Pero la idea de fondo es la misma: hacer que la interferencia trabaje antes de medir.
 
 Una conclusión importante es que la medición no es el cálculo cuántico. La medición es el final del proceso. El cálculo ocurre antes, mientras el sistema todavía mantiene coherencia. Durante esa etapa, la máquina trabaja con amplitudes, fases e interferencias. No trabaja con respuestas clásicas ya definidas. Por eso, la computadora cuántica calcula, en cierto sentido, “sin mirar”. Aplica transformaciones unitarias, conserva la superposición, modifica fases, organiza interferencias y recién al final permite la medición.
 
 ## Recapitulando
 
-Una computadora cuántica puede procesar muchos caminos simultáneamente, pero no porque sea una computadora clásica gigantesca ni porque elija mágicamente la respuesta correcta. Lo hace porque prepara una superposición y aplica transformaciones unitarias que actúan sobre todos sus componentes a la vez.
-
-El oráculo es una de esas transformaciones. Actúa de manera distinta sobre los estados que satisfacen una condición lógica, pero no los mide. No deja un registro externo de cuál fue cuál. Solo marca fases internas de forma reversible.
-
-La medición aparece cuando esa información queda escrita fuera del sistema: en una aguja, un detector, una memoria o el entorno. Ahí se pierde la coherencia útil y aparece un resultado clásico.
+Una computadora cuántica no prueba todas las respuestas para después elegir la correcta. Transforma una superposición, sin dejar registro de lo que pasa en cada camino, hasta que la respuesta buscada es la más probable. Recién ahí mide.
 
 La computación cuántica vive justamente en ese espacio delicado entre interactuar y medir: modificar sin registrar, marcar sin revelar, calcular sin mirar.
