@@ -1,3 +1,3 @@
 ---
-title: "Mecánica Cuantica"
+title: "Mecánica Cuántica"
 ---
