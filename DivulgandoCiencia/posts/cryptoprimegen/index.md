@@ -2,6 +2,10 @@
 title: "CryptoPrimeGen: un generador de números primos criptográficos"
 date: 2026-12-27
 draft: false
+categories:
+  - "criptografia-y-seguridad"
+  - "matematicas"
+  - "tecnologia"
 coverImage: "portada.jpg"
 menus:
   main:
@@ -14,7 +18,7 @@ menus:
 CryptoPrimeGen es un programa gratuito que hice para generar números primos criptográficos grandes y para verificar si un número es primo. En esta página te cuento para qué sirve, cómo se usa, qué límites tiene y cómo pedir la descarga.
 
 > [!IMPORTANT] Antes de empezar
-> Es un proyecto personal, sin auditoría ni certificación. Sirve para aprender y experimentar. Para generar claves de producción, usá herramientas establecidas como OpenSSL. Más abajo están [todos las limitaciones](#límitaciones).
+> Es un proyecto personal, sin auditoría ni certificación. Sirve para aprender y experimentar. Para generar claves de producción, usá herramientas establecidas como OpenSSL. Más abajo están [todas las limitaciones](#limitaciones).
 
 <p><a class="boton-descarga" href="#licencia-y-descarga">Ir a la descarga</a></p>
 
@@ -89,7 +93,7 @@ Estos son los tiempos (en segundos) por primo, en promedio:
 | 2048 | 0,856 | 0,108 |           8 veces |
 | 4096 | 5,579 | 0,755 |           7 veces |
 
-Estos tiempos fueron medido en una notebook con Ryzen 7 7745HX, en Windows y con 8 hilos: 5 primos por tamaño con la v2.1 y 10 con la v2.2. Son pocas muestras y el tiempo depende del azar, así que los valores son orientativos. En 1024 bits, un solo primo lento de la v2.1 agranda la mejora.
+Estos tiempos fueron medidos en una notebook con Ryzen 7 7745HX, en Windows y con 8 hilos: 5 primos por tamaño con la v2.1 y 10 con la v2.2. Son pocas muestras y el tiempo depende del azar, así que los valores son orientativos. En 1024 bits, un solo primo lento de la v2.1 agranda la mejora.
 
 Los primos seguros cuestan más, porque hay que encontrar dos primos relacionados. En otra prueba, en Linux (WSL) con 4 hilos, generé cinco primos seguros de 2048 bits: cada uno tardó entre 1 y 5 segundos, con una media de 2,93.
 
@@ -97,7 +101,7 @@ Los primos seguros cuestan más, porque hay que encontrar dos primos relacionado
 
 El programa pasó 303 tests en Linux y 39 en Windows. Además, verifiqué con OpenSSL cientos de primos generados y lo probé en dos PC con Windows.
 
-## Límitaciones
+## Limitaciones
 
 - **No está auditado ni certificado.** Es un proyecto personal.
 - **El resultado es «probablemente primo».** Los tests que usa son probabilísticos: no son una demostración matemática.
