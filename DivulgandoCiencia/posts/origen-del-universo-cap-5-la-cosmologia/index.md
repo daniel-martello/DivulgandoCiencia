@@ -20,7 +20,7 @@ La teoría del Big Bang explica muy bien cómo evolucionó el universo: por qué
 
 Los números lo muestran bien. El universo observable mide hoy alrededor de 1E27 m de diámetro. Si retrocedemos hasta 1E-35 s después del Big Bang, todo eso ocupaba alrededor de 1 m. Parece poco, pero en ese tiempo la luz solo pudo recorrer 3E-27 m. Con esa diferencia, es imposible que todo se haya puesto a la misma temperatura.
 
-![Tamaño de lo que hoy es el universo observable, con y sin inflación. Sin inflación siempre fue más grande que la distancia que pudo recorrer la luz. Con inflación empezó siendo más chico (las cifras son aproximadas)](images/horizonte.png)
+![Tamaño del universo observable a lo largo del tiempo. En azul, la teoría original (*Standard Theory*): a los 1E-35 s ya medía alrededor de 1 m. En rojo, con inflación (*Inflationary Theory*): antes era muchísimo más chico](images/F2FFD79D-8876-4C6E-ABD8-8CFC466B8A47.jpeg)
 
 Se podría suponer que el universo nació así de parejo. Pero eso no es una explicación, y además trae otra pregunta: si todo era tan uniforme, ¿de dónde salieron las galaxias?
 
@@ -47,7 +47,9 @@ Veamos qué pasa con cada problema:
 - **Monopolos:** si existen, quedaron tan repartidos que es muy improbable encontrar siquiera uno.
 - **Materia:** mientras dura la inflación, la densidad de energía del espacio casi no baja, aunque el volumen crezca sin parar. Esa energía se compensa con la de la gravedad, que es negativa. Al terminar la inflación, se convierte en partículas.
 
-![Sin inflación, el universo observable reúne zonas que nunca estuvieron en contacto. Con inflación, todo lo que vemos cabe en una sola zona estirada](images/con-y-sin-inflacion.png)
+![Antes de la inflación (a), después (b) y hoy (c). El círculo punteado es el borde del universo observable: queda muy adentro de la región que se infló](images/9C86D8A2-3A9E-40F2-96EF-E7EFDDA07886.jpeg)
+
+![Arriba, sin inflación: el universo observable (en gris) reúne partes distintas entre sí. Abajo, con inflación: todo lo que vemos viene de una sola parte](images/2B702469-4EF6-4AD3-AA11-0DB9E3D74E0A.png)
 
 ¿Y las galaxias? Si la inflación alisó todo, no debería haber quedado nada. La respuesta es una de las ideas más lindas de la cosmología. Según la mecánica cuántica, ningún campo está del todo quieto: siempre tiene pequeñas fluctuaciones. La inflación las estiró hasta tamaños astronómicos y dejó algunas zonas apenas más densas que otras. Con el tiempo, la gravedad hizo el resto. Las galaxias serían, entonces, fluctuaciones cuánticas ampliadas.
 
@@ -63,7 +65,7 @@ En la inflación, el que empuja es un campo escalar, es decir, un campo que tien
 
 **La inflación original (Guth, 1981).** El campo queda atrapado en un "falso vacío": parece un estado de mínima energía, pero hay otro más bajo. Mientras está ahí, el espacio se infla. En algún momento atraviesa la barrera por efecto túnel y cae al "verdadero vacío", el estado de mínima energía en el que vivimos hoy. Esa energía mínima no es exactamente cero, según parece indicar la energía oscura.
 
-![En la inflación original, el campo atraviesa una barrera y cae de golpe](images/inflacion-original.png)
+![En la inflación original, el campo está atrapado en el falso vacío, atraviesa la barrera por efecto túnel y cae de golpe. El resultado es un universo vacío](images/0C4C1A39-00B2-4ACC-9A31-94C998AEA6B1.jpeg)
 
 El problema era el final. El cambio no ocurre en todos lados a la vez, sino en burbujas que aparecen en distintos lugares, y la energía queda concentrada en sus paredes. Si las burbujas chocan, el universo resulta [muy desparejo](https://arxiv.org/abs/1402.0526). Si están demasiado lejos para chocar, cada una queda casi vacía. Ninguna de las dos se parece a nuestro universo.
 
@@ -71,7 +73,7 @@ El problema era el final. El cambio no ocurre en todos lados a la vez, sino en b
 
 **La nueva inflación (1982).** Linde encontró la salida y, poco después, Andreas Albrecht y Paul Steinhardt llegaron por su cuenta a una solución muy parecida. El campo ya no atraviesa una barrera: baja despacio por una pendiente casi plana, como una bolita. Así, la inflación continúa dentro de cada burbuja, y una sola alcanza para contener todo lo que vemos. Al llegar al fondo, el campo oscila y su energía se convierte en un mar caliente de partículas. Ese momento se llama "recalentamiento", y de ahí vendría la materia del universo.
 
-![En la nueva inflación, el campo baja despacio y termina oscilando en el fondo](images/inflacion-nueva.png)
+![En la nueva inflación, el campo baja despacio mientras el espacio se infla. Al final oscila en el fondo y su energía se convierte en partículas](images/DA961718-4512-4135-8DF5-3827EF8F68BF.jpeg)
 
 **La inflación caótica (1983).** Linde se dio cuenta después de que ni siquiera hacía falta una meseta. Alcanza con que el campo empiece en un valor alto en cualquier parte de la curva y tarde lo suficiente en bajar. La llamó "caótica" porque en el universo inicial el campo podía tener valores muy distintos en cada lugar, y solo se inflaron las zonas donde era alto.
 
@@ -83,7 +85,7 @@ El problema era el final. El cambio no ocurre en todos lados a la vez, sino en b
 
 En 1983, Steinhardt notó que la nueva inflación no tiene por qué terminar en todas partes al mismo tiempo. En algunas regiones termina y nace un universo como el nuestro. En las demás, el espacio se sigue inflando, y lo hace tan rápido que siempre queda más volumen inflándose que antes. Ese mismo año, Alexander Vilenkin mostró que esto es lo habitual en los modelos de la nueva inflación. Hoy muchos cosmólogos, entre ellos [Guth](https://arxiv.org/abs/hep-th/0702178), piensan que ocurre en casi todos los modelos inflacionarios.
 
-![Inflación eterna. El dibujo no está en escala: las zonas que se inflan crecen mucho más rápido que las demás](images/inflacion-eterna.png)
+![Inflación eterna: cada franja es un momento posterior. Entre las zonas de falso vacío (*False Vacuum*) aparecen universos burbuja (*Pocket Universe*). No está en escala: el falso vacío crece mucho más rápido](images/5B05496C-154E-4D8B-A62C-EE031AFD4845.jpeg)
 
 En 1986, Linde encontró que lo mismo pasa en la inflación caótica. Mientras el campo baja, las fluctuaciones cuánticas a veces lo empujan hacia arriba. Son pocos lugares, pero son los que más rápido se expanden, así que terminan ocupando casi todo el volumen. El universo se reproduce a sí mismo, y el resultado tiene forma de fractal: burbujas de las que salen otras burbujas. Linde lo llamó "universo autorregenerante".
 
@@ -112,7 +114,7 @@ También se estudió el caso contrario: una burbuja de falso vacío dentro de un
 
 Hasta acá supusimos un solo campo con un solo punto de mínima energía. Pero podría haber muchos campos, con muchos mínimos diferentes. En ese caso, cada burbuja podría terminar en un mínimo distinto, y ahí las partículas y las fuerzas serían otras. En algunas teorías, hasta podría cambiar la cantidad de dimensiones.
 
-![Cada universo burbuja puede dar origen a otros, a veces con leyes físicas distintas. Dibujo propio, basado en una idea de Andrei Linde](images/arbol-de-burbujas.png)
+![Cada universo burbuja puede dar origen a otros. Los colores representan leyes físicas distintas. Ilustración del artículo de Andrei Linde citado al final](images/C2967240-63DB-4596-8C09-A26CA9DC5FCE.jpeg)
 
 Si esto fuera así, algunas propiedades de nuestro universo no tendrían una explicación profunda. Estaríamos en uno con tres dimensiones espaciales y estas leyes por la misma razón por la que vivimos en la Tierra y no en el Sol: es uno de los lugares donde podemos existir. Este razonamiento se conoce como principio antrópico, y no todos los físicos lo aceptan como explicación.
 
