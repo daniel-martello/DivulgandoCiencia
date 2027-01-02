@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/un-test-de-bell-sin-escapatorias-investigacion-y/"
+  - "/un-test-de-bell-sin-escapatorias-investigacion-y-ciencia-investigacion-y-ciencia/"
 title: "El experimento que cambió para siempre nuestra percepción de la realidad física"
 date: 2019-02-22
 lastmod: 2027-01-01
@@ -39,7 +42,7 @@ Como mencionamos, durante la década de 1960, John Bell demuestra matemáticamen
 
 En 1964, Bell finalmente desarrolla un teorema que demuestra que si las "variables ocultas" existen y además son *locales*, como quería Einstein, entonces en ciertos casos predecirían resultados distintos que la mecánica cuántica. Y esto es posible determinarlo mediante un experimento práctico. La teoría de Bohm queda a salvo: como es no local, predice lo mismo que la mecánica cuántica. Al final del artículo hay una descripción detallada de cómo funciona el experimento, pero por ahora diremos que es básicamente un desarrollo matemático que permite, en base a un análisis estadístico, obtener con qué probabilidad ocurre un fenómeno. De esta manera es posible poner a prueba si las partículas llevan consigo, desde que se crean, el resultado de cada medición.
 
-En 1972, Stuart Freedman y John Clauser realizan [por primera vez](https://www.scientificamerican.com/article/explorers-of-quantum-entanglement-win-2022-nobel-prize-in-physics1/) un experimento que pone en práctica el teorema de Bell. Diez años después, en 1982, Alain Aspect y su equipo hacen el que cambiaría para siempre nuestra concepción del universo: cambiaban la dirección de medición cuando los fotones ya estaban en vuelo, para que uno no pudiera "enterarse" a tiempo de lo que se le medía al otro. Más adelante, distintas variantes cada vez más precisas confirmaron lo mismo. En 2015, varios equipos lograron los primeros [experimentos "sin escapatorias"]({{< relref "posts/un-test-de-bell-sin-escapatorias-investigacion-y" >}}), que cerraron a la vez las principales objeciones que quedaban. En 2022, Clauser, Aspect y Anton Zeilinger recibieron el Premio Nobel de Física por sus experimentos con partículas entrelazadas.
+En 1972, Stuart Freedman y John Clauser realizan [por primera vez](https://www.scientificamerican.com/article/explorers-of-quantum-entanglement-win-2022-nobel-prize-in-physics1/) un experimento que pone en práctica el teorema de Bell. Diez años después, en 1982, Alain Aspect y su equipo hacen el que cambiaría para siempre nuestra concepción del universo: cambiaban la dirección de medición cuando los fotones ya estaban en vuelo, para que uno no pudiera "enterarse" a tiempo de lo que se le medía al otro. Más adelante, distintas variantes cada vez más precisas confirmaron lo mismo. En 2015, varios equipos lograron los primeros experimentos "sin escapatorias", que cerraron a la vez las principales objeciones que quedaban. En 2022, Clauser, Aspect y Anton Zeilinger recibieron el Premio Nobel de Física por sus experimentos con partículas entrelazadas.
 
 Los resultados obtenidos muestran que lo que predice la mecánica cuántica es correcto. ¿Significa esto que no existen variables ocultas? Bueno, el experimento de Bell demuestra que **ninguna teoría local de variables ocultas es compatible con los resultados,** pues el teorema asume como premisa un universo local. En otras palabras, el sueño de Einstein de completar la mecánica cuántica con una teoría local se esfuma.
 
