@@ -47,9 +47,7 @@ Veamos qué pasa con cada problema:
 - **Monopolos:** si existen, quedaron tan repartidos que es muy improbable encontrar siquiera uno.
 - **Materia:** mientras dura la inflación, la densidad de energía del espacio casi no baja, aunque el volumen crezca sin parar. Esa energía se compensa con la de la gravedad, que es negativa. Al terminar la inflación, se convierte en partículas.
 
-![Antes de la inflación (a), después (b) y hoy (c). El círculo punteado es el borde del universo observable: queda muy adentro de la región que se infló](images/9C86D8A2-3A9E-40F2-96EF-E7EFDDA07886.jpeg)
-
-![Arriba, sin inflación: el universo observable (en gris) reúne partes distintas entre sí. Abajo, con inflación: todo lo que vemos viene de una sola parte](images/2B702469-4EF6-4AD3-AA11-0DB9E3D74E0A.png)
+![La inflación como un globo: las zonas distintas siguen existiendo, pero quedaron tan grandes que todo lo que vemos cabe en una sola](images/globo-inflacion.png)
 
 ¿Y las galaxias? Si la inflación alisó todo, no debería haber quedado nada. La respuesta es una de las ideas más lindas de la cosmología. Según la mecánica cuántica, ningún campo está del todo quieto: siempre tiene pequeñas fluctuaciones. La inflación las estiró hasta tamaños astronómicos y dejó algunas zonas apenas más densas que otras. Con el tiempo, la gravedad hizo el resto. Las galaxias serían, entonces, fluctuaciones cuánticas ampliadas.
 
